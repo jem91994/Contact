@@ -2,7 +2,7 @@
 // Circles are people, squares are letters, and a slab is a block.
 
 import { createContext, html, useContext, useEffect, useLayoutEffect, useRef, useState } from './vendor/preact-htm.js';
-import { ask } from './net.js';
+import { ask, hint } from './net.js';
 import { playClip, togglePlay } from './voice.js';
 
 /** What every piece can reach: { view, me, who(id), isHost, isWordmaster, toast(message) }. */
@@ -141,19 +141,22 @@ const wordInput = { type: 'text', autocomplete: 'off', autocorrect: 'off', autoc
  * An input for one word. A typo comes back corrected, and nothing is sent until
  * the player presses the button (or Enter) again to say yes.
  *
- *   submit(word, { sure, buzzer })  resolves to { confirm } when there's a question
+ *   submit(word, { sure })  resolves to { confirm } when there's a question
  *   lead       a word in front of the blank, as in "Not ____"
- *   fill       { word } puts that word in the box, ready to send
- *   deadline   when time runs out, by performance.now(); whatever is in the box goes then
+ *   fill       { word, checked } puts that word in the box, ready to send
+ *   contact    the countdown it's for, if there is one: when time runs out, whatever
+ *              is in the box counts, just as it was typed
  */
-export function WordField({ label, placeholder, button, look = 'ink', submit, focus = false, fill, lead, deadline, footer }) {
+export function WordField({ label, placeholder, button, look = 'ink', submit, focus = false, fill, lead, contact, footer }) {
   const [text, setText] = useState('');
   const [question, setQuestion] = useState(null);
   const [problem, setProblem] = useState('');
   const [busy, setBusy] = useState(false);
   const input = useRef(null);
-  const latest = useRef(null);
-  latest.current = { text, question, submit };
+  const box = useRef('');
+  box.current = text;
+  const rapid = look === 'block'; // blocks come thick and fast, so one never holds up the next
+  useDraft(question ? question.typed : text, contact, clear);
 
   useLayoutEffect(() => {
     if (focus && (!sharesPage || document.hasFocus())) input.current.focus({ preventScroll: true });
@@ -168,16 +171,6 @@ export function WordField({ label, placeholder, button, look = 'ink', submit, fo
     if (matchMedia('(pointer: fine)').matches) input.current.focus({ preventScroll: true });
   }, [fill]);
 
-  useEffect(() => {
-    if (!deadline) return undefined;
-    const timer = setTimeout(() => {
-      const now = latest.current;
-      const word = now.question?.best ?? now.text;
-      if (word.trim()) now.submit(word, { buzzer: true }).then((answer) => answer.word && clear(), () => {});
-    }, deadline - performance.now());
-    return () => clearTimeout(timer);
-  }, [deadline]);
-
   function clear() {
     setText('');
     setQuestion(null);
@@ -186,19 +179,24 @@ export function WordField({ label, placeholder, button, look = 'ink', submit, fo
 
   async function go(word, sure) {
     if (busy) return;
-    setBusy(true);
+    const typed = text;
+    if (rapid) clear();
+    else setBusy(true);
     setProblem('');
     try {
       const answer = await submit(word, { sure });
-      if (answer?.confirm) {
+      if (!answer?.confirm) {
+        if (!rapid) clear();
+      } else if (rapid && box.current) {
+        setProblem(`${answer.confirm.typed} looks misspelled, so it wasn’t blocked.`); // they're already typing the next one
+      } else {
         setQuestion(answer.confirm);
         setText(answer.confirm.best ?? answer.confirm.typed);
-      } else {
-        clear();
       }
     } catch (error) {
       setQuestion(null);
       setProblem(error.message);
+      if (rapid && !box.current) setText(typed);
     }
     setBusy(false);
     if (document.activeElement !== input.current && matchMedia('(pointer: fine)').matches) input.current?.focus({ preventScroll: true });
@@ -208,12 +206,12 @@ export function WordField({ label, placeholder, button, look = 'ink', submit, fo
     event.preventDefault();
     if (!text.trim()) input.current.focus();
     else if (question) go(question.best ?? question.typed, true);
-    else go(text, text === fill?.word);
+    else go(text, Boolean(fill?.checked) && text === fill.word);
   };
 
   return html`
     <form class=${`wordfield ${look}`} onSubmit=${submitForm}>
-      ${question && html`<${DidYouMean} question=${question} choose=${(word) => go(word, true)} />`}
+      ${question && html`<${DidYouMean} question=${question} blocking=${look === 'block'} choose=${(word) => go(word, true)} />`}
       ${problem && html`<p class="problem" role="alert">${problem}</p>`}
       <div class="row">
         <label class=${`blank ${lead ? 'led' : ''}`}>
@@ -227,17 +225,55 @@ export function WordField({ label, placeholder, button, look = 'ink', submit, fo
     </form>`;
 }
 
+const DRAFT_GAP = 120; // ms between updates, so fast typing doesn't flood the server
+
+/**
+ * Keeps the server up to date with a half-typed word while a countdown runs, and
+ * tells it when time is up here. That way the word still counts, all of it, however
+ * slow the connection is.
+ */
+function useDraft(text, contact, clear) {
+  const n = contact?.n;
+  const latest = useRef(text);
+  latest.current = text;
+  const sent = useRef({ n: 0, text: '', at: 0, last: false });
+  const send = (last = false) => {
+    if (sent.current.n === n && sent.current.last) return;
+    sent.current = { n, text: latest.current, at: performance.now(), last };
+    hint('draft', { n, word: latest.current, last });
+  };
+
+  useEffect(() => {
+    if (!n || text === (sent.current.n === n ? sent.current.text : '')) return undefined;
+    const timer = setTimeout(() => send(), sent.current.at + DRAFT_GAP - performance.now());
+    return () => clearTimeout(timer);
+  }, [text, n]);
+  useEffect(() => {
+    if (!n) return undefined;
+    const timer = setTimeout(() => send(true), contact.endsAt - performance.now());
+    return () => clearTimeout(timer);
+  }, [contact?.endsAt]);
+
+  // Once a countdown has run out, what was in the box has been used.
+  const before = useRef(null);
+  useEffect(() => {
+    if (before.current && before.current.n !== n && performance.now() >= before.current.endsAt) clear();
+    before.current = contact && { n, endsAt: contact.endsAt };
+  }, [n, contact?.endsAt]);
+}
+
 /** What the game shows when a word looks misspelled. */
-export function DidYouMean({ question, choose }) {
-  const { typed, best, others, keep } = question;
+export function DidYouMean({ question, choose, blocking = false }) {
+  const { typed, best, others, keep, real } = question;
   const pick = (word) => (event) => { event.preventDefault(); choose(word); };
+  const pointless = blocking && !real;
   return html`
     <div class="didyoumean" role="alert">
-      <p>${best ? html`You typed ${typed}. Did you mean this?` : html`${typed} isn’t in the word list.`}</p>
+      <p>${best ? html`You typed ${typed}. Did you mean this?` : html`${typed} isn’t in the dictionary${pointless ? ', so blocking it scores nothing' : ''}.`}</p>
       <div class="choices">
         ${best && html`<button type="button" class="choice first" onPointerDown=${(e) => e.preventDefault()} onClick=${pick(best)}><${Word}>${best}</${Word}></button>`}
         ${others.map((word) => html`<button type="button" key=${word} class="choice" onPointerDown=${(e) => e.preventDefault()} onClick=${pick(word)}><${Word}>${word}</${Word}></button>`)}
-        ${keep && html`<button type="button" class="choice keep" onPointerDown=${(e) => e.preventDefault()} onClick=${pick(typed)}>${best ? `No, keep ${typed}` : 'Use it anyway'}</button>`}
+        ${keep && html`<button type="button" class="choice keep" onPointerDown=${(e) => e.preventDefault()} onClick=${pick(typed)}>${best ? `No, keep ${typed}${pointless ? ' for no points' : ''}` : blocking ? 'Block it anyway' : 'Use it anyway'}</button>`}
       </div>
     </div>`;
 }
@@ -249,7 +285,7 @@ export function Clip({ url, seconds, bars, auto = false }) {
   const update = useRef(setProgress).current;
   useEffect(() => { if (auto) playClip(url, update); }, []);
   return html`
-    <button type="button" class=${`clip ${progress ? 'on' : ''}`} onClick=${() => togglePlay(url, update)} aria-label=${progress ? 'Stop' : `Play voice clue, ${Math.round(seconds)} seconds`}>
+    <button type="button" class=${`clip ${progress ? 'on' : ''}`} onClick=${() => togglePlay(url, update)} aria-label=${progress ? 'Stop' : `Play voice clue, ${plural(Math.max(1, Math.round(seconds)), 'second')}`}>
       <span class="knob"><${Icon} name=${progress ? 'stop' : 'play'} size=${20} /></span>
       <span class="bars">${bars.map((bar, i) => html`<i key=${i} class=${progress > i / bars.length ? 'done' : ''} style=${`--h:${Math.max(8, bar)}%`}></i>`)}</span>
       <span class="time">${clock(seconds)}</span>

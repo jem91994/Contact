@@ -42,11 +42,12 @@ function playing(word = 'elephant', names) {
   t.clue = (who, text) => act(who, 'giveClue', { text }).id;
   t.contact = (who, id) => act(who, 'contact', { id });
   t.answer = (who, answer, more) => act(who, 'answer', { word: answer, ...more });
+  t.typing = (who, text) => act(who, 'draft', { n: t.room.round.contact.n, word: text });
   t.block = (answer, more) => act(t.sam, 'block', { word: answer, ...more });
   t.item = (id) => t.room.viewFor(t.sam).round.feed.find((item) => item.id === id);
   t.status = (id) => t.item(id)?.status;
   t.length = () => RULES.readTime + t.room.seconds * 1000;
-  t.finish = () => t.pass(t.length() + RULES.lagGrace + 1);
+  t.finish = () => t.pass(t.length() + RULES.lagLimit + 1);
   /** A whole contact from clue to result. */
   t.link = (giver, theirs, other, guess, text = 'A clue') => {
     const id = t.clue(giver, text);
@@ -190,7 +191,7 @@ test('if a missed word is the key word it can’t be blocked, and a new clue for
   t.link(t.ana, 'elephant', t.ben, 'elk');
   assert.equal(t.room.phase, 'playing');
   assert.ok(!('keyWord' in t.effects.at(-1)));
-  assert.deepEqual(t.room.viewFor(t.sam).round.said, [{ word: 'ELEPHANT', isKeyWord: true }, { word: 'ELK', isKeyWord: false }]);
+  assert.deepEqual(t.room.viewFor(t.sam).round.said, [{ word: 'ELEPHANT', isKeyWord: true, checked: true }, { word: 'ELK', isKeyWord: false, checked: true }]);
   assert.ok(!JSON.stringify(t.room.viewFor(t.ana)).includes('isKeyWord'));
   t.block('ELK', { sure: true });
   no(() => t.block('ELEPHANT', { sure: true }), /key word/);
@@ -307,7 +308,6 @@ test('running out of time shows them everything again', () => {
   t.block('earth');
   t.finish();
   assert.ok(t.room.viewFor(t.ana).round.feed.some((i) => i.kind === 'not' && i.word === 'EARTH'));
-  assert.equal(totals(t).Sam, 1, 'and only what the clue-giver typed decides the 10 points');
 });
 
 test('a contacter whose word gets blocked can try another', () => {
@@ -337,7 +337,7 @@ test('the key word can’t be blocked, in any spelling, and nobody else hears ab
   const t = playing();
   const before = t.effects.length;
   for (const attempt of ['elephant', 'Elephants', 'elephnt']) no(() => t.block(attempt), /key word/);
-  no(() => t.block('elephnt', { buzzer: true }), /key word/);
+  no(() => t.block('elephnt', { sure: true }), /key word/);
   assert.equal(t.effects.length, before);
   assert.equal(t.room.round.feed.length, 0);
 });
@@ -398,38 +398,278 @@ test('typos are queried first, and nothing counts until confirmed', () => {
   assert.equal(t.room.round.used.length, 0);
 });
 
-test('at the buzzer, whatever is in the box counts, with its best correction', () => {
-  const t = playing();
-  const id = t.clue(t.ana, 'Our planet');
+// ---------------------------------------------------------------- when time runs out
+
+/** Ana's clue, contacted by Ben, with nothing typed yet. */
+function counting(t, text = 'Our planet') {
+  const id = t.clue(t.ana, text);
   t.contact(t.ben, id);
+  return id;
+}
+
+test('time runs out: whatever each of them is still typing is sent', () => {
+  const t = playing();
+  const id = counting(t);
+  t.typing(t.ana, 'eart');
+  t.typing(t.ana, 'earth');
+  t.typing(t.ben, 'Earth');
+  t.finish();
+  assert.equal(t.status(id), 'matched');
+  assert.equal(t.item(id).word, 'EARTH');
+});
+
+test('time runs out: it’s sent exactly as typed, even with a “did you mean” on screen', () => {
+  const t = playing('koala');
+  const id = counting(t, 'Friend from school');
+  assert.ok(t.answer(t.ana, 'Koalina').confirm.best);
+  assert.ok(t.answer(t.ben, 'Karolinka').confirm);
+  t.finish();
+  assert.equal(t.status(id), 'missed');
+  assert.deepEqual([t.item(id).word, t.item(id).tries[0].word], ['KOALINA', 'KAROLINKA'], 'not the suggestions');
+  const again = counting(t, 'Friend from school, again');
+  t.answer(t.ana, 'Kowalczyk');
+  t.answer(t.ben, 'Kowalczyk');
+  t.finish();
+  assert.equal(t.status(again), 'matched', 'a name nobody has heard of still matches itself');
+  assert.equal(t.item(again).word, 'KOWALCZYK');
+});
+
+test('time runs out: a typo still counts as the word it was meant to be', () => {
+  const t = playing();
+  const one = counting(t);
   t.answer(t.ana, 'earth');
-  t.pass(t.length() + 100);
-  assert.deepEqual(t.answer(t.ben, 'eatrh', { buzzer: true }), { word: 'EARTH' });
-  t.pass(RULES.lagGrace);
+  t.typing(t.ben, 'eatrh');
+  t.finish();
+  assert.equal(t.status(one), 'matched');
+  t.link(t.ana, 'elbow', t.ben, 'elbow'); // now ELE...
+  const two = counting(t, 'Goes up and down');
+  t.typing(t.ana, 'elevatr');
+  t.typing(t.ben, 'elevater');
+  t.finish();
+  assert.equal(t.status(two), 'matched', 'even when both of them slipped');
+  assert.equal(t.item(two).word, 'ELEVATOR');
+  assert.ok(t.room.round.used.some((u) => u.word === 'ELEVATOR'), 'and the word they meant is the one that’s used up');
+});
+
+test('time runs out: but two different words don’t match just because both are misspelled', () => {
+  const t = playing();
+  const id = counting(t, 'Never forgets');
+  t.typing(t.ana, 'elefant'); //  ELEPHANT, or maybe ELEGANT
+  t.typing(t.ben, 'elegent'); //  ELEGANT
+  t.finish();
+  assert.equal(t.status(id), 'missed');
+  t.block('elegant');
+  const again = counting(t, 'Never forgets, again');
+  t.typing(t.ana, 'elefant');
+  t.answer(t.ben, 'elk');
+  t.finish();
+  assert.equal(t.status(again), 'missed', 'nor does blocking ELEGANT stop someone who meant ELEPHANT');
+});
+
+test('time runs out: a typo of the key word cracks it', () => {
+  const t = playing();
+  counting(t, 'Never forgets');
+  t.typing(t.ana, 'elefant');
+  t.typing(t.ben, 'elephant');
+  t.finish();
+  assert.equal(t.room.phase, 'over');
+  assert.equal(t.room.round.result.how, 'cracked');
+  assert.deepEqual(totals(t), { Ana: 50, Ben: 40, Sam: 0, Cal: 0 });
+});
+
+test('time runs out: a miss shows what was typed, and typos can’t be used to hide the key word', () => {
+  const t = playing();
+  const id = counting(t, 'Never forgets');
+  t.typing(t.ana, 'elefant');
+  t.typing(t.ben, 'evrest');
+  t.finish();
+  assert.deepEqual([t.item(id).word, t.item(id).tries[0].word], ['ELEFANT', 'EVREST']);
+  assert.deepEqual(t.room.viewFor(t.sam).round.said, [
+    { word: 'ELEFANT', isKeyWord: true, checked: false }, // locked: “Not ELEFANT” would point away from ELEPHANT
+    { word: 'EVREST', isKeyWord: false, checked: false }, // tapping it asks “did you mean EVEREST?”
+  ]);
+  no(() => t.block('ELEFANT', { sure: true }), /key word/);
+});
+
+test('time runs out: a stray letter or two is shown, but isn’t matched to anything', () => {
+  const t = playing();
+  const id = counting(t);
+  t.answer(t.ana, 'eat');
+  t.typing(t.ben, 'ea');
+  t.finish();
+  assert.equal(t.status(id), 'missed');
+  assert.equal(t.item(id).tries[0].word, 'EA');
+  assert.deepEqual(t.room.viewFor(t.sam).round.said.map((s) => s.word), ['EAT'], 'and isn’t offered to the Wordmaster');
+});
+
+test('time runs out: even a slip in the letters already showing', () => {
+  const t = playing();
+  t.link(t.ana, 'earth', t.ben, 'earth');
+  t.link(t.ana, 'elbow', t.ben, 'elbow'); // now ELE
+  const one = counting(t, 'Goes up and down');
+  t.answer(t.ana, 'elevator');
+  t.typing(t.ben, 'eelvator');
+  t.finish();
+  assert.equal(t.status(one), 'matched');
+  assert.equal(t.room.prefix, 'ELEP');
+  const two = counting(t, 'Never forgets');
+  t.typing(t.ana, 'eelphant');
+  t.typing(t.ben, 'eelphant');
+  t.finish();
+  assert.equal(t.item(two).word, 'ELEPHANT', 'the word they meant, not the slip they share');
+});
+
+test('time runs out: letters that don’t fit are left out', () => {
+  const t = playing();
+  t.link(t.ana, 'earth', t.ben, 'earth'); // now EL
+  const id = counting(t, 'Bends your arm');
+  t.answer(t.ana, 'elbow');
+  t.typing(t.ben, 'arm');
+  t.typing(t.cal, 'EL');
+  t.finish();
+  assert.deepEqual(t.item(id).tries, [{ by: t.ben.id, word: null, matched: false, out: false }]);
+  assert.equal(totals(t).Ben, 15, 'but Ben did type something, so it costs nothing');
+});
+
+test('time runs out: an answer already sent is only replaced by a whole new word', () => {
+  const t = playing();
+  const one = counting(t);
+  t.answer(t.ana, 'earth');
+  t.typing(t.ana, 'everest'); // too late: the clue-giver is locked in
+  t.answer(t.ben, 'earth');
+  t.typing(t.ben, 'eag');
+  t.finish();
+  assert.equal(t.status(one), 'matched');
+  t.link(t.ana, 'elbow', t.ben, 'elbow');
+  const two = counting(t, 'Goes up and down');
+  t.answer(t.ana, 'elevator');
+  t.answer(t.ben, 'elegant');
+  t.typing(t.ben, 'elevator');
+  t.finish();
+  assert.equal(t.status(two), 'matched');
+});
+
+test('time runs out: the Wordmaster’s half-typed block goes in too', () => {
+  const t = playing();
+  const one = counting(t);
+  t.answer(t.ana, 'earth');
+  t.answer(t.ben, 'earth');
+  t.typing(t.sam, 'eatrh');
+  t.finish();
+  assert.equal(t.status(one), 'blocked');
+  assert.equal(totals(t).Sam, 10);
+  assert.deepEqual(t.room.round.feed.at(-1).word, 'EARTH', 'as the word it named');
+
+  const two = counting(t, 'Tall mountain');
+  t.typing(t.ana, 'everest');
+  t.typing(t.ben, 'everest');
+  t.typing(t.sam, 'eagle');
+  t.finish();
+  assert.equal(t.status(two), 'matched', 'the wrong word doesn’t stop it');
+  assert.equal(totals(t).Sam, 11);
+  assert.ok(t.room.round.used.some((u) => u.word === 'EAGLE' && u.how === 'block'));
+});
+
+test('time runs out: the clue-giver’s unsent word still loses to a block that named it', () => {
+  const t = playing();
+  const id = counting(t);
+  t.block('earth');
+  t.typing(t.ana, 'earth');
+  t.answer(t.ben, 'earthquake');
+  t.finish();
+  assert.equal(t.status(id), 'blocked');
+  assert.equal(totals(t).Sam, 10);
+});
+
+test('time runs out: the key word is never blocked by accident', () => {
+  const t = playing();
+  const id = counting(t, 'Never forgets');
+  t.typing(t.sam, 'elephnt');
+  t.answer(t.ana, 'elephant');
+  t.answer(t.ben, 'elk');
+  t.finish();
+  assert.equal(t.status(id), 'missed');
+  assert.equal(t.room.round.used.length, 0);
+});
+
+test('time runs out: slow phones get their last letters in, and nobody waits for quick ones', () => {
+  const t = playing();
+  const done = (who, word) => t.room.act(who, 'draft', { n: t.room.round.contact.n, word, last: true });
+  const one = counting(t);
+  t.typing(t.ana, 'ear');
+  t.typing(t.ben, 'earth');
+  t.pass(t.length() + 40);
+  done(t.sam, '');
+  done(t.cal, '');
+  done(t.ben, 'earth');
+  t.pass(1200); // Ana was typing and hasn't said she's done, so she's worth waiting for
+  assert.equal(t.status(one), 'open');
+  done(t.ana, 'earth');
+  assert.equal(t.status(one), 'matched', 'the moment the last one is in');
+  assert.equal(t.timers(), 0);
+
+  const two = counting(t, 'Bends your arm');
+  t.answer(t.ana, 'elbow');
+  t.answer(t.ben, 'elbow');
+  t.pass(t.length() + RULES.lagGrace - 1);
+  assert.equal(t.status(two), 'open');
+  t.pass(2);
+  assert.equal(t.status(two), 'matched', 'someone who isn’t typing only holds things up for a moment');
+});
+
+test('time runs out: an update that arrives just after the answer doesn’t hold things up', () => {
+  const t = playing();
+  const id = counting(t);
+  for (const who of [t.ana, t.ben]) {
+    t.answer(who, 'earth');
+    t.typing(who, 'earth');
+  }
+  t.pass(t.length() + RULES.lagGrace + 1);
   assert.equal(t.status(id), 'matched');
 });
 
-test('but a few stray letters don’t, and it never replaces an answer already given', () => {
+test('time runs out: a timer that goes off early doesn’t leave everyone hanging', () => {
   const t = playing();
-  const id = t.clue(t.ana, 'Our planet');
-  t.contact(t.ben, id);
-  t.answer(t.ana, 'earth');
-  t.pass(t.length() + 100);
-  assert.deepEqual(t.answer(t.ben, 'eaz', { buzzer: true }), {});
-  t.answer(t.ana, 'everest', { buzzer: true });
-  t.pass(RULES.lagGrace);
-  assert.deepEqual([t.item(id).word, t.item(id).tries[0].word], ['EARTH', null]);
-});
-
-test('the Wordmaster’s unsent block counts at the buzzer too', () => {
-  const t = playing();
-  const id = t.clue(t.ana, 'Our planet');
-  t.contact(t.ben, id);
+  const id = counting(t);
   t.answer(t.ana, 'earth');
   t.answer(t.ben, 'earth');
-  t.pass(t.length() + 100);
-  t.block('eatrh', { buzzer: true });
-  assert.equal(t.status(id), 'blocked');
+  t.pass(t.length() - 3);
+  t.room.timeUp();
+  assert.equal(t.status(id), 'open');
+  assert.equal(t.timers(), 1);
+  t.finish();
+  assert.equal(t.status(id), 'matched');
+});
+
+test('time runs out: once your own clock has ended, your word is final', () => {
+  const t = playing();
+  const id = counting(t);
+  t.answer(t.ana, 'earth');
+  const { n } = t.room.round.contact;
+  t.pass(t.length() - 20);
+  t.room.act(t.ben, 'draft', { n, word: 'eagle', last: true }); // a clock that runs slightly fast
+  t.typing(t.ben, 'earth');
+  assert.equal(t.status(id), 'open', 'which doesn’t end it early for anyone else');
+  t.finish();
+  assert.equal(t.item(id).tries[0].word, 'EAGLE');
+});
+
+test('what people are typing is never sent to anyone, and doesn’t carry over', () => {
+  const t = playing();
+  const before = t.effects.length;
+  counting(t);
+  const { n } = t.room.round.contact;
+  t.typing(t.ana, 'earth');
+  t.typing(t.sam, 'everest');
+  assert.equal(t.effects.length, before + 2, 'only the clue and the contact were announced');
+  for (const p of [t.sam, t.ana, t.ben, t.cal]) assert.ok(!/earth|everest/i.test(JSON.stringify(t.room.viewFor(p))));
+  t.typing(t.ana, '  ');
+  t.finish();
+  const id = counting(t, 'Tall mountain');
+  t.room.act(t.ben, 'draft', { n, word: 'everest' }); // a late message about the last contact
+  t.finish();
+  assert.deepEqual([t.item(id).word, t.item(id).tries[0].word], [null, null]);
+  assert.deepEqual(t.room.act(t.ben, 'draft', { n, word: 'x' }), {}, 'and is harmless when nothing is running');
 });
 
 test('suggestions never offer the Wordmaster their own key word', () => {
@@ -452,6 +692,33 @@ test('three waiting clues each, and you can take one back until someone contacts
   const other = t.room.round.feed.find((i) => i.text === 'Joint').id;
   t.room.act(t.ana, 'takeBack', { id: other });
   assert.equal(t.status(other), undefined);
+});
+
+test('the key word has to be in the dictionary, however sure the Wordmaster is', () => {
+  const t = table();
+  const pick = (word, sure) => t.room.act(t.sam, 'pickWord', { word, sure });
+  t.room.act(t.sam, 'volunteer');
+  t.room.act(t.sam, 'start');
+  for (const sure of [false, true]) {
+    for (const word of ['treooeoe', 'Shakespeare', 'Paris', 'zorblax']) no(() => pick(word, sure), /isn’t in the dictionary/);
+    no(() => pick('ice cream', sure), /single word/);
+    no(() => pick('it', sure), /three letters/);
+  }
+  const { confirm } = pick('elefant', true);
+  assert.deepEqual([confirm.best, confirm.keep], ['ELEPHANT', false], 'a typo is corrected, and can’t be kept');
+  assert.equal(t.room.phase, 'picking');
+  pick('ELEPHANT', true);
+  assert.equal(t.room.round.word, 'ELEPHANT');
+});
+
+test('unusual dictionary words can be the key word, once the Wordmaster says it isn’t a typo', () => {
+  const t = table();
+  t.room.act(t.sam, 'volunteer');
+  t.room.act(t.sam, 'start');
+  const { confirm } = t.room.act(t.sam, 'pickWord', { word: 'aahing' });
+  assert.equal(confirm.keep, true);
+  t.room.act(t.sam, 'pickWord', { word: 'aahing', sure: true });
+  assert.equal(t.room.round.word, 'AAHING');
 });
 
 test('most guessers giving up ends the round and the Wordmaster stays on', () => {
@@ -564,7 +831,6 @@ test('points: 50 for the key word clue and 40 for answering it, instead of the u
 test('points: a missed contact earns nobody anything', () => {
   const t = playing();
   t.link(t.ana, 'earth', t.ben, 'everest');
-  t.link(t.ana, null, t.ben, 'eagle');
   assert.deepEqual(Object.values(totals(t)), [0, 0, 0, 0]);
 });
 
@@ -582,19 +848,75 @@ test('points: 10 for naming the clue’s word during a contact, whichever of you
   assert.deepEqual(t.effects.at(-1).points, [{ id: t.sam.id, points: 10 }]);
 });
 
-test('points: 1 for every other blocked word, clue or no clue, contact or no contact', () => {
+test('points: 1 for every other dictionary word blocked, clue or no clue, contact or no contact', () => {
   const t = playing();
   t.block('ear');
   t.block('egg');
   assert.equal(totals(t).Sam, 2);
   const id = t.clue(t.ana, 'Our planet');
   t.contact(t.ben, id);
-  t.block('europe');
-  t.block('everest');
+  t.block('engine');
+  t.block('eclipse');
   assert.equal(totals(t).Sam, 4);
   t.answer(t.ana, 'earth');
   t.block('earth');
   assert.equal(totals(t).Sam, 14);
+});
+
+test('points: names, phrases and made-up words can be blocked, but earn nothing', () => {
+  const t = playing();
+  t.block('Everest'); //                      a name the game knows
+  t.block('evil twin'); //                    two words
+  t.block('eeyoreish', { sure: true }); //    made up, and kept when asked
+  assert.equal(totals(t).Sam, 0);
+  assert.deepEqual(t.room.round.used.map((u) => u.word), ['EVEREST', 'EVILTWIN', 'EEYOREISH'], 'they’re out all the same');
+  no(() => t.link(t.ana, 'everest', t.ben, 'everest'), /already out/);
+  t.finish();
+  t.block('eyot', { sure: true }); // unusual, but in the dictionary
+  assert.equal(totals(t).Sam, 11, 'which counts (the other 10 are for Ana’s silence)');
+});
+
+test('points: naming the clue-giver’s word earns 10 even if it’s a name', () => {
+  const t = playing();
+  counting(t, 'Tall mountain');
+  t.answer(t.ana, 'everest');
+  t.block('everest');
+  assert.equal(totals(t).Sam, 10);
+});
+
+test('points: the full 10 for the Wordmaster when the clue-giver never gives a word', () => {
+  const t = playing();
+  const wordmaster = [{ id: t.sam.id, points: 10 }];
+  counting(t);
+  t.answer(t.ben, 'earth');
+  t.finish();
+  assert.equal(totals(t).Sam, 10, 'whether or not they blocked anything');
+  assert.deepEqual(t.effects.at(-1).points, wordmaster);
+  assert.equal(t.room.viewFor(t.sam).match.scores[0].blocks, 1);
+
+  counting(t);
+  t.block('eagle');
+  t.block('engine');
+  t.answer(t.ben, 'earth');
+  t.finish();
+  assert.equal(totals(t).Sam, 21, '10 in all for one of the blocks, 1 for the other');
+  assert.deepEqual(t.effects.at(-1).points, wordmaster);
+
+  counting(t);
+  t.finish();
+  assert.equal(totals(t).Sam, 31);
+  assert.equal(totals(t).Ben, -5, 'pressing Contact and typing nothing still costs 5');
+  assert.deepEqual(t.effects.at(-1).points, [...wordmaster, { id: t.ben.id, points: -5 }]);
+});
+
+test('points: but not when they typed something, however wrong', () => {
+  const t = playing();
+  const id = counting(t);
+  t.answer(t.ben, 'earth');
+  t.typing(t.ana, 'ezzz');
+  t.finish();
+  assert.equal(t.item(id).word, 'EZZZ');
+  assert.equal(totals(t).Sam, 0);
 });
 
 test('points: other blocks stop paying at 25 a round, but the words still go', () => {
@@ -638,9 +960,8 @@ test('points: but not if you tried, were cut short, or lost your signal', () => 
   t.answer(t.ben, 'evrest');
   t.finish();
   start('Two'); //                      a few letters when time ran out
-  t.pass(t.length() + 50);
-  t.answer(t.ben, 'eaz', { buzzer: true });
-  t.pass(RULES.lagGrace);
+  t.typing(t.ben, 'eaz');
+  t.finish();
   start('Three'); //                    their word was blocked and they had no other
   t.answer(t.ben, 'europe');
   t.block('europe');

@@ -65,9 +65,9 @@ export function ask(action, details = {}) {
   });
 }
 
-/** Sends something that doesn't matter if it gets lost. */
-export function hint(action) {
-  if (socket?.readyState === WebSocket.OPEN) socket.send(JSON.stringify({ do: action }));
+/** Sends something that doesn't need an answer. */
+export function hint(action, details) {
+  if (socket?.readyState === WebSocket.OPEN) socket.send(JSON.stringify({ do: action, with: details }));
 }
 
 export async function sitDown(action, details) {

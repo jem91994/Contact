@@ -9,8 +9,13 @@ export const MAX_WORD = 24;
 // ---------------------------------------------------------------- dictionary
 
 // words.txt holds one word per line followed by a digit: 1 is the most common,
-// 7 the rarest, 8 and 9 are names and places. "colour1=color" marks a variant
-// spelling of the same word.
+// 7 the rarest, 8 and 9 are names and places. 0 is a rude word: real, but the game
+// never suggests it. "colour1=color" marks a variant spelling of the same word.
+//
+// rare-words.txt holds the rest of a tournament dictionary. Those are real words too,
+// but so unusual that a slip of the thumb is likelier, so check() asks first when a
+// common word is close.
+const NAME_TIER = 8;
 const words = [];
 const tiers = [];
 const index = new Map();
@@ -30,22 +35,27 @@ for (const line of read('./words.txt')) {
   if (standard) variants.set(word, standard.toUpperCase());
 }
 for (const line of read('./extra-words.txt')) {
-  const [word, standard] = line.startsWith('#') ? [] : line.split('=').map(normalise);
+  if (line.startsWith('#')) continue;
+  const [word, standard] = line.split('=').map(normalise);
   if (!word) continue;
-  add(word, 9);
+  const isName = /^\p{Lu}/u.test(line.trim());
+  add(word, isName ? 9 : 5);
+  // Your own list has the last word on what's ordinary.
+  if (!isName) tiers[index.get(word)] = Math.min(tiers[index.get(word)], NAME_TIER - 1);
   if (standard) variants.set(word, standard);
 }
+const rare = new Set(read('./rare-words.txt').map((word) => word.toUpperCase()));
 
 function read(file) {
-  return readFileSync(new URL(file, import.meta.url), 'utf8').split('\n').filter(Boolean);
+  return readFileSync(new URL(file, import.meta.url), 'utf8').split(/\r?\n/).filter(Boolean);
 }
 
-const NAME_TIER = 8;
 const sounds = words.map(soundOf);
 const masks = Int32Array.from(words, letterMask);
 const soundMasks = Int32Array.from(sounds, letterMask);
 const byLetter = new Map();
 words.forEach((word, i) => {
+  if (!tiers[i]) return; // rude: never suggested
   if (!byLetter.has(word[0])) byLetter.set(word[0], []);
   byLetter.get(word[0]).push(i);
 });
@@ -58,28 +68,38 @@ export function normalise(raw) {
     .replace(/[^A-Z]/g, '');
 }
 
+/** A word or name the game knows well enough not to ask about. */
 export const isKnown = (word) => index.has(word);
+
+/** An ordinary dictionary word: not a name, not a phrase, and not made up. */
+export const isReal = (word) => (index.has(word) ? tiers[index.get(word)] < NAME_TIER : rare.has(word));
 
 // ---------------------------------------------------------------- checking a typed word
 
 /**
  * Looks at what someone typed before it is submitted.
- *   { word }                         a real word that fits, so just use it
- *   { typed, best, others, keep }    probably a typo, so ask first
- *   { wrongStart: true }             doesn't start with the revealed letters
- * `best` is null when nothing is close. `keep` says whether the typed word
- * could be used as it stands.
+ *   { word }                              fine as it is, so just use it
+ *   { typed, best, others, keep, real }   probably a typo, so ask first
+ *   { wrongStart: true }                  doesn't start with the revealed letters
+ * `best` is null when nothing is close. `keep` says whether the typed word could
+ * be used as it stands, and `real` whether it's in the dictionary.
+ * With `realOnly`, names, phrases and made-up words won't do.
  */
-export function check(raw, prefix = '') {
+export function check(raw, prefix = '', { realOnly = false } = {}) {
   const typed = normalise(raw);
   const fits = typed.startsWith(prefix);
-  if (fits && (isKnown(typed) || isCompound(raw))) return { word: typed };
+  const real = isReal(typed);
+  if (fits && (realOnly ? isKnown(typed) && real : isListed(raw))) return { word: typed };
   if (!fits && isKnown(typed)) return { wrongStart: true };
 
-  const [best = null, ...others] = suggest(typed, prefix);
+  const [best = null, ...others] = suggest(typed, prefix, { realOnly });
   if (!fits && !best) return { wrongStart: true };
-  return { typed, best, others, keep: fits };
+  if (fits && !best && real) return { word: typed }; // unusual, but nothing it could be a typo of
+  return { typed, best, others, keep: fits && (real || !realOnly), real };
 }
+
+/** Would this go through without a question? True for words, names, and phrases made of them. */
+export const isListed = (raw) => isKnown(normalise(raw)) || isCompound(raw);
 
 // "ice cream" and "t-shirt" are fine even though ICECREAM isn't in the list.
 function isCompound(raw) {
@@ -91,7 +111,7 @@ function isCompound(raw) {
 const RARITY = [0, 0, 0.05, 0.15, 0.3, 0.45, 0.65, 0.85, 0.6, 0.8];
 
 /** The closest dictionary words to a typo, best first. */
-export function suggest(typed, prefix = '', limit = 3) {
+export function suggest(typed, prefix = '', { limit = 3, realOnly = false } = {}) {
   const n = typed.length;
   if (n < 2) return [];
   let reach = n <= 3 ? 1 : n <= 4 ? 1.2 : n <= 6 ? 1.8 : n <= 8 ? 2.3 : 2.8;
@@ -106,7 +126,7 @@ export function suggest(typed, prefix = '', limit = 3) {
   for (const letter of prefix ? prefix[0] : likelyFirstLetters(typed)) {
     for (const i of byLetter.get(letter) ?? []) {
       const word = words[i];
-      if (Math.abs(word.length - n) > 3) continue;
+      if (Math.abs(word.length - n) > 3 || (realOnly && tiers[i] >= NAME_TIER)) continue;
       // Cheap test first: too many different letters means it can't be close.
       const looksClose = bitCount(masks[i] ^ mask) <= lettersOff;
       const soundsClose = bitCount(soundMasks[i] ^ soundMask) <= lettersOff - 2;
@@ -153,7 +173,7 @@ export function sameWord(a, b) {
   const x = base(a);
   const y = base(b);
   if (x === y) return true;
-  if (isKnown(a) || isKnown(b)) return false;
+  if (isKnown(a) || isKnown(b) || rare.has(a) || rare.has(b)) return false;
   const shortest = Math.min(x.length, y.length);
   const leeway = shortest >= 8 ? 2 : shortest >= 5 ? 1 : 0;
   return leeway > 0 && distance(x, y, leeway) <= leeway;
@@ -166,14 +186,13 @@ function base(word) {
 
 function singular(word) {
   if (word.length < 4 || !word.endsWith('S') || /(SS|US|IS)$/.test(word) || NOT_PLURAL.has(word)) return word;
-  const real = (w) => isKnown(w) && tiers[index.get(w)] < NAME_TIER;
-  if (word.endsWith('IES') && real(word.slice(0, -3) + 'Y')) return word.slice(0, -3) + 'Y';
-  if (/(S|X|Z|CH|SH|O)ES$/.test(word) && real(word.slice(0, -2))) return word.slice(0, -2);
+  if (word.endsWith('IES') && isReal(word.slice(0, -3) + 'Y')) return word.slice(0, -3) + 'Y';
+  if (/(S|X|Z|CH|SH|O)ES$/.test(word) && isReal(word.slice(0, -2))) return word.slice(0, -2);
   if (word.endsWith('VES')) {
-    if (real(word.slice(0, -3) + 'F')) return word.slice(0, -3) + 'F';
-    if (real(word.slice(0, -3) + 'FE')) return word.slice(0, -3) + 'FE';
+    if (isReal(word.slice(0, -3) + 'F')) return word.slice(0, -3) + 'F';
+    if (isReal(word.slice(0, -3) + 'FE')) return word.slice(0, -3) + 'FE';
   }
-  if (real(word.slice(0, -1)) || !isKnown(word)) return word.slice(0, -1);
+  if (isReal(word.slice(0, -1)) || !isKnown(word)) return word.slice(0, -1);
   return word;
 }
 

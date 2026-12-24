@@ -48,10 +48,17 @@ The address stops working when you close the terminal.
 Any host that can run Node.js or Docker and supports WebSockets will do. For example, on [Render](https://render.com):
 
 1. Put this folder in a GitHub repository.
-2. In Render, choose **New > Web Service** and connect the repository.
-3. Set the language to `Node`, the build command to `npm install`, and the start command to `npm start`.
+2. In Render, choose **New > Web Service** and give it the repository's address.
+3. Render finds the `Dockerfile` and fills in the rest. Pick a plan and deploy.
 
 Render's free plan goes to sleep after 15 minutes with nobody connected, and takes about a minute to wake up. It stays awake while people are playing.
+
+### Updating it
+
+1. In the GitHub repository, choose **Add file > Upload files**. Drag in everything from inside this folder (not the folder itself), then press **Commit changes**. Files with the same name are replaced.
+2. In Render, open the service and choose **Manual Deploy > Deploy latest commit**.
+
+Do it when nobody is playing, because it ends any game in progress.
 
 Two things to know wherever you host it:
 
@@ -62,10 +69,10 @@ The server listens on the port in the `PORT` environment variable, or 3000 if th
 
 ## The rules, as built
 
-1. Someone offers to be Wordmaster, or one is picked at random. They choose a key word. Everyone sees its first letter, but not its length.
-2. Anyone else can think of a word that starts with the revealed letters, and type or record a clue for it.
+1. Someone offers to be Wordmaster, or one is picked at random. They choose a key word, which has to be a single word from the dictionary: no names, no phrases, nothing made up. Everyone sees its first letter, but not its length.
+2. Anyone else can think of a word that starts with the revealed letters, and type or record a clue for it. Names are fine here.
 3. If you know what someone means, press **Contact**. Everyone sees that clue for 2 seconds, then a 5-second countdown runs.
-4. The whole time, the clue-giver has to type their word and you have to type yours. Any other guesser can type one too.
+4. The whole time, the clue-giver has to type their word and you have to type yours. Any other guesser can type one too. When time runs out, whatever is in your box is sent.
 5. If the clue-giver's word matches anyone else's, the next letter is revealed. Every new clue has to start with all the letters so far.
 6. The Wordmaster can block words at any time by filling in "Not ____". Everyone sees "Not SNAKE, not SNORE". A blocked word is out for the round. If it's the word the clue-giver typed, the contact is over.
 7. The clue-giver can't see what's being blocked during their contact until they lock in their word, and can't change it afterwards.
@@ -82,10 +89,12 @@ The server listens on the port in the `PORT` environment variable, or 3000 if th
 | You match a clue that gets through | 15 |
 | Your clue cracks the key word | 50 |
 | You match the key word clue | 40 |
-| As Wordmaster, you name the clue-giver's word during a contact | 10 |
-| As Wordmaster, you block any other word, during a contact or not | 1 |
+| As Wordmaster, you name the clue-giver's word during a contact, or they never give one | 10 |
+| As Wordmaster, you block any other dictionary word, during a contact or not | 1 |
 | You press Contact and then type nothing | −5 |
 
+- **Only dictionary words earn the 1 point.** Names, phrases and made-up words can still be blocked, for nothing. The 10 for naming the clue-giver's word is paid whatever kind of word it is.
+- **A silent clue-giver.** If they never give a word, nobody can say whether a block was right, so the Wordmaster gets the 10. It replaces the 1 point for one of the blocks in that contact, if there were any.
 - **The −5 is only for silence.** It doesn't apply if you typed something that didn't count, if the Wordmaster ended the contact first, or if you lost your connection.
 - **Voting to end.** Between rounds, and while the next key word is being chosen, anyone can vote to stop. Once more than half have, the rankings come up straight away.
 - **Joining or leaving mid-match** adds or removes a round. New players start on 0.
@@ -94,7 +103,10 @@ The server listens on the port in the `PORT` environment variable, or 3000 if th
 
 Where the rules left room, the game does this:
 
-- **Out of time while typing.** Whatever is in your box at zero counts, with typos corrected to the closest word. A few stray letters don't.
+- **Out of time while typing.** Whatever is in your box at zero is sent just as it is, even if the game is asking "did you mean…?". Nothing is swapped for a suggestion. A typo still matches if the other person's word is one the game would have suggested for it. The same goes for a half-typed block.
+- **Slow connections.** The server keeps up with what you're typing during a countdown, and each phone gets its full time. The result waits up to 2 seconds for the last letters.
+- **Dictionary words.** Unusual ones count, but the game asks first if yours looks like a typo of a common word. Common hyphenated words, such as T-shirt and yo-yo, count as one word.
+- **Misspelling the key word** doesn't get round the rule that it can't be blocked.
 - **A new letter clears waiting clues,** because most won't fit. If yours still does, one tap sends it again.
 - **Your guess gets blocked mid-countdown.** You can type another one.
 - **Voice clues** play for everyone when they're picked, and the countdown waits until the recording has played once.
@@ -109,7 +121,7 @@ Where the rules left room, the game does this:
 | --- | --- |
 | What everything scores | `POINTS` at the top of `server/room.js` |
 | Reading time, countdown choices, limits, number of players | `RULES`, just below it |
-| Names, slang and in-jokes the game should recognise | `server/extra-words.txt` |
+| Names, slang and in-jokes the game should recognise, and which of them count as dictionary words | `server/extra-words.txt` |
 | Ideas offered to the Wordmaster | `server/ideas.js` |
 | Colours and fonts | The top of `public/style.css` |
 
@@ -120,7 +132,7 @@ Restart the server after changing anything in `server`. While you're working on 
 The server is plain Node.js with one dependency, `ws`, for live connections. The page is plain JavaScript with [Preact](https://preactjs.com). There is no build step: what's in `public` is what the browser gets.
 
 - `server/room.js` is the rules, with no networking in it. It also decides what each player is allowed to see, so secrets never reach the wrong phone.
-- `server/words.js` handles spelling: the dictionary, corrections, and when two words count as the same.
+- `server/words.js` handles spelling: the dictionary, corrections, and when two words count as the same. `words.txt` holds everyday words and names, and `rare-words.txt` the unusual ones.
 - `server/index.js` serves the page, keeps everyone connected, and stores voice clues while the round lasts.
 - `public/play.js` is the main screen. `public/app.js` ties the screens together.
 
@@ -128,4 +140,4 @@ The server is plain Node.js with one dependency, `ws`, for live connections. The
 
 ## Credits
 
-The word list comes from [SCOWL and VarCon](http://wordlist.aspell.net) by Kevin Atkinson. The fonts are Dela Gothic One and Gabarito. The page uses Preact, htm and uqr. Their licences are in the `licenses` folder.
+The word lists come from [SCOWL and VarCon](http://wordlist.aspell.net) by Kevin Atkinson, and ENABLE by Alan Beale and M. Cooper, which is in the public domain. The fonts are Dela Gothic One and Gabarito. The page uses Preact, htm and uqr. Their licences are in the `licenses` folder.

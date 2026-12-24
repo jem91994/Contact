@@ -2,6 +2,7 @@
 //
 //   Browser -> server   { n: 7, do: 'contact', with: { id: 3, word: 'earth' } }
 //   Server -> browser   { re: 7, ok: {...} }  or  { re: 7, no: 'why not' }
+//                       (nothing, if it was sent without an n)
 //                       { view: {...}, effects: [...] }  whenever anything changes
 //
 // Games live in memory, so restarting the server ends them.
@@ -83,12 +84,13 @@ live.on('connection', (socket, request) => {
     }
     if (message?.ping) return send(socket, { pong: 1 });
     if (typeof message?.do !== 'string') return;
+    const answer = (body) => { if (message.n) send(socket, { re: message.n, ...body }); };
     try {
       if (!allowed(socket)) throw new Refused('Slow down a little.');
-      send(socket, { re: message.n, ok: run(socket, message.do, message.with ?? {}) ?? {} });
+      answer({ ok: run(socket, message.do, message.with ?? {}) ?? {} });
     } catch (error) {
       if (!(error instanceof Refused)) console.error(error);
-      send(socket, { re: message.n, no: error instanceof Refused ? error.message : 'Something went wrong. Try that again.' });
+      answer({ no: error instanceof Refused ? error.message : 'Something went wrong. Try that again.' });
     }
   });
 });
@@ -286,7 +288,13 @@ async function voice(request, response, [code, id]) {
     if (!AUDIO.includes(type)) return reply(response, 415, { error: 'That recording is in a format we can’t play.' });
     if (room.clips.size >= MAX_CLIPS_PER_ROUND) return reply(response, 429, { error: 'That’s a lot of recordings. Type this one.' });
     const body = await readBody(request, MAX_CLIP);
-    if (!body?.length) return reply(response, 413, { error: 'That recording is too long.' });
+    if (!body?.length) {
+      // Phones have been known to send nothing at all, which is a different problem from sending too much.
+      console.warn(`Refused a recording: ${body ? 'it was empty' : 'over 1 MB'} (${type}, ${request.headers['user-agent']})`);
+      return body
+        ? reply(response, 400, { error: 'That recording arrived with no sound in it. Try again, or type your clue.' })
+        : reply(response, 413, { error: 'That recording is too long.' });
+    }
     const details = clipDetails(request.headers['x-clip']);
     const clip = { id: randomBytes(9).toString('base64url'), by: player.id, type, body, ...details };
     room.clips.set(clip.id, clip);

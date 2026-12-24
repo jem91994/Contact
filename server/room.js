@@ -10,12 +10,16 @@
 // From the moment it starts, the clue-giver and any other guesser can answer, and
 // the Wordmaster can block. The clue-giver has to answer too, or it fails. They
 // don't see the blocks until they've locked in their word, so they can't dodge one.
+// When time runs out, whatever is still being typed is sent as it stands.
+//
+// The key word has to be in the dictionary. Any other word can be a name, or
+// something the game has never heard of, but blocking one of those earns nothing.
 //
 // A match is one round per player. Points add up across it, and it ends with the
 // final rankings, or sooner if most players vote to stop between rounds.
 
 import { randomBytes } from 'node:crypto';
-import { MAX_WORD, check, normalise, sameWord } from './words.js';
+import { MAX_WORD, check, isKnown, isListed, isReal, normalise, sameWord, suggest } from './words.js';
 import { ideas } from './ideas.js';
 
 export const RULES = {
@@ -27,7 +31,9 @@ export const RULES = {
   shortestKeyWord: 3,
   clueLength: 200,
   nameLength: 16,
-  lagGrace: 600, //           ms after zero in which words already on their way still count
+  suspense: 400, //           ms between zero and the result, even when every word is in
+  lagGrace: 700, //           the same when some phones haven't said they're done
+  lagLimit: 2000, //          and when one of those is typing, or has to be, in case their connection is slow
   finalePause: 7000, //       ms to take in the last round before the final rankings
 };
 
@@ -37,13 +43,14 @@ export const POINTS = {
   answer: 15, //     you match a clue that gets through
   keyClue: 50, //    your clue for the key word gets through
   keyAnswer: 40, //  you match it
-  block: 10, //      Wordmaster: naming the clue-giver's word during a contact
-  otherBlock: 1, //  Wordmaster: blocking any other word, in a contact or not
+  block: 10, //      Wordmaster: naming the clue-giver's word during a contact, or them never giving one
+  otherBlock: 1, //  Wordmaster: blocking any other dictionary word, in a contact or not
   otherBlockCap: 25, // the most those can add up to in one round (not in the instructions)
   silence: -5, //    pressing Contact and then typing nothing
 };
 
 const COLOURS = 12;
+const BARELY_STARTED = 4; // unfinished words shorter than this aren't worth guessing at
 const AWAY_TOO_LONG = 10 * 60_000;
 const EMPTY_TOO_LONG = 30 * 60_000;
 
@@ -234,7 +241,7 @@ export class Room {
       feed: [],
       nextItem: 1,
       used: [], // words that are out of play this round
-      said: [], // words from failed contacts, ready for the Wordmaster to block
+      said: [], // words from failed contacts, ready for the Wordmaster to block: { word, isKeyWord, checked }
       contacts: 0,
       contact: null,
       gained: new Map(), // player id -> points this round
@@ -304,10 +311,10 @@ export class Room {
     return [this.award(clue.by, forClue), ...matched.map((id) => this.award(id, forAnswer))];
   }
 
-  /** One point for a word that wasn't (yet) anyone's clue. Returns what it earned. */
-  awardOtherBlock() {
+  /** One point for a dictionary word that wasn't (yet) anyone's clue. Returns what it earned. */
+  awardOtherBlock(word) {
     const { round } = this;
-    const points = Math.min(POINTS.otherBlock, POINTS.otherBlockCap - round.otherBlocks);
+    const points = isReal(word) ? Math.min(POINTS.otherBlock, POINTS.otherBlockCap - round.otherBlocks) : 0;
     if (points <= 0) return 0;
     round.otherBlocks += points;
     this.award(round.wordmasterId, points);
@@ -321,6 +328,15 @@ export class Room {
     round.otherBlocks -= already;
     this.award(round.wordmasterId, POINTS.block - already);
     return { id: round.wordmasterId, points: POINTS.block };
+  }
+
+  /**
+   * The clue-giver never gave a word, so nobody can say whether a block was right.
+   * The Wordmaster gets the full 10, as if one of theirs had been.
+   */
+  awardNoWord(contact) {
+    if (!contact.nots.length) this.scoreOf(this.round.wordmasterId).blocks++;
+    return this.awardClueBlock(contact, contact.nots.find((not) => contact.paid.get(not)));
   }
 
   /** Whoever pressed Contact owes 5 if they never typed a thing. A dropped signal is let off. */
@@ -397,7 +413,7 @@ export class Room {
 
   retire(word, how) {
     this.round.used.push({ word, how });
-    this.round.said = this.round.said.filter((w) => !sameWord(w, word));
+    this.round.said = this.round.said.filter((s) => !sameWord(s.word, word));
   }
 
   isOut(word) {
@@ -406,22 +422,111 @@ export class Room {
 
   // -------------------------------------------------------------- contact
 
+  /**
+   * The countdown has ended here, but every phone sees it end a moment later, and
+   * its last letters take a moment to arrive. Each one says when its time is up,
+   * so nobody is cut off and nobody waits longer than they have to.
+   */
+  timeUp() {
+    const { contact } = this.round;
+    const late = this.now() - contact.endsAt;
+    const awaited = this.online().filter(({ id }) => !contact.done.has(id) && (contact.drafts.has(id) || !contact.answers.has(id)));
+    const matters = ({ id }) => contact.drafts.has(id) || id === contact.starterId || id === this.clue(contact.clueId).by;
+    const patience = awaited.some(matters) ? RULES.lagLimit : awaited.length ? RULES.lagGrace : RULES.suspense;
+    if (late >= patience) {
+      this.finishContact();
+      return;
+    }
+    const next = [0, RULES.suspense, RULES.lagGrace, RULES.lagLimit].find((ms) => ms > late); // timers can go off a hair early
+    contact.stop();
+    contact.stop = this.later(next - late, () => this.timeUp());
+  }
+
+  /**
+   * What was still being typed when time ran out, exactly as it stands. Returns
+   * the Wordmaster's last block, if any, and who sent a word nobody could check.
+   */
+  takeDrafts(contact, clue) {
+    const { round, prefix } = this;
+    const unchecked = new Set();
+    let lastBlock = null;
+    for (const [id, raw] of contact.drafts) {
+      const word = normalise(raw);
+      const isWhole = isListed(raw) || isReal(word);
+      const isTry = word.length > 1 && word.length <= MAX_WORD && (word.startsWith(prefix)
+        ? word !== prefix || isKnown(word) // the revealed letters by themselves aren't a word yet, unless they are
+        : !isWhole && word.length >= BARELY_STARTED && suggest(word, prefix).length > 0); // a slip in the revealed letters
+      if (id === round.wordmasterId) {
+        if (isTry && !this.isOut(word) && !this.givesAwayKeyWord(word)) lastBlock = word;
+        continue;
+      }
+      contact.tried.add(id);
+      const isGiver = id === clue.by;
+      const answered = contact.answers.has(id);
+      if (!isTry || (answered && (isGiver || !isWhole))) continue; // half a word doesn't replace a whole one
+      if (this.isOut(word) && !(isGiver && contact.nots.some((not) => sameWord(not, word)))) continue;
+      contact.answers.set(id, word);
+      if (!isListed(raw)) unchecked.add(id);
+    }
+    return { lastBlock, unchecked };
+  }
+
+  /**
+   * Compares what everyone typed. Returns { word } and either { blocked } or { matched }.
+   *
+   * There was no time to ask about a typo, so an unchecked word also counts as the
+   * word the other person gave, if that's one the game would have suggested. When
+   * both are unchecked, its first suggestion for each has to be the same.
+   */
+  settleContact(contact, clue, { lastBlock, unchecked }) {
+    const { answers, nots } = contact;
+    const { prefix } = this;
+    const inPlay = (word) => !this.isOut(word) || nots.some((not) => sameWord(not, word));
+    const entry = (word, isUnchecked) => ({ word, maybe: isUnchecked && word.length >= BARELY_STARTED ? suggest(word, prefix).filter(inPlay) : [] });
+    const typed = new Map([...answers].map(([id, word]) => [id, entry(word, unchecked.has(id))]));
+    const giver = typed.get(clue.by);
+    if (!giver) return { word: null, matched: [] };
+
+    const others = [...typed.keys()].filter((id) => id !== clue.by);
+    const last = lastBlock && entry(lastBlock, !isKnown(lastBlock));
+    let alike = null;
+    for (const [i, word] of [giver.word, ...giver.maybe].entries()) {
+      if (!word.startsWith(prefix)) continue; // a slip in the revealed letters: only what they meant can count
+      const guesses = ({ maybe }) => (!unchecked.has(clue.by) ? maybe : i === 1 ? maybe.slice(0, 1) : []);
+      const means = (them) => [them.word, ...guesses(them)].some((w) => sameWord(w, word));
+      if (i < 2 && (nots.some((not) => sameWord(not, word)) || (last && means(last)))) return { word, blocked: true, matched: [] };
+      const matched = others.filter((id) => means(typed.get(id)));
+      if (!matched.length) continue;
+      if (isKnown(word) || matched.some((id) => answers.get(id) === word)) return { word, matched };
+      alike ??= { word, matched }; // two misspellings of something: look for the word they both meant
+    }
+    return alike ?? { word: giver.word, matched: [] };
+  }
+
   /** Time's up: compare what was typed. */
   finishContact() {
     const { round } = this;
     const { contact } = round;
     const { answers } = contact;
+    const clue = this.clue(contact.clueId);
+    const drafts = this.takeDrafts(contact, clue);
+    const { word, matched, blocked } = this.settleContact(contact, clue, drafts);
+
+    const { lastBlock, unchecked } = drafts;
+    if (lastBlock) {
+      const named = blocked && !contact.nots.some((not) => sameWord(not, word)) ? word : lastBlock;
+      this.putOut(named);
+      if (named !== word) contact.paid.set(named, this.awardOtherBlock(named));
+    }
+    if (blocked) {
+      this.blockContact(word);
+      return;
+    }
     contact.stop();
     round.contact = null;
 
-    const clue = this.clue(contact.clueId);
-    const word = answers.get(clue.by) ?? null; // null when the clue-giver ran out of time
     const others = [...new Set([contact.starterId, ...answers.keys()])].filter((id) => id !== clue.by);
-    const tries = others.map((id) => {
-      const said = answers.get(id) ?? null;
-      return { by: id, word: said, matched: Boolean(word && said && sameWord(said, word)) };
-    });
-    const matched = tries.filter((t) => t.matched).map((t) => t.by);
+    const tries = others.map((id) => ({ by: id, word: answers.get(id) ?? null, matched: matched.includes(id) }));
     Object.assign(clue, { word, tries });
     const result = { clueId: clue.id, by: clue.by, word, tries, matched };
 
@@ -430,11 +535,15 @@ export class Room {
       round.count.misses++;
       // Nothing is blocked automatically. The Wordmaster has to choose to block
       // these, and can't block the key word, which is a hint in itself.
-      for (const said of [word, ...tries.map((t) => t.word)]) {
-        if (!said || this.isOut(said) || round.said.some((w) => sameWord(w, said))) continue;
-        round.said.push(said);
+      for (const id of [clue.by, ...others]) {
+        const said = answers.get(id);
+        const checked = !unchecked.has(id);
+        if (!said || (!checked && said.length < BARELY_STARTED)) continue;
+        if (this.isOut(said) || round.said.some((s) => sameWord(s.word, said))) continue;
+        round.said.push({ word: said, isKeyWord: this.givesAwayKeyWord(said), checked });
       }
-      this.changed([{ type: 'miss', ...result, points: this.chargeSilence(contact) }]);
+      const points = [...(word ? [] : [this.awardNoWord(contact)]), ...this.chargeSilence(contact)];
+      this.changed([{ type: 'miss', ...result, points }]);
       return;
     }
 
@@ -459,11 +568,27 @@ export class Room {
 
     round.revealed++;
     this.post({ kind: 'letter', prefix: this.prefix });
-    round.said = round.said.filter((w) => w.startsWith(this.prefix));
+    round.said = round.said.filter((s) => s.word.startsWith(this.prefix));
     // Most waiting clues won't fit the new letters, and only their authors know
     // which do. They're cleared, and the author can send one again with a tap.
     for (const other of this.openClues()) other.status = 'cleared';
     this.changed([{ type: 'match', ...result, points, prefix: this.prefix }]);
+  }
+
+  /** The key word can't be blocked, and neither can a misspelling that would point away from it. */
+  givesAwayKeyWord(word) {
+    const key = this.round.word;
+    return sameWord(word, key) || (!isKnown(word) && !isReal(word) && suggest(word, this.prefix).some((w) => sameWord(w, key)));
+  }
+
+  /** "Not SNAKE", for everyone to see. */
+  putOut(word) {
+    const { round } = this;
+    round.count.blocks++;
+    this.scoreOf(round.wordmasterId).blocks++;
+    this.retire(word, 'block');
+    this.post({ kind: 'not', by: round.wordmasterId, word });
+    round.contact?.nots.push(word);
   }
 
   /** The Wordmaster has named the word the clue-giver typed, so the contact is over. */
@@ -489,6 +614,7 @@ export class Room {
     const { contact } = round;
     if (!contact) return;
     contact.answers.delete(player.id);
+    contact.drafts.delete(player.id);
     const giver = this.clue(contact.clueId).by;
     if (contact.starterId === player.id) contact.starterId = [...contact.answers.keys()].find((id) => id !== giver) ?? null;
     if (contact.starterId && giver !== player.id) return;
@@ -586,7 +712,7 @@ export class Room {
       prefix: round.word ? this.prefix : '',
       word: over || isWordmaster ? round.word : null,
       used: round.used.filter((u) => !isHidden(u.word)),
-      said: isWordmaster ? round.said.map((word) => ({ word, isKeyWord: sameWord(word, round.word) })) : [],
+      said: isWordmaster ? round.said : [],
       feed: round.feed
         .filter((item) => item.kind !== 'not' || !isHidden(item.word))
         .map((item) => (item.kind === 'clue' ? this.clueFor(item, isHidden) : item)),
@@ -664,12 +790,12 @@ const ACTIONS = {
     return { word };
   },
 
+  /** One word from the dictionary: no names, no phrases, nothing made up. */
   pickWord(player, { word, sure }) {
     if (this.phase !== 'picking') refuse('The key word is already set.');
     if (player.id !== this.round.wordmasterId) refuse('Only the Wordmaster picks the key word.');
-    const settled = settle(word, sure);
+    const settled = settleKeyWord(word, sure);
     if (settled.confirm) return settled;
-    if (settled.word.length < RULES.shortestKeyWord) refuse('Pick a word with at least three letters.');
     this.round.word = settled.word;
     this.round.startedAt = this.now();
     this.match.endVotes.clear();
@@ -745,27 +871,48 @@ const ACTIONS = {
       answers: new Map(), // player id -> the word they typed
       bounced: new Map(), // player id -> their word, if it was blocked under them
       tried: new Set(), //   everyone who typed anything at all
+      drafts: new Map(), //  player id -> what's in their box, in case time runs out before they send it
+      done: new Set(), //    players whose own countdown has ended, so their box won't change any more
       nots: [], //           words blocked since this contact started
-      paid: new Map(), //    which of those scored as ordinary blocks, and how much
-      stop: this.later(endsAt + RULES.lagGrace - now, () => this.finishContact()),
+      paid: new Map(), //    what each of those has scored as an ordinary block
+      stop: this.later(endsAt - now, () => this.timeUp()),
     };
     this.changed([{ type: 'contact', id, by: player.id }]);
   },
 
+  /**
+   * What's in someone's box so far. It's only used if time runs out, and nobody else
+   * hears about it. `last` means the countdown has just ended on their phone.
+   */
+  draft(player, { n, word, last }) {
+    const contact = this.round?.contact;
+    if (!contact || contact.n !== n || contact.done.has(player.id)) return;
+    const text = String(word ?? '').slice(0, 2 * MAX_WORD);
+    // One that turns up just after the answer it became, or once a clue-giver is locked in, means nothing.
+    const answer = contact.answers.get(player.id);
+    const isOld = answer && (normalise(text) === answer || this.clue(contact.clueId).by === player.id);
+    if (normalise(text) && !isOld) contact.drafts.set(player.id, text);
+    else contact.drafts.delete(player.id);
+    if (!last) return;
+    contact.done.add(player.id);
+    this.timeUp();
+  },
+
   /** Any guesser's word for the clue being contacted, the clue-giver's included. */
-  answer(player, { word, sure, buzzer }) {
+  answer(player, { word, sure }) {
     const round = this.asGuesser(player);
     const contact = round.contact ?? refuse('That countdown is over.');
     const clue = this.clue(contact.clueId);
     const isGiver = clue.by === player.id;
-    if (contact.answers.has(player.id)) {
-      if (buzzer) return {};
-      if (isGiver) refuse('You’ve already locked in your word.');
-    }
+    if (isGiver && contact.answers.has(player.id)) refuse('You’ve already locked in your word.');
     if (normalise(word)) contact.tried.add(player.id);
 
-    const settled = buzzer ? atTheBuzzer(word, this.prefix) : settle(word, sure, this.prefix);
-    if (!settled.word) return settled;
+    const settled = settle(word, sure, this.prefix);
+    if (settled.confirm) {
+      ACTIONS.draft.call(this, player, { n: contact.n, word }); // still counts if time runs out while they decide
+      return settled;
+    }
+    contact.drafts.delete(player.id);
     if (isGiver && contact.nots.some((not) => sameWord(not, settled.word))) {
       this.blockContact(settled.word); // the Wordmaster had already named it
       return {};
@@ -787,34 +934,31 @@ const ACTIONS = {
 
   // Wordmaster
 
-  /** "Not SNAKE": puts a word out of play for the round, whoever was thinking of it. */
-  block(player, { word, sure, buzzer }) {
+  /** Puts a word out of play for the round, whoever was thinking of it. */
+  block(player, { word, sure }) {
     const round = this.asWordmaster(player);
+    const { contact } = round;
     const isKeyWord = (w) => sameWord(w, round.word);
     if (isKeyWord(normalise(word))) refuse(KEY_WORD_BLOCK);
 
-    const settled = buzzer ? atTheBuzzer(word, this.prefix) : settle(word, sure, this.prefix);
+    const settled = settle(word, sure, this.prefix);
     if (settled.confirm) {
       const { confirm } = settled;
       if (confirm.best && isKeyWord(confirm.best)) refuse(KEY_WORD_BLOCK);
       const options = [confirm.best, ...confirm.others].filter((w) => w && !isKeyWord(w));
+      if (options.length < (confirm.best ? 1 : 0) + confirm.others.length) confirm.keep = false; // too close to the key word
       if (!options.length && !confirm.keep) refuse(startsWith(this.prefix));
       Object.assign(confirm, { best: options[0] ?? null, others: options.slice(1) });
+      ACTIONS.draft.call(this, player, { n: contact?.n, word });
       return settled;
     }
-    if (!settled.word) return settled;
-    if (isKeyWord(settled.word)) refuse(KEY_WORD_BLOCK);
+    if (this.givesAwayKeyWord(settled.word)) refuse(KEY_WORD_BLOCK);
     this.refuseUsed(settled.word);
 
-    round.count.blocks++;
-    this.scoreOf(player.id).blocks++;
-    this.retire(settled.word, 'block');
-    this.post({ kind: 'not', by: player.id, word: settled.word });
-    const { contact } = round;
+    this.putOut(settled.word);
     if (contact) {
-      contact.nots.push(settled.word);
-      const clue = this.clue(contact.clueId);
-      const answer = contact.answers.get(clue.by);
+      contact.drafts.delete(player.id);
+      const answer = contact.answers.get(this.clue(contact.clueId).by);
       if (answer && sameWord(answer, settled.word)) {
         this.blockContact(answer);
         return settled;
@@ -826,8 +970,8 @@ const ACTIONS = {
         contact.bounced.set(id, theirs);
       }
     }
-    const points = this.awardOtherBlock();
-    if (contact) contact.paid.set(settled.word, points);
+    const points = this.awardOtherBlock(settled.word);
+    contact?.paid.set(settled.word, points);
     this.changed([{ type: 'not', word: settled.word }]);
     return settled;
   },
@@ -888,12 +1032,18 @@ const ACTIONS = {
   },
 };
 
-/** Turns what someone typed into a word, or into a question to ask them first. */
-function settle(raw, sure, prefix = '') {
+/** The letters of what someone typed, if there's a word's worth of them. */
+function letters(raw) {
   const typed = normalise(raw);
   if (!typed) refuse(String(raw ?? '').trim() ? 'Use letters from A to Z.' : 'Type a word first.');
   if (typed.length < 2) refuse('Use a word with at least two letters.');
   if (typed.length > MAX_WORD) refuse('That word is too long.');
+  return typed;
+}
+
+/** Turns what someone typed into a word, or into a question to ask them first. */
+function settle(raw, sure, prefix) {
+  const typed = letters(raw);
   if (sure) {
     if (!typed.startsWith(prefix)) refuse(startsWith(prefix));
     return { word: typed };
@@ -903,17 +1053,16 @@ function settle(raw, sure, prefix = '') {
   return result.word ? result : { confirm: result };
 }
 
-/**
- * Someone was still typing when time ran out. A finished word counts, and a typo
- * is taken as its best correction, since there's no time left to ask.
- */
-function atTheBuzzer(raw, prefix) {
-  const typed = normalise(raw);
-  if (typed.length < 2 || typed.length > MAX_WORD) return {};
-  const { word, best, keep, wrongStart } = check(raw, prefix);
-  if (word) return { word };
-  if (wrongStart || typed.length < 4) return {}; // barely started
-  return { word: best ?? (keep ? typed : undefined) };
+/** The same for the key word, which has to be in the dictionary however sure they are. */
+function settleKeyWord(raw, sure) {
+  const typed = letters(raw);
+  if (typed.length < RULES.shortestKeyWord) refuse('Pick a word with at least three letters.');
+  if (sure && isReal(typed)) return { word: typed };
+  const result = check(raw, '', { realOnly: true });
+  if (result.word) return result;
+  if (/\S\s+\S/.test(String(raw).trim())) refuse('The key word has to be a single word, with no spaces.');
+  if (!result.best || isKnown(typed)) refuse(`${typed} isn’t in the dictionary. Names and made-up words can’t be the key word.`);
+  return { confirm: result };
 }
 
 const KEY_WORD_BLOCK = 'That’s your key word, so you can’t block it.';

@@ -334,6 +334,7 @@ abruption7
 abruptions7
 abruptly3
 abruptness4
+abs3
 absalom9
 abscess3
 abscessed3
@@ -527,6 +528,8 @@ academism7
 academisms7
 academy3
 acadia9
+acai6
+acais6
 acaleph7
 acanthaceous7
 acanthocephalan7
@@ -1432,6 +1435,7 @@ admeasurement7
 admeasures7
 admeasuring7
 admen5
+admin3
 adminicle7
 administer2
 administered2
@@ -1449,6 +1453,7 @@ administrative2
 administratively5
 administrator3
 administrators3
+admins5
 admirabilities7
 admirability7
 admirable2
@@ -1544,9 +1549,9 @@ adornments3
 adorns3
 adown7
 adrenal5
-adrenalin9=adrenaline
+adrenalin5=adrenaline
 adrenaline4
-adrenalins9
+adrenalins6
 adrenals5
 adrenergic6
 adrenocorticotropic7
@@ -1742,7 +1747,6 @@ aeon3=eon
 aeonian7=eonian
 aeonism7=eonism
 aeons3=eons
-aeq7
 aerate5
 aerated5
 aerates5
@@ -2012,10 +2016,10 @@ afrikaans9
 afrikaner9
 afrikaners9
 afrit7
-afro9
+afro4
 afrocentric9
 afrocentrism9
-afros9
+afros6
 aft5
 after1
 afterbirth5
@@ -2049,6 +2053,8 @@ aftermaths3
 aftermost7
 afternoon1
 afternoons2
+afterparties6
+afterparty6
 afterpiece7
 afterpieces7
 afters6
@@ -2397,6 +2403,7 @@ aimlessness5
 aims1
 ain7
 ainu9
+aioli6
 aiolis7
 air1
 airbag6
@@ -2486,6 +2493,7 @@ airshow6
 airshows6
 airsick5
 airsickness5
+airsoft5
 airspace4
 airspeed6
 airspeeds7
@@ -2528,7 +2536,8 @@ akhmatova9
 akihito9
 akimbo5
 akin2
-akita9
+akita6
+akitas6
 akiva9
 akkad9
 akron9
@@ -2854,7 +2863,7 @@ alimented6
 alimenting6
 aliments6
 alimony3
-aline9=align
+aline9
 alioth9
 aliped7
 aliphatic7
@@ -3564,6 +3573,8 @@ american8
 americana8
 americanism8
 americanisms8
+americano5
+americanos6
 americans8
 americas9
 americium6
@@ -3722,6 +3733,7 @@ amoxicillin6
 amoxicillins7
 amp2
 amparo9
+amped5
 ampelopsis7
 amperage5
 ampere3
@@ -3939,6 +3951,7 @@ anagrammatizes7
 anagrammatizing7
 anagrams4
 anaheim9
+anal0
 analcite7
 analecta7
 analects7
@@ -4154,6 +4167,7 @@ androclinium7
 androecium7
 androgen5
 androgenic6
+androgens6
 androgyne7
 androgynes7
 androgynous5
@@ -4329,6 +4343,7 @@ angry1
 angst3
 angstrom5
 angstroms5
+angsty6
 anguilla9
 anguilliform7
 anguine7
@@ -4363,6 +4378,7 @@ aniler7
 anilest7
 anilin7
 aniline6
+anilingus0
 anility7
 anils7
 anima7
@@ -4401,7 +4417,10 @@ animatism7
 animato7
 animator5
 animators5
+animatronic6
+animatronics6
 anime5
+animes6
 animism5
 animist5
 animistic5
@@ -5042,6 +5061,8 @@ antiradical7
 antirational7
 antirejection7
 antireligious7
+antiretroviral5
+antiretrovirals6
 antirevolutionary7
 antirrhinum6
 antirrhinums6
@@ -5146,6 +5167,8 @@ anurans7
 anuria7
 anurias7
 anurous7
+anus0
+anuses0
 anvil3
 anvils3
 anxieties3
@@ -5434,6 +5457,7 @@ apotheosized7
 apotheosizes7
 apotheosizing7
 apotropaic7
+app2
 appal2=appall
 appalachia9
 appalachian9
@@ -6378,8 +6402,10 @@ arrowworms7
 arrowy7
 arroyo5
 arroyos5
-arse2
+arse0=ass
 arsed6
+arsehole0=asshole
+arseholes0=assholes
 arsenal3
 arsenals3
 arsenate7
@@ -6391,7 +6417,7 @@ arsenious7
 arsenite7
 arsenopyrite7
 arsenopyrites7
-arses3
+arses0=asses
 arsine7
 arsines7
 arsing6
@@ -6536,6 +6562,8 @@ asafetidas7
 asafoetida7=asafetida
 asafoetidas7=asafetidas
 asama9
+asana6
+asanas6
 asarum7
 asbestos3
 asbestoses7
@@ -6639,7 +6667,8 @@ ashtrays3
 ashurbanipal9
 ashy5
 asia8
-asiago9
+asiago6
+asiagos6
 asian8
 asians8
 asiatic9
@@ -6738,6 +6767,7 @@ aspirins3
 asps5
 asquint7
 asquith9
+ass0
 assad9
 assagai7
 assagais7
@@ -6806,6 +6836,7 @@ assertive3
 assertively4
 assertiveness4
 asserts2
+asses0
 assess2
 assessable7
 assessed2
@@ -6822,6 +6853,8 @@ asseverated5
 asseverates5
 asseverating5
 asseveration6
+asshole0
+assholes0
 assibilate7
 assibilated7
 assibilates7
@@ -7045,7 +7078,8 @@ astrophysicist5
 astrophysicists5
 astrophysics5
 astrosphere7
-astroturf8
+astroturf6
+astroturfing6
 asturias9
 astute3
 astutely3
@@ -7405,6 +7439,8 @@ audient7
 audile7
 audiles7
 audio2
+audiobook4
+audiobooks5
 audiocassette7
 audiocassettes7
 audiogenic7
@@ -7650,6 +7686,10 @@ autochthones7
 autochthonous7
 autoclave6
 autoclaves6
+autocomplete6
+autocorrect5
+autocorrected6
+autocorrects6
 autocorrelation7
 autocracies3
 autocracy3
@@ -7663,10 +7703,13 @@ autocue7
 autodidact6
 autodidactic7
 autodidacts6
+autoerotic0
 autoeroticism7
 autoeroticisms7
 autoerotism7
 autoerotisms7
+autofocus6
+autofocuses6
 autogamies7
 autogamy7
 autogeneses7
@@ -7699,6 +7742,7 @@ autolyzes7
 automaker6
 automakers6
 automat7
+automata5
 automate2
 automated2
 automates2
@@ -7739,6 +7783,7 @@ autopilot5
 autopilots5
 autoplasties7
 autoplasty7
+autoplay6
 autopsied3
 autopsies3
 autopsist7
@@ -7749,6 +7794,7 @@ autoradiographs7
 autorotation7
 autoroute7
 autos3
+autosomal5
 autosome7
 autosomes7
 autostability7
@@ -7772,6 +7818,9 @@ autotroph7
 autotrophic7
 autotrophs7
 autotruck7
+autotune6
+autotuned6
+autotunes6
 autotype7
 autotypes7
 autoworker4
@@ -7976,6 +8025,8 @@ awnings3
 awns6
 awoke3
 awoken3
+awol5
+awols6
 awry3
 aws9
 ax2
@@ -8018,6 +8069,8 @@ axseeds7
 axum9
 ayah6
 ayahs6
+ayahuasca6
+ayahuascas6
 ayala9
 ayatollah5
 ayatollahs5
@@ -8028,7 +8081,10 @@ ayin7
 ayins7
 aymara9
 ayrshire9
-ayurveda9
+ayurveda5
+ayurvedas6
+ayurvedic6
+ayurvedics6
 ayyubid9
 azalea3
 azaleas3
@@ -8173,6 +8229,8 @@ backache5
 backaches5
 backbeat7
 backbench6
+backbencher6
+backbenchers6
 backbenches6
 backbend7
 backbends7
@@ -8198,6 +8256,8 @@ backcomb6
 backcombed6
 backcombing6
 backcombs6
+backcountries6
+backcountry5
 backcourt7
 backcross7
 backcrossed7
@@ -8211,6 +8271,8 @@ backdoor6
 backdrop4
 backdrops4
 backed1
+backend5
+backends6
 backer3
 backers3
 backfield5
@@ -8220,6 +8282,8 @@ backfire3
 backfired3
 backfires3
 backfiring3
+backflip5
+backflips6
 backflow7
 backflows7
 backgammon3
@@ -8244,6 +8308,7 @@ backlash3
 backlashes3
 backless5
 backlight7
+backlit6
 backlog2
 backlogged3
 backlogging3
@@ -8378,6 +8443,9 @@ bacteroids7
 bactria9
 baculiform7
 bad1
+badass3
+badassed6
+badasses6
 badder3
 badderlocks7
 baddest3
@@ -8508,7 +8576,8 @@ baize5
 bake2
 baked2
 bakehouse7
-bakelite9
+bakelite6
+bakelites6
 baker3
 bakeries3
 bakers3
@@ -8617,8 +8686,10 @@ ballcarrier7
 ballcock6
 ballcocks6
 balled3
+baller5
 ballerina3
 ballerinas3
+ballers6
 ballet2
 balletic6
 balletomane7
@@ -8762,6 +8833,8 @@ bandleader6
 bandleaders6
 bandmaster6
 bandmasters6
+bandmate6
+bandmates6
 bandog7
 bandoleer5
 bandoleers5
@@ -8794,6 +8867,7 @@ bang2
 bangalore9
 banged3
 banger6
+bangers6
 banging3
 bangkok9
 bangladesh9
@@ -8857,8 +8931,8 @@ bannerets7
 bannerol7
 banners3
 banning2
-bannister9=banister
-bannisters4=banisters
+bannister5=banister
+bannisters6=banisters
 bannock6
 bannocks6
 banns5
@@ -9010,12 +9084,17 @@ barcelona9
 barchan7
 barclay9
 barclays9
+barcode5
+barcoded6
+barcodes6
 bard3
 barde7
 bardeen9
 bardic6
 bards3
 bare2
+bareback3
+barebacked6
 bared3
 barefaced5
 barefacedly6
@@ -9058,6 +9137,8 @@ barhop6
 barhopped6
 barhopping6
 barhops6
+bariatric5
+bariatrics6
 baric7
 barilla7
 barillas7
@@ -9220,8 +9301,11 @@ barrows5
 barry9
 barrymore9
 bars1
+barstool6
+barstools6
 bartender3
 bartenders3
+bartending6
 barter3
 bartered3
 barterer6
@@ -9366,6 +9450,7 @@ bassos5
 basswood6
 basswoods6
 bast5
+bastard0
 bastardisation6=bastardization
 bastardisations6=bastardizations
 bastardise5=bastardize
@@ -9379,6 +9464,7 @@ bastardized5
 bastardizes5
 bastardizing5
 bastardly7
+bastards0
 bastardy6
 baste3
 basted3
@@ -9389,6 +9475,11 @@ bastille7
 bastinade7
 bastinaded7
 bastinades7
+bastinado7
+bastinadoed7=bastinaded
+bastinadoes7=bastinades
+bastinadoing7
+bastinados7
 basting3
 bastings7
 bastion5
@@ -9599,6 +9690,7 @@ beachfront6
 beachhead5
 beachheads5
 beaching3
+beachside6
 beachwear6
 beacon3
 beacons3
@@ -9624,6 +9716,8 @@ beakers3
 beaks3
 beam2
 beamed3
+beamer6
+beamers6
 beamier7
 beamiest7
 beaming3
@@ -9680,6 +9774,8 @@ bearwood7
 bearwoods7
 beasley9
 beast2
+beastie5
+beasties6
 beastings7
 beastlier5
 beastliest5
@@ -9688,6 +9784,12 @@ beastly5
 beasts2
 beat2
 beatable6
+beatbox6
+beatboxer6
+beatboxers6
+beatboxes6
+beatboxing6
+beatboxings6
 beaten2
 beater3
 beaters3
@@ -10266,6 +10368,8 @@ belshazzar9
 belt2
 beltane9
 belted3
+belter6
+belters6
 belting3
 beltings7
 belts3
@@ -10354,6 +10458,8 @@ benefit1
 benefited3
 benefiting3
 benefits1
+benefitted5
+benefitting5
 benelux9
 benempt7
 benet9
@@ -10401,9 +10507,11 @@ benthic7
 benthos7
 benthoses7
 bentley9
+bento5
 benton9
 bentonite6
 bentonites7
+bentos6
 bents3
 bentwood6
 benumb5
@@ -10420,6 +10528,8 @@ benzoate7
 benzoates7
 benzocaine7
 benzocaines7
+benzodiazepine6
+benzodiazepines6
 benzofuran7
 benzofurans7
 benzoic7
@@ -10620,6 +10730,8 @@ bestializing7
 bestially6
 bestiaries5
 bestiary5
+bestie6
+besties6
 besting3
 bestir5
 bestirred5
@@ -10808,6 +10920,7 @@ bibb7
 bibber7
 bibcock7
 bibelot7
+bibimbap6
 bible2
 bibles4
 biblical2
@@ -11092,6 +11205,7 @@ biltongs7
 bimah7
 bimanous7
 bimbo4
+bimbos0
 bimestrial7
 bimetal7
 bimetallic6
@@ -11126,9 +11240,11 @@ bine7
 bines7
 binge4
 binged4
+bingeing6
 binger7
 binges4
 binghi7
+binging6=bingeing
 bingle3
 bingled3
 bingles3
@@ -11151,6 +11267,7 @@ bins3
 binturong7
 binturongs7
 binucleate7
+bio3
 bioastronautics7
 biocatalyst7
 biocatalysts7
@@ -11171,6 +11288,8 @@ biodegrade6
 biodegraded6
 biodegrades6
 biodegrading6
+biodiesel5
+biodiesels6
 biodiversity5
 biodynamics7
 bioecology7
@@ -11184,6 +11303,9 @@ bioethics6
 biofeedback5
 biofilm6
 biofilms6
+biofuel5
+biofueled6
+biofuels5
 biogas7
 biogen7
 biogeneses7
@@ -11202,6 +11324,9 @@ biographical3
 biographically6
 biographies3
 biography2
+biohazard5
+biohazards6
+bioinformatics5
 bioko9
 biologic6
 biological2
@@ -11215,12 +11340,15 @@ biolysis7
 biomarker6
 biomarkers6
 biomass6
+biomaterial6
+biomaterials6
 biome7
 biomechanical7
 biomechanics7
 biomedical5
 biomedicine7
 biomedicines7
+biomes7
 biometric7
 biometrics7
 biometry7
@@ -11249,6 +11377,8 @@ biorhythm5
 biorhythmic7
 biorhythms5
 bios6
+bioscience6
+biosciences6
 bioscope7
 bioscopes7
 bioscopy7
@@ -11350,7 +11480,8 @@ birled7
 birling7
 birls7
 birmingham9
-biro9
+biro6
+biros6
 birr7
 birred7
 birring7
@@ -11377,9 +11508,12 @@ birthstone5
 birthstones5
 birthwort7
 birthworts7
+biryani6
+biryanis6
 bis6
 biscay9
 biscayne9
+biscotti6
 biscuit2
 biscuits2
 bise7=bize
@@ -11430,10 +11564,14 @@ bisulfate7
 bit1
 bitartrate7
 bitartrates7
+bitch0
+bitched0
+bitches0
 bitchier4
 bitchiest4
 bitchily6
 bitchiness6
+bitching0
 bitchy4
 bitcoin5
 bitcoins5
@@ -11503,6 +11641,8 @@ bizarrely5
 bizarreness7
 bizarrenesses7
 bizarrerie7
+bizarro5
+bizarros6
 bize7
 bizet9
 bjerknes9
@@ -11956,6 +12096,10 @@ blogged3
 blogger3
 bloggers3
 blogging3
+blogosphere5
+blogospheres6
+blogpost6
+blogposts6
 blogs3
 bloke6
 blokes6
@@ -12066,6 +12210,8 @@ blouses3
 blousing3
 blouson7
 blow1
+blowback5
+blowbacks6
 blower5
 blowers5
 blowfish7
@@ -12082,6 +12228,8 @@ blowier6
 blowies3
 blowiest6
 blowing2
+blowjob0
+blowjobs0
 blowlamp6
 blowlamps6
 blown2
@@ -12136,6 +12284,8 @@ bluebottle5
 bluebottles5
 bluecoat7
 blued3
+bluefin6
+bluefins6
 bluefish5
 bluefishes5
 bluegill6
@@ -12145,6 +12295,8 @@ blueing4=bluing
 blueish6
 bluejacket5
 bluejackets5
+bluejay6
+bluejays6
 bluejeans6
 blueness6
 bluenose5
@@ -12292,6 +12444,8 @@ boatswains5
 boatyard6
 boatyards6
 bob2
+boba5
+bobas6
 bobbed3
 bobbery7
 bobbi9
@@ -12304,6 +12458,8 @@ bobbins3
 bobbitt9
 bobble5
 bobbled5
+bobblehead6
+bobbleheads6
 bobbles5
 bobbling5
 bobby5
@@ -12376,6 +12532,7 @@ bodysuits6
 bodysurf7
 bodywork3
 boeing9
+boelter7=belter
 boeotia9
 boeotian9
 boer9
@@ -12476,12 +12633,15 @@ bollixes6
 bollixing6
 bollocking6
 bollockings6
+bollocks0
 bolls5
 bollworm7
 bollworms7
 bollywood9
 bolo7
 bologna3
+bolognese6
+bologneses6
 bolometer7
 bolometers7
 bolos7
@@ -12553,6 +12713,7 @@ bonbons5
 bonce6
 bonces6
 bond2
+bondage0
 bonded3
 bondholder6
 bondholders6
@@ -12578,6 +12739,8 @@ bonehead5
 boneheaded6
 boneheads5
 boneless5
+boner0
+boners0
 bones2
 boneset7
 bonesets7
@@ -12615,7 +12778,7 @@ bonner9
 bonnet3
 bonnets3
 bonneville9
-bonnie9=bonny
+bonnie9
 bonnier5
 bonniest5
 bonny5
@@ -12634,11 +12797,19 @@ bonza3
 bonze3
 bonzer3
 boo3
+boob0
+boobed0
 boobies5
+boobing0
+boobs0
 booby3
 boodle5
 boodles5
 booed3
+boogaloo6
+boogalooed6
+boogalooing6
+boogaloos6
 booger6
 boogers6
 boogeyman6
@@ -12725,6 +12896,8 @@ boomers6
 booming3
 boomkin7
 booms3
+boomtown6
+boomtowns6
 boon3
 boondocks4
 boondoggle5
@@ -12754,6 +12927,8 @@ boosts3
 boot1
 bootblack5
 bootblacks5
+bootcamp5
+bootcamps6
 booted3
 bootee3
 bootees3
@@ -12825,6 +13000,7 @@ borderers7
 bordering3
 borderland5
 borderlands5
+borderless6
 borderline2
 borderlines3
 borders3
@@ -12924,6 +13100,7 @@ bostons9
 bosun6=boatswain
 bosuns6=boatswains
 boswell9
+bot3
 botanic6
 botanical3
 botanically6
@@ -13018,6 +13195,8 @@ bouillon5
 bouillons5
 boulder3
 bouldered7
+bouldering6
+boulderings6
 boulders3
 boule7
 boules6
@@ -13159,6 +13338,8 @@ bowsprit5
 bowsprits5
 bowstring5
 bowstrings5
+bowtie6
+bowties6
 bowwow6
 bowwows6
 bowyer7
@@ -13296,6 +13477,8 @@ brahmanisms9
 brahmans9
 brahmaputra9
 brahmas9
+brahmin5
+brahmins5
 brahms9
 braid3
 braided3
@@ -13311,7 +13494,10 @@ brails7
 brain2
 brainchild4
 brainchildren4
+braindead6
 brained3
+brainiac6
+brainiacs6
 brainier3
 brainiest3
 braininess6
@@ -13325,6 +13511,8 @@ brainpower6
 brainpowers7
 brains2
 brainsick7
+brainstem6
+brainstems6
 brainstorm3
 brainstormed3
 brainstorming3
@@ -13560,6 +13748,7 @@ breakings7
 breakneck3
 breakout6
 breakouts6
+breakpoint6
 breakpoints3
 breaks1
 breakspear9
@@ -13739,6 +13928,7 @@ bricklaying4
 brickle7
 bricks2
 brickwork6
+brickworks6
 bricky7
 brickyard6
 brickyards6
@@ -13932,6 +14122,7 @@ brittlest3
 brittney9
 britzka7
 brno9
+bro2
 broach3
 broached3
 broacher7
@@ -13945,6 +14136,7 @@ broadbill7
 broadbills7
 broadbrim7
 broadcast1
+broadcasted5
 broadcaster4
 broadcasters4
 broadcasting1
@@ -14070,6 +14262,8 @@ brontosauruses5
 bronx9
 bronze3
 bronzed3
+bronzer5
+bronzers6
 bronzes3
 bronzier7
 bronziest7
@@ -14112,6 +14306,7 @@ broomrape7
 brooms3
 broomstick4
 broomsticks4
+bros3
 brose7
 broth3
 brothel4
@@ -14119,6 +14314,7 @@ brothels4
 brother1
 brotherhood3
 brotherhoods3
+brotherinlaw6
 brotherliness5
 brotherly3
 brothers2
@@ -14387,6 +14583,7 @@ buffalo3
 buffaloed3
 buffaloes3
 buffaloing3
+buffalos6
 buffed3
 buffer1
 buffered2
@@ -14419,12 +14616,12 @@ bugbear5
 bugbears5
 bugeye7
 bugged3
-bugger2
-buggered6
+bugger0
+buggered0
 buggeries7
 buggering6
-buggers2
-buggery6
+buggers0
+buggery0
 buggier3
 buggies3
 buggiest3
@@ -14488,6 +14685,7 @@ bulgiest5
 bulginess7
 bulginesses7
 bulging3
+bulgogi6
 bulgur7
 bulgurs7
 bulgy5
@@ -14570,7 +14768,12 @@ bullring5
 bullrings5
 bulls3
 bullseye6
+bullshit0
+bullshits0
+bullshitted0
+bullshitter0
 bullshitters6
+bullshitting0
 bullwhip6
 bullwhips6
 bullwinkle9
@@ -14659,6 +14862,8 @@ bungalows3
 bunged5
 bungee6
 bungees6
+bunghole0
+bungholes0
 bunging5
 bungle3
 bungled3
@@ -14851,6 +15056,8 @@ burnsides7
 burnt2
 burp3
 burped3
+burpee6
+burpees6
 burping3
 burps3
 burqa5=burka
@@ -15006,6 +15213,7 @@ bustler7
 bustles3
 bustling3
 busts3
+busty0
 busy1
 busybodies3
 busybody3
@@ -15304,6 +15512,7 @@ cacophonous5
 cacophony5
 cacti3
 cactus3
+cactuses6
 cacuminal7
 cad3
 cadaster7
@@ -15382,6 +15591,8 @@ caesura5
 caesural7=cesural
 caesuras5
 cafard7
+cafe3
+cafes4
 cafeteria3
 cafeterias3
 cafetiere6
@@ -15447,6 +15658,7 @@ caked3
 cakes2
 cakewalk6
 cakewalks6
+cakey6
 caking3
 caky7
 calabash5
@@ -15807,9 +16019,11 @@ camisole5
 camisoles5
 camize7
 camlet7
+camo4
 camoens9
 camomile6=chamomile
 camomiles6=chamomiles
+camos6
 camouflage3
 camouflaged3
 camouflager6
@@ -15838,6 +16052,8 @@ campbell9
 camped3
 camper3
 campers3
+campervan6
+campervans6
 campesino7
 campestral7
 campfire5
@@ -16018,6 +16234,8 @@ cankerworm7
 cankerworms7
 canna7
 cannabin7
+cannabinoid6
+cannabinoids6
 cannabins7
 cannabis4
 cannabises4
@@ -16289,6 +16507,8 @@ caplets5
 caplin7
 caplins7
 capo6
+capoeira6
+capoeiras6
 capon5
 capone9
 caponise7=caponize
@@ -16460,6 +16680,7 @@ caravelle7
 caravels6
 caraway5
 caraways5
+carb4
 carbamate7
 carbamates7
 carbamidine7
@@ -16483,6 +16704,8 @@ carbonades7
 carbonado7
 carbonadoes7=carbonades
 carbonados7
+carbonara6
+carbonaras6
 carbonate4
 carbonated4
 carbonates4
@@ -16742,7 +16965,7 @@ carnegie9
 carnelian5
 carnelians5
 carnet7
-carney9=carny
+carney7=carny
 carneys7=carnies
 carnie7=carny
 carnies6
@@ -16979,6 +17202,8 @@ casals9
 casandra9
 casanova9
 casanovas9
+casbah6
+casbahs6
 cascabel7
 cascabels7
 cascade3
@@ -17524,6 +17749,7 @@ cautions3
 cautious3
 cautiously3
 cautiousness5
+cava5
 cavalcade5
 cavalcades5
 cavalier3
@@ -17535,6 +17761,7 @@ cavalries3
 cavalry3
 cavalryman5
 cavalrymen5
+cavas6
 cavatina7
 cave2
 caveat2
@@ -17588,7 +17815,7 @@ caws3
 caxton9
 cay6
 cayenne5
-cayman9=caiman
+cayman9
 cays6
 cayuga9
 cayugas9
@@ -17800,6 +18027,8 @@ centerfold5
 centerfolds5
 centering2
 centerings7
+centerline6
+centerlines6
 centerpiece3
 centerpieces3
 centers2
@@ -17861,6 +18090,8 @@ centred2=centered
 centrefold5=centerfold
 centrefolds5=centerfolds
 centreing7
+centreline7=centerline
+centrelines7=centerlines
 centrepiece3=centerpiece
 centrepieces3=centerpieces
 centres2=centers
@@ -18059,6 +18290,8 @@ cetane7
 ceteris6
 cetology7
 cetus9
+ceviche6
+ceviches6
 ceylon9
 ceylonese9
 cezanne9
@@ -18103,9 +18336,11 @@ chagrin3
 chagrined3
 chagrining3
 chagrins3
+chai4
 chain1
 chained3
 chaining3
+chainmail6
 chainman7
 chainplate7
 chains2
@@ -18128,10 +18363,13 @@ chairpersons3
 chairs2
 chairwoman4
 chairwomen4
+chais6
 chaise5
 chaises5
 chaitanya9
 chaitin9
+chakra4
+chakras5
 chalaza7
 chalazas7
 chalcanthite7
@@ -18542,6 +18780,9 @@ chastity3
 chasuble5
 chasubles5
 chat2
+chatbot6
+chatbots6
+chateau4
 chateaubriand9
 chateaus4
 chatline6
@@ -18550,6 +18791,7 @@ chatoyance7
 chatoyancy7
 chatoyant7
 chatroom6
+chatrooms6
 chats2
 chattahoochee9
 chattanooga9
@@ -18590,7 +18832,9 @@ chauvinist3
 chauvinistic4
 chauvinistically6
 chauvinists3
+chav6
 chavez9
+chavs6
 chaw7
 chawed7
 chawing7
@@ -18703,6 +18947,7 @@ cheerio6
 cheerios6
 cheerleader4
 cheerleaders4
+cheerleading4
 cheerless5
 cheerlessly5
 cheerlessness5
@@ -18720,6 +18965,8 @@ cheesecloth3
 cheesed3
 cheeseparing6
 cheeses3
+cheesesteak6
+cheesesteaks6
 cheesewood7
 cheesier5
 cheesiest5
@@ -18907,8 +19154,8 @@ cheyennes9
 chez7
 chi3
 chiack7
-chianti9
-chiantis9
+chianti6
+chiantis6
 chiao7
 chiaroscurist7
 chiaroscuro5
@@ -19024,10 +19271,10 @@ childproofed4
 childproofing4
 childproofs4
 children1
-chile9=chili
+chile3=chili
 chilean9
 chileans9
-chiles4=chilies
+chiles5=chilies
 chili3
 chiliad7
 chiliads7
@@ -19070,6 +19317,8 @@ chimerical5
 chimerically7
 chimers6
 chimes3
+chimichanga6
+chimichangas6
 chiming3
 chimney3
 chimneypiece7
@@ -19100,12 +19349,12 @@ chines6
 chinese8
 chinfest7
 ching7
-chink3
+chink0
 chinkapin7
 chinkapins7
 chinked3
 chinking3
-chinks3
+chinks0
 chinless6
 chinned3
 chinning3
@@ -19136,6 +19385,8 @@ chipmunk3
 chipmunks3
 chipolata6
 chipolatas6
+chipotle4
+chipotles6
 chipped3
 chippendale9
 chipper3
@@ -19148,6 +19399,8 @@ chipping3
 chippings6
 chippy6
 chips1
+chipset5
+chipsets6
 chiquita9
 chiral7
 chirico9
@@ -19306,6 +19559,7 @@ chocked5
 chockfull7
 chocking5
 chocks5
+choco5
 chocoholic6
 chocoholics6
 chocolate2
@@ -19313,6 +19567,7 @@ chocolates3
 chocolatey6=chocolaty
 chocolatier7
 chocolaty6
+chocos6
 chocs6
 choctaw9
 choctaws9
@@ -19336,6 +19591,8 @@ chokecherry6
 choked3
 chokedamp7
 chokedamps7
+chokehold6
+chokeholds6
 choker5
 chokers5
 chokes3
@@ -19730,6 +19987,8 @@ churred7
 churriguera9
 churrigueresque7
 churring7
+churro6
+churros6
 churrs7
 chute3
 chutes3
@@ -20515,6 +20774,9 @@ clewed5
 clewing5
 clews5
 cliburn9
+cliche4
+cliched6
+cliches5
 click2
 clickable5
 clickbait5
@@ -20526,6 +20788,8 @@ clicks3
 client2
 clientage7
 clientages7
+clientele4
+clienteles6
 clients2
 clientship7
 cliff2
@@ -20630,9 +20894,13 @@ cliquish5
 cliquishly6
 cliquishness6
 clishmaclaver7
+clit0
 clitoral5
 clitoridectomy7
 clitorides6
+clitoris0
+clitorises0
+clits0
 clive9
 cloaca6
 cloacae6
@@ -20792,6 +21060,8 @@ clovis9
 clown3
 clowned3
 clownery7
+clownfish6
+clownfishes6
 clowning3
 clownings7
 clownish5
@@ -21076,10 +21346,13 @@ cochlear6
 cochleas5
 cochleate7
 cochran9
+cock0
 cockade5
 cockades5
 cockalorum7
 cockamamie5
+cockapoo6
+cockapoos6
 cockateel7
 cockateels7
 cockatiel6
@@ -21093,6 +21366,7 @@ cockchafer6
 cockchafers6
 cockcrow6
 cockcrows6
+cocked0
 cocker7
 cockered7
 cockerel5
@@ -21110,6 +21384,7 @@ cockier3
 cockiest3
 cockily5
 cockiness4
+cocking0
 cockle5
 cockleboat7
 cocklebur7
@@ -21127,14 +21402,15 @@ cockpit3
 cockpits3
 cockroach3
 cockroaches3
+cocks0
 cockscomb5
 cockscombs5
 cockshies7
 cockshy7
 cockspur7
 cockspurs7
-cocksucker5
-cocksuckers5
+cocksucker0
+cocksuckers0
 cocksure5
 cockswain7
 cocktail3
@@ -21166,8 +21442,11 @@ coddler7
 coddles5
 coddling5
 code1
+codebase6
 codebreaker7
+codec5
 codeclination7
+codecs6
 coded1
 codeine5
 codename7
@@ -21715,6 +21994,7 @@ colorblindness6
 colorcast7
 colorcasting7
 colorcasts7
+colorectal5
 colored2
 coloreds3
 colorer7
@@ -21762,6 +22042,7 @@ colourblindness6=colorblindness
 colourcast7=colorcast
 colourcasting7=colorcasting
 colourcasts7=colorcasts
+colourectal6=colorectal
 coloured2=colored
 coloureds3=coloreds
 colourer7=colorer
@@ -21877,6 +22158,8 @@ combings6
 combining1
 combo5
 combos5
+combover6
+combovers6
 combs3
 combust6
 combusted6
@@ -22224,6 +22507,7 @@ comoran9
 comorbidity6
 comoros9
 comose7
+comp3
 compact2
 compacted3
 compacter3
@@ -24181,6 +24465,7 @@ convincingly2
 convivial4
 conviviality5
 convivially6
+convo5
 convocation5
 convocational7
 convocations5
@@ -24202,6 +24487,7 @@ convolving7
 convolvulaceous7
 convolvulus7
 convolvuluses7
+convos6
 convoy3
 convoyed3
 convoying3
@@ -24253,6 +24539,8 @@ coolabah3
 coolabahs3
 coolant5
 coolants5
+cooldown6
+cooldowns6
 cooled2
 cooler3
 coolers3
@@ -24583,6 +24871,8 @@ corncobs5
 corncrake6
 corncrakes6
 corncrib7
+corndog6
+corndogs6
 cornea3
 corneal5
 corneas3
@@ -24599,6 +24889,7 @@ cornemuse7
 corneous7
 corner1
 cornerback7
+cornerbacks7
 cornered3
 cornering3
 corners1
@@ -24945,6 +25236,10 @@ cosmos3
 cosmosdb9
 cosmoses3
 cosplay5
+cosplayer6
+cosplayers6
+cosplaying6
+cosplays6
 cosponsor5
 cosponsored5
 cosponsoring5
@@ -25279,6 +25574,10 @@ countersubject7
 countersunk5
 countertenor5
 countertenors5
+counterterrorism5
+counterterrorisms6
+countertop5
+countertops6
 countertype7
 countervail6
 countervailed6
@@ -25430,6 +25729,8 @@ covertly3
 covertness6
 coverts3
 coverture7
+coverup6
+coverups6
 coves3
 covet3
 coveted3
@@ -25635,6 +25936,8 @@ craggy3
 crags3
 cragsman7
 cragsmen7
+craic6
+craics6
 craig9
 crake7
 crakes7
@@ -25692,19 +25995,19 @@ crannied6
 crannies4
 crannog7
 cranny4
-crap2
+crap0
 crape5
 crapes5
-crapped4
+crapped0
 crapper6
 crappers6
 crappie6
 crappier4
 crappies6
 crappiest4
-crapping4
-crappy4
-craps4
+crapping0
+crappy0
+craps0
 crapshoot7
 crapshooter6
 crapshooters6
@@ -25758,6 +26061,10 @@ cravings3
 craw5
 crawdad6
 crawdads6
+crawfish5
+crawfished6
+crawfishes6
+crawfishing6
 crawford9
 crawl2
 crawled2
@@ -26031,6 +26338,8 @@ crime2
 crimea9
 crimean9
 crimes2
+crimewave6
+crimewaves6
 criminal2
 criminalisation7=criminalization
 criminalise6=criminalize
@@ -26072,6 +26381,7 @@ crine7
 cringe3
 cringed3
 cringes3
+cringeworthy6
 cringing3
 cringle7
 cringles7
@@ -26195,6 +26505,8 @@ crockery3
 crocket7
 crockets7
 crockett9
+crockpot6
+crockpots6
 crocks3
 crocodile3
 crocodiles3
@@ -26225,6 +26537,8 @@ cronin9
 cronk7
 cronkite9
 cronus9
+cronut6
+cronuts6
 crony3
 cronyism6
 crook3
@@ -26297,7 +26611,9 @@ crosses2
 crossest3
 crossfire4
 crossfires4
+crossfit4
 crosshair7
+crosshairs7
 crosshatch6
 crosshatched6
 crosshatches6
@@ -26359,6 +26675,8 @@ croupiest5
 croupous7
 croupy5
 crouse7
+crouton6
+croutons6
 crow3
 crowbar3
 crowbars3
@@ -26374,6 +26692,11 @@ crowdfunding5
 crowdfunds5
 crowding2
 crowds2
+crowdsource6
+crowdsourced6
+crowdsources6
+crowdsourcing6
+crowdsourcings6
 crowed3
 crowfeet6
 crowfoot6
@@ -26566,6 +26889,7 @@ cryptanalytic7
 cryptanalytical7
 cryptic2
 cryptically4
+crypto3
 cryptoanalysis7
 cryptoclastic7
 cryptocrystalline7
@@ -26587,6 +26911,7 @@ cryptology7
 cryptomeria7
 cryptonym7
 cryptonymous7
+cryptos6
 cryptozoic7
 cryptozoite7
 crypts3
@@ -26611,9 +26936,7 @@ crystallographies7
 crystallography5
 crystalloid7
 crystals2
-cs1
-csc7
-csch7
+cs8
 csonka9
 css9
 ctenidia7
@@ -26709,6 +27032,8 @@ cuesta7
 cuff3
 cuffed3
 cuffing3
+cufflink6
+cufflinks6
 cuffs3
 cuing3
 cuirass7
@@ -26807,6 +27132,8 @@ cumbrousness7
 cumin5
 cummerbund5
 cummerbunds5
+cumming0
+cums0
 cumshaw7
 cumulate7
 cumulated7
@@ -26829,11 +27156,14 @@ cunctations7
 cuneal7
 cuneate7
 cuneiform5
+cunnilingus0
 cunning2
 cunninger3
 cunningest3
 cunningham9
 cunningly3
+cunt0
+cunts0
 cup1
 cupbearer7
 cupbearers7
@@ -26978,6 +27308,7 @@ curricle7
 curricula3
 curricular6
 curriculum2
+curriculums6
 curried3
 currier7
 curriery7
@@ -27036,6 +27367,10 @@ curvaceousness6
 curvature3
 curvatures3
 curve2
+curveball5
+curveballed6
+curveballing6
+curveballs6
 curved3
 curves2
 curvet7
@@ -27156,6 +27491,8 @@ cutouts5
 cutpurse7
 cutpurses7
 cuts1
+cutscene6
+cutscenes6
 cutter3
 cutters3
 cutthroat3
@@ -27204,8 +27541,11 @@ cyanotic7
 cyanotype7
 cyathus7
 cybele9
+cyber3
 cyberbullies5
 cyberbully5
+cybercrime5
+cybercrimes6
 cybernaut7
 cybernetic5
 cybernetician7
@@ -27213,6 +27553,8 @@ cyberneticist7
 cybernetics3
 cyberpunk5
 cyberpunks5
+cybersecurities6
+cybersecurity4
 cybersex5
 cyberspace4
 cyborg6
@@ -27359,6 +27701,7 @@ cytochrome7
 cytogeneses7
 cytogenesis7
 cytogenetics7
+cytokine5
 cytokines6
 cytokinesis7
 cytologic7
@@ -27464,10 +27807,7 @@ dagger3
 daggerboard7
 daggers3
 daglock7
-dago6
 dagoba7
-dagoes6
-dagos6
 dags6
 daguerre9
 daguerreotype5
@@ -27622,6 +27962,8 @@ dana9
 dance2
 danceable7
 danced2
+dancehall5
+dancehalls6
 dancer3
 dancers3
 dances2
@@ -27746,7 +28088,6 @@ darkness2
 darkroom4
 darkrooms4
 darksome7
-darky7
 darla9
 darlene9
 darling2
@@ -27790,6 +28131,8 @@ daryl9
 dash2
 dashboard3
 dashboards3
+dashcam6
+dashcams6
 dashed2
 dasheen7
 dasheens7
@@ -27814,6 +28157,8 @@ datable7
 datary7
 dataset6
 datasets6
+datasheet6
+datasheets6
 datatype5
 datcha7
 date1
@@ -27929,8 +28274,6 @@ dazzlers6
 dazzles3
 dazzling3
 dazzlingly6
-db5
-de7
 deacon3
 deaconate7
 deaconess4
@@ -27963,6 +28306,10 @@ deadheading6
 deadheads6
 deadlier3
 deadliest3
+deadlift6
+deadlifted6
+deadlifting6
+deadlifts6
 deadlight7
 deadlights7
 deadline2
@@ -28037,6 +28384,7 @@ deathlessly6
 deathlessness7
 deathlike5
 deathly5
+deathmatch6
 deaths2
 deathtrap4
 deathtraps4
@@ -28435,6 +28783,10 @@ declivities5
 declivitous7
 declivity5
 declivous7
+declutter6
+decluttered6
+decluttering6
+declutters6
 deco7
 decoct7
 decocted7
@@ -28751,6 +29103,8 @@ defenced3=defensed
 defenceless3=defenseless
 defencelessly6=defenselessly
 defencelessness6=defenselessness
+defenceman6=defenseman
+defencemen7=defensemen
 defences3=defenses
 defencing3=defensing
 defend2
@@ -28770,6 +29124,8 @@ defensed3
 defenseless3
 defenselessly6
 defenselessness6
+defenseman5
+defensemen6
 defenses3
 defensibility7
 defensible3
@@ -28931,6 +29287,10 @@ deftest3
 deftly3
 deftness5
 defunct3
+defund6
+defunded6
+defunding6
+defunds6
 defuse4
 defused4
 defuses4
@@ -30730,7 +31090,8 @@ devoutly3
 devoutness5
 dew3
 dewan7
-dewar9
+dewar5
+dewars6
 dewayne9
 dewberries5
 dewberry5
@@ -31065,6 +31426,7 @@ dichroscope7
 dicier4
 diciest4
 dicing3
+dick0
 dickens6
 dickenses7
 dickensian9
@@ -31075,10 +31437,11 @@ dickers5
 dickerson9
 dickey5
 dickeys5
-dickhead6
-dickheads6
+dickhead0
+dickheads0
 dickies6=dickeys
 dickinson9
+dicks0
 dickson9
 dicky6=dickey
 dickybird6
@@ -31140,6 +31503,8 @@ diebacks7
 died1
 diefenbaker9
 diego9
+diehard5
+diehards6
 dieldrin7
 dielectric6
 dielectrics6
@@ -31349,6 +31714,9 @@ dilatorinesses7
 dilators6
 dilatory5
 dilbert9
+dildo0
+dildoes0
+dildos0
 dilemma2
 dilemmas3
 dilettante5
@@ -33068,6 +33436,8 @@ divisor3
 divisors3
 divorce2
 divorced3
+divorcee6
+divorcees6
 divorcement6
 divorcements6
 divorces3
@@ -33118,7 +33488,6 @@ djibouti9
 djinn6=jinni
 djinni6=jinni
 djinns6=jinn
-dkl7
 dmitri9
 dnepropetrovsk9
 dniester9
@@ -33212,6 +33581,8 @@ dodecahedron7
 dodecahedrons7
 dodecasyllable7
 dodge2
+dodgeball5
+dodgeballs6
 dodged3
 dodgem6
 dodgems6
@@ -33318,13 +33689,17 @@ dogwatches7
 dogwood3
 dogwoods3
 dogy6=dogie
+doh5
 doha9
+dohs6
 doilies3
 doily3
 doing1
 doings5
 doit7
 doited7
+dojo5
+dojos6
 dolabriform7
 dolby9
 dolce7
@@ -33418,6 +33793,7 @@ domination3
 dominations7
 dominator7
 dominatrices6
+dominatrix0
 domineer4
 domineered4
 domineering4
@@ -33489,6 +33865,10 @@ donor3
 donors3
 donovan9
 dons2
+donut4=doughnut
+donuts4=doughnuts
+doobie6
+doobies6
 doodad4
 doodads4
 doodah6
@@ -33514,6 +33894,8 @@ dooming2
 dooms2
 doomsayer6
 doomsayers6
+doomscroll6
+doomscrolling6
 doomsday4
 doomster6
 doomsters6
@@ -33558,6 +33940,8 @@ doorway3
 doorways3
 dooryard6
 dooryards6
+doozie6
+doozies6
 doozy7
 dopa6
 dopamine6
@@ -33574,6 +33958,8 @@ dopiest3
 dopily7
 dopiness6
 doping3
+doppelganger5
+doppelgangers6
 doppler9
 dor7
 dora7
@@ -33716,6 +34102,8 @@ doubts2
 douce7
 douceur7
 douche5
+douchebag5
+douchebags6
 douched5
 douches5
 douching5
@@ -34063,6 +34451,8 @@ drawbacks2
 drawbar7
 drawbridge3
 drawbridges3
+drawdown5
+drawdowns6
 drawee7
 drawees7
 drawer3
@@ -34100,6 +34490,8 @@ dreads2
 dream1
 dreamboat6
 dreamboats6
+dreamcatcher6
+dreamcatchers6
 dreamed2
 dreamer3
 dreamers3
@@ -34228,6 +34620,7 @@ drivelling3=driveling
 drivels3
 driven1
 driver1
+driverless5
 drivers1
 drives1
 driveshaft6
@@ -34244,6 +34637,8 @@ drizzling3
 drizzly5
 drogue6
 drogues6
+droid4
+droids5
 droit7
 droll3
 droller3
@@ -34277,6 +34672,7 @@ droops3
 droopy5
 drop1
 dropbox9
+dropdown6
 dropkick6
 dropkicks6
 droplet5
@@ -34367,6 +34763,8 @@ drummed3
 drummer3
 drummers3
 drumming3
+drumroll6
+drumrolls6
 drums2
 drumstick3
 drumsticks3
@@ -34439,6 +34837,8 @@ dublin9
 dubnium7
 dubrovnik9
 dubs3
+dubstep5
+dubsteps6
 ducal5
 ducat5
 ducats5
@@ -34804,6 +35204,7 @@ dwarfishness7
 dwarfishnesses7
 dwarfism5
 dwarfs3
+dwarves4
 dwayne9
 dweeb5
 dweebs5
@@ -34840,9 +35241,9 @@ dyestuffs7
 dyewood7
 dyewoods7
 dying1
-dyke4=dike
+dyke0=dike
 dyked3=diked
-dykes4=dikes
+dykes0=dikes
 dyking3=diking
 dylan9
 dynameter7
@@ -35138,6 +35539,8 @@ ebonized7
 ebonizes7
 ebonizing7
 ebony3
+ebook3
+ebooks4
 ebracteate7
 ebro9
 ebullience4
@@ -35199,6 +35602,8 @@ echopraxia7
 echovirus7
 echoviruses7
 echt7
+eclair6
+eclairs6
 eclampsia7
 eclampsias7
 eclectic3
@@ -35215,7 +35620,7 @@ eclogue6
 eclogues6
 eclosion7
 ecmascript9
-eco9
+eco3
 ecocidal7
 ecocide6
 ecologic6
@@ -35224,6 +35629,8 @@ ecologically3
 ecologist3
 ecologists3
 ecology2
+ecommerce4
+ecommerces6
 econometric5
 econometrical7
 econometrician7
@@ -35253,6 +35660,7 @@ economizers6
 economizes3
 economizing3
 economy1
+ecos6
 ecospecies7
 ecosphere7
 ecosystem3
@@ -35705,6 +36113,8 @@ ejaculate3
 ejaculated3
 ejaculates3
 ejaculating3
+ejaculation0
+ejaculations0
 ejaculator7
 ejaculators7
 ejaculatory6
@@ -36513,6 +36923,7 @@ empaled7
 empales7
 empaling7
 empanada7
+empanadas7
 empanel5=impanel
 empaneled6=impaneled
 empaneling6=impaneling
@@ -36580,6 +36991,7 @@ employment2
 employments3
 employs2
 empoison7
+emporia6
 emporium3
 emporiums3
 empoverish7
@@ -37013,6 +37425,8 @@ endures3
 enduring3
 endways3
 endymion9
+endzone6
+endzones6
 enema3
 enemas3
 enemies2
@@ -37522,6 +37936,8 @@ entreatment7
 entreats3
 entreaty3
 entrechat7
+entree5
+entrees6
 entremets7
 entrench3
 entrenched3
@@ -37769,6 +38185,8 @@ epigeal7
 epigene7
 epigeneses7
 epigenesis7
+epigenetic5
+epigenetics6
 epigenous7
 epigeous7
 epiglottal7
@@ -37967,6 +38385,7 @@ equilibrated7
 equilibrates7
 equilibrating7
 equilibration7
+equilibria6
 equilibrial7
 equilibrist7
 equilibrium2
@@ -38146,7 +38565,8 @@ erosional7
 erosionally7
 erosive5
 erosiveness7
-erotica5
+erotic0
+erotica0
 erotically4
 eroticism4
 eroticist7
@@ -38227,7 +38647,7 @@ erythrocytometer7
 erythromycin6
 erythromycins7
 erythropoiesis7
-es4
+es8
 esau9
 escadrille7
 escalade7
@@ -38352,6 +38772,8 @@ espinoza9
 espionage3
 esplanade5
 esplanades5
+esport6
+esports4
 espousal5
 espouse4
 espoused4
@@ -38571,6 +38993,7 @@ ethmoid6
 ethnarch7
 ethnic2
 ethnically5
+ethnicities5
 ethnicity5
 ethnics3
 ethnocentric6
@@ -38715,9 +39138,11 @@ eulogizing3
 eulogy3
 eumenides9
 eunice9
+eunuch4
 eunuchise7=eunuchize
 eunuchize7
 eunuchoidism7
+eunuchs4
 euonymus7
 eupatorium7
 eupatrid7
@@ -40147,6 +40572,7 @@ eyeliners4
 eyeopener6
 eyeopeners6
 eyeopening6
+eyepatch6
 eyepiece5
 eyepieces5
 eyer7
@@ -40167,6 +40593,8 @@ eyestrain5
 eyeteeth5
 eyetooth5
 eyewash6
+eyewear5
+eyewears6
 eyewitness3
 eyewitnesses3
 eying4=eyeing
@@ -40216,6 +40644,12 @@ facecloths6
 faced2
 facedown7
 faceless3
+facelift5
+facelifted6
+facelifting6
+facelifts6
+facemask6
+facemasks6
 facepalm5
 facepalmed5
 facepalming5
@@ -40323,8 +40757,8 @@ fading3
 fadings7
 fado7
 fads3
-faecal4
-faeces3=feces
+faecal4=fecal
+faeces0=feces
 faecula7=fecula
 faeculence7=feculence
 faena7
@@ -40339,9 +40773,7 @@ faffs6
 fafnir9
 fagaceous7
 fagin9
-fagot3
 fagoting6
-fagots3
 fahd9
 fahlband7
 fahrenheit8
@@ -40526,6 +40958,8 @@ famously4
 famulus7
 famuluses7
 fan1
+fanart5
+fanarts6
 fanatic3
 fanatical3
 fanatically4
@@ -40533,6 +40967,8 @@ fanaticise7=fanaticize
 fanaticism4
 fanaticize7
 fanatics3
+fanbase4
+fanbases6
 fanboy5
 fanboys5
 fanciable6
@@ -40558,8 +40994,14 @@ fanfare3
 fanfares3
 fanfaron7
 fanfaronade7
+fanfic5
+fanfics6
+fanfiction5
+fanfictions6
 fang3
 fanged6
+fangirl6
+fangirls6
 fango7
 fangs3
 fanion7
@@ -40685,8 +41127,8 @@ farseeing6
 farsi9
 farsighted4
 farsightedness5
-fart4
-farted4
+fart0
+farted0
 farther1
 farthermost6
 farthest1
@@ -40694,8 +41136,8 @@ farthing5
 farthingale7
 farthingales7
 farthings5
-farting4
-farts4
+farting0
+farts0
 fasces7
 fascia6
 fascias6
@@ -40784,6 +41226,7 @@ father1
 fathered3
 fatherhood3
 fathering3
+fatherinlaw6
 fatherland3
 fatherlands3
 fatherless5
@@ -41006,7 +41449,8 @@ febrile5
 febrility7
 februaries8
 february8
-feces3
+fecal0
+feces0
 fecit7
 feck7
 feckless5
@@ -41138,6 +41582,7 @@ fellaheen7
 fellahin7
 fellahs7
 fellas6
+fellatio0
 fellation7
 fellations7
 fellator7
@@ -41394,7 +41839,9 @@ fetchers6
 fetches3
 fetching3
 fetchingly5
+fete5
 feted3
+fetes6
 fetial7
 feticide7
 feticides7
@@ -41466,6 +41913,10 @@ feynman9
 fez3
 fezzes3
 fiacre7
+fiance4
+fiancee4
+fiancees6
+fiances6
 fiasco3
 fiascoes3
 fiat4
@@ -41513,6 +41964,8 @@ fibroid5
 fibroin7
 fibroma7
 fibromata7
+fibromyalgia5
+fibromyalgias6
 fibrosis6
 fibrotic7
 fibrous4
@@ -41758,6 +42211,7 @@ filly3
 film1
 filmdom7
 filmed2
+filmic6
 filmier3
 filmiest3
 filmily7
@@ -41870,6 +42324,8 @@ fingerboards5
 fingerbreadth7
 fingerbreadths7
 fingered3
+fingering0
+fingerings0
 fingerless7
 fingerling6
 fingerlings6
@@ -42389,12 +42845,18 @@ flatirons5
 flatland6
 flatlet6
 flatlets6
+flatline6
+flatlined6
+flatlines6
 flatling7
+flatlining6
 flatly3
 flatmate6
 flatmates6
 flatness3
 flats3
+flatscreen6
+flatscreens6
 flatt9
 flatted3
 flatten3
@@ -42648,6 +43110,8 @@ flints3
 flintstones9
 flinty5
 flip2
+flipflop6
+flipflops6
 flippancy5
 flippant3
 flippantly5
@@ -42657,6 +43121,8 @@ flippers3
 flippest3
 flipping2
 flips2
+flipside6
+flipsides6
 flirt3
 flirtation3
 flirtations3
@@ -42774,6 +43240,7 @@ flops3
 flora3
 floral3
 florally7
+florals6
 floras3
 floreated7
 florence9
@@ -43083,6 +43550,7 @@ focalise7=focalize
 focalize7
 focally6
 foch9
+foci6
 focus2
 focused3
 focuses3
@@ -43146,6 +43614,8 @@ foists3
 fokker9
 folacin7
 folacins7
+folate5
+folates6
 fold2
 foldable7
 foldaway5
@@ -43267,7 +43737,8 @@ foolishness3
 foolproof3
 fools2
 foolscap5
-foosball9
+foosball6
+foosballs6
 foot1
 footage3
 football2
@@ -43435,6 +43906,7 @@ forebodings3
 forebrain7
 forebrains7
 forecast2
+forecasted5
 forecaster5
 forecasters5
 forecasting2
@@ -43745,9 +44217,9 @@ formerly2
 formers7
 formfitting6
 formic6
-formica9
+formica6
 formicary7
-formicas9
+formicas6
 formication7
 formications7
 formidabilities7
@@ -44112,7 +44584,8 @@ franco9
 francois9
 francoise9
 francolin7
-francophile9
+francophile6
+francophiles6
 francophone6
 francs3
 frangibility6
@@ -44151,6 +44624,7 @@ frantically3
 franticly7
 franz9
 frap7
+frappe6
 frapped7
 frappes5
 frapping7
@@ -44191,7 +44665,8 @@ fraudulent3
 fraudulently3
 frauen9
 fraught3
-fraulein9
+fraulein6
+frauleins6
 fraxinella7
 fraxinellas7
 fray3
@@ -44213,6 +44688,8 @@ freaking3
 freakish5
 freakishly6
 freakishness6
+freakout6
+freakouts6
 freaks2
 freaky5
 freckle3
@@ -44291,7 +44768,9 @@ freestanding5
 freestone6
 freestones6
 freestyle5
+freestyled6
 freestyles5
+freestyling6
 freethinker4
 freethinkers4
 freethinking4
@@ -44355,6 +44834,8 @@ frequenting3
 frequently1
 frequentness7
 frequents3
+frere6
+freres6
 fresco5
 frescoes5
 fresh1
@@ -44410,6 +44891,7 @@ fricassees5
 frication7
 fricative6
 fricatives6
+fricking5
 friction2
 frictional6
 frictionally7
@@ -44488,7 +44970,8 @@ fringing3
 fringy7
 fripperies5
 frippery5
-frisbee8
+frisbee5
+frisbees6
 frisco9
 frise7=frize
 frisette7=frizette
@@ -44595,6 +45078,7 @@ frontbenchers6
 frontbenches6
 fronted3
 frontenac9
+frontend6
 frontier3
 frontiers3
 frontiersman5
@@ -44607,9 +45091,12 @@ frontispieces5
 frontlet7
 frontlets7
 frontline7
+frontman4
 frontogenesis7
 frontolysis7
 fronton7
+frontrunner5
+frontrunners6
 fronts3
 frontward6
 frontwards6
@@ -44666,6 +45153,7 @@ frowziest5
 frowzily6
 frowziness6
 frowzy5
+froyo6
 froze2
 frozen2
 fructiferous7
@@ -44748,10 +45236,14 @@ fuchs9
 fuchsia5
 fuchsias5
 fuchsin7
-fucker4
-fuckers4
+fuck0
+fucked0
+fucker0
+fuckers0
 fuckhead6
 fuckheads6
+fucking0
+fucks0
 fucoid7
 fucoids7
 fucus7
@@ -44917,8 +45409,11 @@ fundamentals3
 fundaments7
 funded2
 funding2
+fundraise6
+fundraised6
 fundraiser6
 fundraisers6
+fundraises6
 fundraising6
 funds1
 fundus7
@@ -45035,6 +45530,7 @@ furred3
 furrier3
 furriers5
 furriery7
+furries6
 furriest3
 furriness6
 furring3
@@ -45120,6 +45616,8 @@ futilitarian7
 futility3
 futon5
 futons5
+futsal5
+futsals6
 futtock7
 future1
 futures3
@@ -45232,7 +45730,7 @@ gaffs5
 gag3
 gaga6
 gagarin9
-gage9=gauge
+gage4=gauge
 gaged4=gauged
 gages4=gauges
 gagged3
@@ -45338,6 +45836,8 @@ galleria6
 gallerias6
 galleried7
 galleries3
+gallerist6
+gallerists6
 gallery3
 galley3
 galleys3
@@ -45461,6 +45961,10 @@ gamekeepers5
 gamelan7
 gamely5
 gameness5
+gamepad6
+gamepads6
+gameplay3
+gameplays6
 gamer3
 gamers7
 games1
@@ -45486,6 +45990,7 @@ gamey6=gamy
 gamic7
 gamier5
 gamiest5
+gamification6
 gamin5
 gamine5
 gamines5
@@ -45512,6 +46017,8 @@ gamut3
 gamuts3
 gamy5
 gan7
+ganache6
+ganaches6
 gandalf9
 gander3
 ganders3
@@ -45787,6 +46294,8 @@ gastronomically6
 gastronomy5
 gastropod6
 gastropods6
+gastropub6
+gastropubs6
 gastroscope7
 gastrostomy7
 gastrotomy7
@@ -45978,6 +46487,7 @@ geeky4
 gees3
 geese3
 geest7
+geez4=jeez
 geezer4
 geezers4
 geffen9
@@ -46003,6 +46513,8 @@ gelatinizing7
 gelatinoid7
 gelatinous5
 gelation7
+gelato5
+gelatos6
 gelbvieh9
 gelcap6
 geld3
@@ -46148,6 +46660,7 @@ genital3
 genitalia4
 genitalic7
 genitally6
+genitals0
 genitival7
 genitivally7
 genitive5
@@ -46322,6 +46835,8 @@ georgian9
 georgians9
 georgic7
 georgina9
+geoscience6
+geosciences6
 geoscientific7
 geosphere7
 geostatic7
@@ -46333,7 +46848,10 @@ geosynchronously7
 geosynclinal7
 geosyncline6
 geosynclines6
+geotag6
+geotags6
 geotaxis7
+geotechnical5
 geotectonic7
 geothermal5
 geothermally7
@@ -46573,6 +47091,8 @@ gideon9
 gie7
 gielgud9
 gienah9
+gif3
+gifs4
 gift2
 gifted3
 giftedness7
@@ -46698,6 +47218,9 @@ gingili7
 gingiva7
 gingivae7
 gingivitis5
+gingko6=ginkgo
+gingkoes6=ginkgoes
+gingkos6=ginkgoes
 ginglymus7
 ginglymuses7
 gingrich9
@@ -46864,6 +47387,8 @@ glamourized4=glamorized
 glamourizes4=glamorizes
 glamourizing4=glamorizing
 glamours3
+glamping6
+glampings6
 glance2
 glanced3
 glances3
@@ -47176,6 +47701,8 @@ glowers3
 glowing2
 glowingly4
 glows2
+glowstick6
+glowsticks6
 glowworm4
 glowworms4
 gloxinia7
@@ -47246,6 +47773,8 @@ gluttonous5
 gluttonously5
 gluttons3
 gluttony3
+glycaemic7=glycemic
+glycemic6
 glyceric7
 glyceride7
 glycerides7
@@ -47346,6 +47875,8 @@ goalscorer6
 goalscorers6
 goaltender5
 goaltenders5
+goaltending5
+goaltendings6
 goat2
 goatee3
 goatees3
@@ -47387,16 +47918,17 @@ gobsmacked6
 gobstopper6
 gobstoppers6
 goby7
+gochujang6
 god2
 godard9
 godawful6
 godchild3
 godchildren3
-goddam5=goddamn
+goddam0=goddamn
 goddamed5=goddamned
 goddammit6
-goddamn4
-goddamned4
+goddamn0
+goddamned0
 goddard9
 goddaughter5
 goddaughters5
@@ -47469,6 +48001,8 @@ goiters5
 goitre5=goiter
 goitres5=goiters
 goitrous7
+goji6
+gojis6
 golan9
 golconda9
 gold2
@@ -47485,6 +48019,7 @@ goldbricks5
 goldcrest7
 goldcrests7
 golden2
+goldendoodle6
 goldener3
 goldenest3
 goldeneye7
@@ -47528,8 +48063,6 @@ golgotha9
 goliard7
 goliath9
 gollies4
-golliwog6
-golliwogs6
 golly4
 gombroon7
 gomez9
@@ -47636,8 +48169,6 @@ googol7
 googolplex7
 gooier3
 gooiest3
-gook5
-gooks5
 goolagong9
 goon3
 goons3
@@ -47979,6 +48510,8 @@ grandiosely6
 grandioseness7
 grandiosity6
 grandioso7
+grandkid6
+grandkids6
 grandly3
 grandma4
 grandmamma7
@@ -48067,6 +48600,8 @@ graphed3
 grapheme7
 graphemes7
 graphemics7
+graphene5
+graphenes6
 graphic1
 graphical2=graphic
 graphically3
@@ -48308,7 +48843,12 @@ greenish4
 greenland9
 greenlandic9
 greenlet7
+greenlight5
+greenlighted6
+greenlighting6
+greenlights6
 greenling7
+greenlit6
 greenly6
 greenmail6
 greenmailer7
@@ -48331,6 +48871,8 @@ greenspan9
 greenstone6
 greensward5
 greenuk7=gerenuk
+greenway5
+greenways6
 greenwich9
 greenwood6
 greeny7
@@ -48468,12 +49010,15 @@ grimmest3
 grimness5
 grimy3
 grin3
-grinch9
+grinch5
+grinches6
 grind1
 grindelia7
 grinder3
 grinders3
 grindery7
+grindhouse6
+grindhouses6
 grinding1
 grindingly7
 grindings6
@@ -48591,9 +49136,11 @@ grooviest3
 grooviness7
 grooving3
 groovy3
+grope3
 groped3
 groper6
 gropers6
+gropes3
 groping3
 gropingly7
 gropius9
@@ -48804,8 +49351,10 @@ grunting3
 grunts3
 grus9
 gruyeres9
-gs4
+gryphon6=griffin
+gryphons6=griffins
 gte9
+guac6
 guacamole4
 guacharo7
 guacharoes7
@@ -49053,6 +49602,7 @@ gumma7
 gummas7
 gummed3
 gummier3
+gummies6
 gummiest3
 gumminess7
 gumminesses7
@@ -49310,6 +49860,8 @@ gyniatrics7
 gynoecium7
 gynoeciums7
 gynophore7
+gyoza6
+gyozas6
 gyp4
 gypped4
 gypper6
@@ -49558,6 +50110,8 @@ hagride7
 hags3
 hague9
 hah3=ha
+haha2
+hahas6
 hahn9
 hahnium6
 haida9
@@ -49675,11 +50229,12 @@ halfback5
 halfbacks5
 halfbeak7
 halfbeaks7
-halfbreed7
 halfcocked7
 halfhearted4
 halfheartedly4
 halfheartedness5
+halfling6
+halflings6
 halfpence5
 halfpennies5
 halfpenny5
@@ -50000,6 +50555,7 @@ hangout3
 hangouts3
 hangover2
 hangovers3
+hangry6
 hangs1
 hangul9
 hangup6
@@ -50102,6 +50658,7 @@ hardbacks5
 hardball4
 hardboard6
 hardbound6
+hardcore6
 hardcover4
 hardcovers4
 harden2
@@ -50129,6 +50686,7 @@ hardily5
 hardin9
 hardiness5
 harding9
+hardline5
 hardliner3
 hardliners3
 hardly1
@@ -50317,6 +50875,7 @@ hashes3
 hashing3
 hashish4
 hashtag5
+hashtagged6
 hashtags5
 hasidim9
 haskell9
@@ -50372,6 +50931,7 @@ hatchet3
 hatchets3
 hatching3
 hatchling7
+hatchlings7
 hatchment7
 hatchway5
 hatchways5
@@ -50445,7 +51005,8 @@ hautboys7
 hauteur5
 havana9
 havanas9
-havarti9
+havarti6
+havartis6
 have1
 havel9
 havelock7
@@ -50657,11 +51218,15 @@ headset5
 headsets5
 headship6
 headships6
+headshot5
+headshots5
 headshrink7
 headshrinker6
 headshrinkers6
 headsman6
 headsmen6
+headspace6
+headspaces6
 headspring7
 headsprings7
 headstall6
@@ -50735,6 +51300,7 @@ heartbeat3
 heartbeats3
 heartbreak3
 heartbreaker7
+heartbreakers7
 heartbreaking4
 heartbreakingly7
 heartbreaks3
@@ -51091,6 +51657,7 @@ hellos3
 hells7
 helluva6
 helm3
+helmed6
 helmet2
 helmeted6
 helmets3
@@ -51110,6 +51677,8 @@ helotism7
 helotry7
 helots5
 help1
+helpdesk6
+helpdesks6
 helped1
 helper3
 helpers3
@@ -51654,7 +52223,6 @@ heywood9
 hezbollah9
 hezekiah9
 hg9
-hhd7
 hi3
 hialeah9
 hiatal7
@@ -51701,6 +52269,7 @@ hidden1
 hiddenite7
 hiddenites7
 hide1
+hideandseek6
 hideaway3
 hideaways3
 hidebound5
@@ -51797,6 +52366,8 @@ highline7
 highly1
 highness5
 highpoint7
+highrise6
+highrises6
 highroad6
 highroads6
 highs3
@@ -51819,6 +52390,7 @@ hijackers4
 hijacking3
 hijackings4
 hijacks3
+hijinks6
 hike3
 hiked3
 hiker3
@@ -51975,8 +52547,10 @@ hispidulous7
 hiss3
 hissed3
 hisses3
+hissies6
 hissing3
 hissings7
+hissy6
 histaminase7
 histaminases7
 histamine5
@@ -52048,6 +52622,8 @@ hitherto2
 hitherward7
 hitler9
 hitlers9
+hitman4
+hitmen6
 hits1
 hittable7
 hitter5
@@ -52070,6 +52646,7 @@ hoactzin7
 hoactzins7
 hoagie5
 hoagies5
+hoagy6=hoagie
 hoar7
 hoard3
 hoarded3
@@ -52105,6 +52682,7 @@ hobart9
 hobbes9
 hobbies3
 hobbit3
+hobbits5
 hobble3
 hobbled3
 hobbledehoy7
@@ -52260,6 +52838,8 @@ holist7
 holistic4
 holistically6
 holland9
+hollandaise6
+hollandaises6
 hollander9
 hollanders9
 hollands9
@@ -52352,6 +52932,10 @@ homebody5
 homeboy5
 homeboys5
 homebred7
+homebrew5
+homebrews6
+homebuyer6
+homebuyers6
 homecoming4
 homecomings4
 homed3
@@ -52385,6 +52969,8 @@ homeostatic6
 homeotherm7
 homeowner4
 homeowners4
+homeownership5
+homeownerships6
 homepage5
 homepages5
 homer4
@@ -52396,11 +52982,15 @@ homerooms4
 homers4
 homes2
 homeschool7
+homeschooled7
 homeschooler7
 homeschooling6
+homeschools7
 homesick3
 homesickness3
 homespun3
+homestand6
+homestands6
 homestead3
 homesteaded3
 homesteader5
@@ -52413,6 +53003,8 @@ hometown4
 hometowns4
 homeward3
 homewards5=homeward
+homeware6
+homewares6
 homework3
 homeworker6
 homeworkers6
@@ -52439,10 +53031,12 @@ hominess6=homeyness
 homing3
 hominid6
 hominids6
+hominin6
+hominins6
 hominoid6
 hominoids6
 hominy5
-homo6
+homo0
 homocentric7
 homocercal7
 homochromatic7
@@ -52457,6 +53051,7 @@ homoeopathy5=homeopathy
 homoeostases7=homeostases
 homoeostasis7=homeostasis
 homoeostatic7=homeostatic
+homoerotic0
 homoeroticism7
 homoeroticisms7
 homogamy7
@@ -52481,6 +53076,7 @@ homogenized3
 homogenizer7
 homogenizes3
 homogenizing3
+homogenous5
 homogeny7
 homogony7
 homograft7
@@ -52526,7 +53122,7 @@ homophony7
 homopolar7
 homopterous7
 homorganic7
-homos6
+homos0
 homosexual2
 homosexuality2
 homosexually7
@@ -52538,6 +53134,7 @@ homothermal7
 homozygote7
 homozygous7
 homunculus7
+hon3
 honcho4
 honchos4
 honda9
@@ -52590,11 +53187,8 @@ honk3
 honked3
 honker6
 honkers6
-honkie7=honky
-honkies6
 honking3
 honks3
-honky6
 honolulu9
 honor2
 honorable3
@@ -52661,8 +53255,10 @@ hookah5
 hookahs5
 hooke9
 hooked2
-hooker4
-hookers4
+hooker0
+hookers0
+hookey6=hooky
+hookeys6
 hooking2
 hooknose7
 hooknoses7
@@ -52739,6 +53335,7 @@ hopple7
 hoppled7
 hopples7
 hoppling7
+hoppy5
 hops3
 hopsack7
 hopsacking7
@@ -52757,6 +53354,7 @@ horal7
 horary7
 horas6
 horatio9
+horchata6
 horde2
 horded3
 hordein7
@@ -52805,6 +53403,7 @@ hornswoggle7
 horntail7
 hornwort7
 hornworts7
+horny0
 horologe7
 horologer7
 horologers7
@@ -52982,10 +53581,13 @@ hotboxes6
 hotcake4
 hotcakes4
 hotchpot7
+hotdog5
+hotdogs5
 hotel1
 hotelier5
 hoteliers5
 hotels3
+hotfix6
 hotfoot6
 hotfooted6
 hotfooting6
@@ -52999,6 +53601,8 @@ hothouse5
 hothouses5
 hotkey5
 hotkeys5
+hotline4
+hotlines6
 hotlink7
 hotly3
 hotness5
@@ -53010,10 +53614,10 @@ hotpots6
 hots6
 hotshot4
 hotshots4
+hotspot4
+hotspots5
 hotspur7
 hotted6
-hottentot9
-hottentots9
 hotter3
 hottest3
 hottie6
@@ -53061,6 +53665,8 @@ houseflies5
 housefly5
 houseful6
 housefuls6
+houseguest6
+houseguests6
 household2
 householder5
 householders5
@@ -53379,11 +53985,13 @@ humphing6
 humphrey9
 humphreys9
 humphs6
+humping0
 humps3
 humpy7
 hums3
 humus5
-humvee9
+humvee6
+humvees6
 hun7
 hunan9
 hunch3
@@ -53752,6 +54360,7 @@ hyetal7
 hyetograph7
 hyetography7
 hyetology7
+hygge6
 hygiene3
 hygienic3
 hygienically4
@@ -54214,6 +54823,7 @@ icily5
 iciness5
 icing3
 icings3
+ick6
 ickier4
 ickiest4
 ickiness7
@@ -54858,6 +55468,7 @@ imogene9
 imp3
 impact1
 impacted3
+impactful5
 impacting3
 impaction7
 impactions7
@@ -55302,6 +55913,7 @@ impropernesses7
 impropriate7
 improprieties3
 impropriety3
+improv4
 improvable5
 improve1
 improved1
@@ -55327,6 +55939,7 @@ improvises3
 improvising3
 improvisor7=improviser
 improvisors7=improvisers
+improvs6
 improvvisatore7
 imprudence5
 imprudent5
@@ -55657,6 +56270,8 @@ inclusions3
 inclusive2
 inclusively5
 inclusiveness6
+inclusivities6
+inclusivity6
 incoercible7
 incogitable7
 incogitant7
@@ -56586,6 +57201,8 @@ inflowing7
 inflows6
 influence1
 influenced2
+influencer5
+influencers5
 influences2
 influencing2
 influent7
@@ -56595,6 +57212,8 @@ influenza3
 influx3
 influxes3
 info1
+infographic5
+infographics5
 infomercial4
 infomercials4
 inform1
@@ -56616,6 +57235,8 @@ informers3
 informing1
 informs1
 infotainment5
+infotech6
+infotechs6
 infra6
 infracostal7
 infract7
@@ -56900,6 +57521,7 @@ inkier3
 inkiest3
 inkiness5
 inking3
+inkjet6
 inkle7
 inkles7
 inkling3
@@ -57557,6 +58179,7 @@ interactive2
 interactively2
 interactivity6
 interacts2
+interagency5
 interatomic7
 interbank7
 interbedded7
@@ -57627,6 +58250,7 @@ intercontinental3
 interconversion7
 intercostal7
 intercostals7
+intercourse0
 intercrop7
 intercross7
 intercultural6
@@ -57682,6 +58306,7 @@ interfluve7
 interfuse7
 interfusion7
 intergalactic5
+intergenerational5
 interglacial7
 intergovernmental6
 intergrade7
@@ -58042,6 +58667,8 @@ interwar6
 interweave3
 interweaves3
 interweaving3
+interweb6
+interwebs6
 interwork7
 interwove3
 interwoven3
@@ -58175,6 +58802,7 @@ intriguingly5
 intrinsic2
 intrinsically2
 intrinsics7
+intro3
 introduce1
 introduced1
 introduces1
@@ -58363,6 +58991,7 @@ investigated2
 investigates2
 investigating2
 investigation2
+investigational6
 investigations2
 investigative4
 investigator3
@@ -58805,7 +59434,9 @@ ischia7
 ischium7
 isentropic7
 isfahan9
+ish3
 isherwood9
+ishes6
 ishim9
 ishmael9
 ishtar9
@@ -59116,6 +59747,7 @@ jacklighter7
 jacklighting7
 jacklights7
 jacklyn9
+jackolantern6
 jackpot3
 jackpots3
 jackrabbit5
@@ -59205,6 +59837,8 @@ jake9
 jakes7
 jakeses7
 jalap7
+jalapeno6
+jalapenos6
 jalopies3
 jalopy3
 jalousie5
@@ -59285,7 +59919,6 @@ japes5
 japing5
 japonica7
 japonicas7
-japs9
 japura9
 jar3
 jared9
@@ -59433,6 +60066,8 @@ jellifies7
 jellify7
 jellifying7
 jelling3
+jello5
+jellos6
 jells3
 jelly2
 jellybean5
@@ -59528,8 +60163,12 @@ jesuit9
 jesuits9
 jesus8
 jet2
+jetlag6
+jetlags6
 jetliner6
 jetliners6
+jetpack5
+jetpacks6
 jetport6
 jetports6
 jets3
@@ -59608,6 +60247,8 @@ jigsawed3
 jigsawing3
 jigsaws3
 jihad5
+jihadi5
+jihadis5
 jihadist5
 jihadists5
 jihads5
@@ -59676,6 +60317,8 @@ jitteriness7
 jitterinesses7
 jitters3
 jittery3
+jiujitsu6=jujitsu
+jiujitsus6
 jiva7
 jivaro9
 jive4
@@ -59704,6 +60347,8 @@ jobholders6
 jobless4
 joblessness4
 jobs1
+jobseeker6
+jobseekers6
 jobshare6
 jobshares6
 jobsworth6
@@ -59893,6 +60538,7 @@ jouncy6
 jour7=jor
 journal2
 journalese5
+journaling6
 journalise7=journalize
 journalism3
 journalist2
@@ -60062,6 +60708,8 @@ juju7
 jujube5
 jujubes5
 jujus7
+jujutsu6=jujitsu
+jujutsus6
 juke7
 jukebox4
 jukeboxes4
@@ -60265,8 +60913,6 @@ kaffeeklatches6
 kaffeeklatsch6
 kaffeeklatsches6
 kaffiyeh7
-kafir7
-kafirs7
 kafka9
 kafkaesque9
 kaftan5=caftan
@@ -60406,6 +61052,8 @@ karstic7
 karstification7
 karstify7
 kart6
+karting5
+kartings6
 karts6
 karyn9
 karyogamy7
@@ -60427,10 +61075,14 @@ kashmir9
 kashmirs9
 kasparov9
 kat7
+kata5
 katabasis7
 katabatic7
 katabolism7
 katakana6
+katana5
+katanas6
+katas6
 kate9
 katelyn9
 katharine9
@@ -60463,6 +61115,7 @@ kauris7
 kava7
 kavas7
 kawabata9
+kawaii5
 kawasaki9
 kay9
 kayak3
@@ -60484,7 +61137,6 @@ kazan9
 kazantzakis9
 kazoo5
 kazoos5
-kb7
 kcal7
 kea7
 keas7
@@ -60535,6 +61187,8 @@ keewatin9
 kef7
 keffiyeh7
 keg3
+kegger6
+keggers6
 kegler7
 kegs3
 keillor9
@@ -60660,6 +61314,8 @@ kersey7
 kerseymere7
 kestrel5
 kestrels5
+ketamine5
+ketamines6
 ketch5
 ketches5
 ketchup3
@@ -60675,6 +61331,8 @@ ketoses7
 ketosis7
 kettering9
 kettle2
+kettlebell6
+kettlebells6
 kettledrum5
 kettledrummer7
 kettledrums5
@@ -60699,10 +61357,13 @@ keyboardist6
 keyboardists6
 keyboards2
 keycard7
+keychain5
+keychains6
 keyed2
 keyhole3
 keyholes3
 keying2
+keyless6
 keynes9
 keynesian9
 keynote3
@@ -60759,7 +61420,6 @@ khufu9
 khulna9
 khwarizmi9
 khyber9
-khz5
 ki7
 kiang7
 kiangs7
@@ -60792,6 +61452,8 @@ kickboxing6
 kicked2
 kicker5
 kickers5
+kickflip6
+kickflips6
 kickier5
 kickiest5
 kicking2
@@ -60812,12 +61474,15 @@ kidded2
 kidder5
 kidders5
 kiddie4
+kiddied6
 kiddies4
 kidding2
 kiddingly7
 kiddish6
 kiddo4
 kiddos4
+kiddy6=kiddie
+kiddying6
 kidnap2
 kidnapped2
 kidnapper3
@@ -60927,9 +61592,11 @@ kind1
 kinda3
 kinder3
 kindergarten3
-kindergartener4
-kindergarteners4
+kindergartener4=kindergartner
+kindergarteners4=kindergartners
 kindergartens3
+kindergartner6
+kindergartners6
 kindest3
 kindhearted4
 kindheartedly6
@@ -61088,6 +61755,8 @@ kitchenware5
 kite3
 kited3
 kites3
+kitesurfing6
+kitesurfings6
 kith5
 kithara7
 kiting3
@@ -61120,8 +61789,8 @@ klaus9
 klaxon6
 klaxons6
 klee9
-kleenex8
-kleenexes8
+kleenex5
+kleenexes6
 klein9
 klepht7
 kleptocracy6
@@ -61286,6 +61955,7 @@ knowhow7
 knowing1
 knowingly3
 knowings3
+knowitall6
 knowledge1
 knowledgeable3
 knowledgeably4
@@ -61347,6 +62017,7 @@ kolkhozes7
 kolo7
 kolyma9
 komatik7
+kombucha6
 kommunizma9
 kong9
 kongo9
@@ -61416,8 +62087,6 @@ krakow9
 kramer9
 krasnodar9
 krasnoyarsk9
-kraut6
-krauts6
 krebs9
 kremlin7
 kremlinologist9
@@ -61458,8 +62127,8 @@ krummhorn7
 krummhorns7
 krupp9
 krypton5
+kryptonite5
 krystal9
-ks4
 kshatriya9
 kublai9
 kubrick9
@@ -61513,7 +62182,6 @@ kvetcher6
 kvetchers6
 kvetches6
 kvetching6
-kw4
 kwacha7
 kwachas7
 kwakiutl9
@@ -61600,10 +62268,12 @@ labourers3=laborers
 labouring3=laboring
 labours3=labors
 laboursaving6=laborsaving
-labrador9
+labradoodle6
+labradoodles6
+labrador4
 labradorean9
 labradorite7
-labradors9
+labradors6
 labret7
 labroid7
 labrum7
@@ -62610,6 +63280,8 @@ leaden3
 leadenly7
 leadenness7
 leader1
+leaderboard5
+leaderboards6
 leaderless6
 leaders2
 leadership2
@@ -63172,7 +63844,7 @@ letterers6
 letterhead3
 letterheads3
 lettering3
-letterman9
+letterman4
 letterpress6
 letters1
 letting1
@@ -63513,9 +64185,13 @@ lifeboatmen7
 lifeboats3
 lifebuoy6
 lifebuoys6
+lifecycle5
+lifecycles6
 lifeforms3
 lifeguard3
 lifeguards3
+lifehack6
+lifehacks6
 lifeless3
 lifelessly6
 lifelessness6
@@ -63564,6 +64240,9 @@ ligaturing5
 liger7
 ligers7
 light1
+lightbox6
+lightbulb5
+lightbulbs6
 lighted2
 lighten3
 lightened3
@@ -63600,6 +64279,8 @@ lightninged2
 lightnings2
 lightproof6
 lights1
+lightsaber5
+lightsabers6
 lightship6
 lightships6
 lightsome7
@@ -63929,10 +64610,12 @@ lions3
 lip2
 lipase7
 lipases7
+lipgloss6
 lipid5
 lipidic7
 lipids5
 lipizzaner9
+lipo6
 lipocaic7
 lipography7
 lipoid7
@@ -63943,6 +64626,7 @@ lipomas7
 lipophilic7
 lipoprotein7
 lipoproteins7
+lipos6
 liposuction5
 lipotropic7
 lipotropin7
@@ -64220,6 +64904,11 @@ liverymen6
 lives1
 livest2
 livestock3
+livestream5
+livestreamed6
+livestreamer6
+livestreaming6
+livestreams6
 livia9
 livid3
 lividities7
@@ -64250,8 +64939,6 @@ llano5
 llanos5
 llewellyn9
 lloyd9
-lm7
-ln7
 lo5
 loach7
 loaches7
@@ -64384,8 +65071,10 @@ locator6
 locators6
 locavore5
 locavores5
+loch4
 lochia7
 lochinvar9
+lochs6
 loci5
 lock1
 lockable5
@@ -64393,6 +65082,8 @@ lockage7
 lockages7
 lockbox7
 lockboxes7
+lockdown4
+lockdowns6
 locke9
 lockean9
 locked1
@@ -64614,6 +65305,8 @@ longan7
 longanimities7
 longanimity7
 longans7
+longboard6
+longboards6
 longboat5
 longboats5
 longbow6
@@ -64645,6 +65338,10 @@ longitude3
 longitudes3
 longitudinal3
 longitudinally5
+longlist6
+longlisted6
+longlisting6
+longlists6
 longs3
 longship7
 longshore7
@@ -64809,8 +65506,8 @@ lost1
 lot1
 lota7
 lotas7
-lothario9
-lotharios9
+lothario6
+lotharios6
 loti7
 lotic7
 lotion3
@@ -64902,6 +65599,8 @@ lovebirds5
 lovechild6
 lovecraft9
 loved2
+lovefest6
+lovefests6
 lovegrass7
 lovelace9
 loveless5
@@ -64913,6 +65612,7 @@ loveliness3
 lovelock7
 lovelorn5
 lovely2
+lovemaking0
 lover2
 loverly7
 lovers2
@@ -64926,6 +65626,10 @@ loveys6
 loving2
 lovingly3
 low1
+lowball6
+lowballed6
+lowballing6
+lowballs6
 lowborn6
 lowboy6
 lowboys6
@@ -64982,7 +65686,6 @@ loyola9
 lozenge3
 lozenges3
 lozengy7
-ls4
 luanda9
 luann9
 luau5
@@ -65372,7 +66075,6 @@ luzon9
 lvov9
 lwei7
 lweis7
-lx7
 lyallpur9
 lycanthrope7
 lycanthropes7
@@ -65388,7 +66090,8 @@ lychgates6
 lychnis7
 lychnises7
 lycopodium7
-lycra9
+lycra5
+lycras6
 lycurgus9
 lyddite7
 lydia9
@@ -65502,10 +66205,12 @@ macao9
 macaque6
 macaques6
 macarena7
+macaron6
 macaroni3
 macaronic7
 macaronics7
 macaronis3
+macarons6
 macaroon5
 macaroons5
 macarthur9
@@ -65517,6 +66222,8 @@ macbride9
 maccabees9
 maccabeus9
 maccaboy7
+macchiato6
+macchiatos6
 macdonald9
 mace3
 maced3
@@ -65561,9 +66268,9 @@ machree7
 machzor7
 macias9
 macing3
-macintosh9=mackintosh
+macintosh6=mackintosh
 macintoshes6=mackintoshes
-mack9=mac
+mack7=mac
 mackenzie9
 mackerel3
 mackerels3
@@ -65707,6 +66414,7 @@ mafia6
 mafias6
 mafiosi6
 mafioso6
+mag3
 magazine2
 magazines2
 magdalen7
@@ -65733,8 +66441,10 @@ magicked6
 magicking6
 magics6
 maginot9
+magister6
 magisterial5
 magisterially5
+magisters6
 magistery7
 magistracy6
 magistral7
@@ -65853,6 +66563,8 @@ mahdi9
 mahfouz9
 mahican9
 mahicans9
+mahjong5
+mahjongs6
 mahler9
 mahlstick7
 mahlsticks7
@@ -66350,6 +67062,7 @@ manganese5
 manganite7
 manganites7
 manganous7
+mangas6
 mange3
 manger3
 mangers3
@@ -66367,6 +67080,7 @@ mangling2
 mango3
 mangoes3
 mangonel7
+mangos6
 mangosteen7
 mangosteens7
 mangrove3
@@ -66448,6 +67162,8 @@ manitoba9
 manitou7
 manitoulin9
 mankind2
+mankini6
+mankinis6
 manky6
 manley9
 manlier3
@@ -67014,12 +67730,16 @@ marzipan5
 mas3
 masada9
 masai9
+masala5
+masalas6
 masaryk9
 mascagni9
 mascara3
 mascaraed3
 mascaraing3
 mascaras3
+mascarpone6
+mascarpones6
 mascle7
 mascon7
 mascot3
@@ -67055,7 +67775,7 @@ maskers6
 masking3
 masks3
 masochism4
-masochist3
+masochist0
 masochistic4
 masochistically6
 masochists3
@@ -67081,6 +67801,8 @@ massacres3
 massacring3
 massage3
 massaged3
+massager6
+massagers6
 massages3
 massaging3
 massasauga7
@@ -67161,8 +67883,12 @@ mastoiditides7
 mastoiditis7
 mastoids5
 masts3
-masturbated4
-masturbator7
+masturbate0
+masturbated0
+masturbates0
+masturbating0
+masturbation0
+masturbator0
 masturbators7
 masturbatory6
 masurium7
@@ -67170,6 +67896,7 @@ mat3=matte
 matador3
 matadors3
 match1
+matcha5
 matchable7
 matchboard7
 matchboards7
@@ -67192,6 +67919,7 @@ matchplay7
 matchstick4
 matchsticks4
 matchup7
+matchups7
 matchwood6
 mate2
 mated3
@@ -67250,6 +67978,8 @@ matier7
 matiest7
 matilda9
 matin7
+matinee5
+matinees6
 mating3
 matings7
 matins5
@@ -67400,7 +68130,7 @@ mawkish4
 mawkishly5
 mawkishness6
 maws5
-max9
+max2
 maxed4
 maxes4
 maxi6
@@ -67433,6 +68163,7 @@ maxine9
 maxing4
 maxis6
 maxiskirt7
+maxs6
 maxwell7
 maxwells7
 may1
@@ -67492,7 +68223,6 @@ mazy7
 mazzard7
 mazzards7
 mazzini9
-mb7
 mbabane9
 mbini9
 mcadam9
@@ -67642,6 +68372,7 @@ meatuses7
 meaty4
 mecca4
 meccas4
+mech4
 mechanic1
 mechanical2
 mechanically3
@@ -67667,6 +68398,8 @@ mechanizer7
 mechanizes3
 mechanizing3
 mechanotherapy7
+mechs6
+med3
 medal3
 medalist4
 medalists4
@@ -67774,6 +68507,7 @@ medlar7
 medlars7
 medley3
 medleys3
+meds4
 medulla5
 medullar7
 medullary7
@@ -67831,6 +68565,7 @@ megalithic6
 megaliths5
 megalocardia7
 megalocardias7
+megalodon6
 megalomania4
 megalomaniac3
 megalomaniacs4
@@ -67932,6 +68667,8 @@ meld4
 melded4
 melding4
 melds4
+melee4
+melees6
 melendez9
 melic7
 melilot7
@@ -68045,6 +68782,7 @@ memorability6
 memorable2
 memorableness7
 memorably3
+memoranda6
 memorandum3
 memorandums3
 memorial3
@@ -68221,6 +68959,7 @@ meprobamate7
 meprobamates7
 merak9
 merbromin7
+merc5
 mercado9
 mercantile3
 mercantilism6
@@ -68247,6 +68986,7 @@ mercerized5
 mercerizes5
 mercerizing5
 mercers6
+merch4
 merchandise3
 merchandised3
 merchandiser6
@@ -68259,6 +68999,7 @@ merchantable6
 merchantman5
 merchantmen5
 merchants3
+merches6
 mercia9
 mercies3
 merciful3
@@ -68269,6 +69010,7 @@ merciless3
 mercilessly3
 mercilessness6
 merck9
+mercs6
 mercurate7
 mercurial5
 mercurialise7=mercurialize
@@ -68328,7 +69070,8 @@ merles7
 merlin7
 merlins7
 merlon7
-merlot9
+merlot5
+merlots6
 mermaid3
 mermaids3
 merman5
@@ -68353,6 +69096,7 @@ merriment3
 merriness5
 merritt9
 merry2
+merrygoround6
 merrymaker5
 merrymakers5
 merrymaking5
@@ -68482,6 +69226,7 @@ mestiza7
 mestizo5
 mestizos5
 met1
+meta3
 metabolic3
 metabolically6
 metabolise5=metabolize
@@ -68582,6 +69327,7 @@ metaplasia7
 metaplasm7
 metaprotein7
 metapsychology7
+metas6
 metasomatism7
 metastability7
 metastable7
@@ -68608,6 +69354,8 @@ metathesise7=metathesize
 metathesize7
 metathetic7
 metathetical7
+metaverse6
+metaverses6
 metaxylem7
 mete3
 meted3
@@ -68687,6 +69435,8 @@ methyl6
 methylal7
 methylamine7
 methylated7
+methylation5
+methylations6
 methylene7
 methylic7
 methylmercury7
@@ -68755,6 +69505,8 @@ metropolitical7
 metrorrhagia7
 metrorrhagias7
 metros2
+metrosexual6
+metrosexuals6
 metternich9
 mettle3
 mettlesome5
@@ -68790,7 +69542,6 @@ mezzos6
 mezzotint7
 mezzotinter7
 mezzotints7
-mf7
 mfume9
 mg9
 mgm9
@@ -68862,6 +69613,11 @@ microbiologically7
 microbiologist5
 microbiologists5
 microbiology3
+microbiome5
+microbiomes6
+microbiota6
+microblog6
+microblogs6
 microbrew7
 microbrewer7
 microbreweries6
@@ -68875,6 +69631,7 @@ microcephalous7
 microcephaly7
 microchemistry7
 microchip4
+microchipped6
 microchips4
 microcircuit6
 microcircuitry7
@@ -68963,6 +69720,7 @@ micronesian9
 microns5
 micronucleus7
 micronutrient7
+micronutrients7
 microorganism3
 microorganisms3
 micropalaeontologies7=micropaleontologies
@@ -69045,6 +69803,8 @@ middlemen3
 middlemost6
 middles3
 middleton9
+middleware6
+middlewares6
 middleweight5
 middleweights5
 middling5
@@ -69195,7 +69955,9 @@ milers5
 miles1
 milestone3
 milestones3
+milf0
 milford9
+milfs0
 milia7
 miliaria7
 miliary7
@@ -69504,6 +70266,8 @@ minified7
 minifies7
 minify7
 minifying7
+minigame6
+minigames6
 minim5
 minima5
 minimal1
@@ -69532,6 +70296,8 @@ mining2
 minion3
 minions3
 minis4
+miniscule5=minuscule
+miniscules6=minuscules
 miniseries4
 miniskirt4
 miniskirted7
@@ -69580,7 +70346,8 @@ minority1
 minors3
 minos9
 minot9
-minotaur9
+minotaur5
+minotaurs6
 minoxidil6
 minsk9
 minsky9
@@ -70249,9 +71016,13 @@ mixing1
 mixologist7
 mixologists7
 mixology7
+mixtape4
+mixtapes5
 mixtec9
 mixture2
 mixtures3
+mixup6
+mixups6
 mizar9
 mize7
 mizenmast7
@@ -70332,12 +71103,19 @@ mockingbird3
 mockingbirds3
 mockingly5
 mocks3
+mockumentaries6
+mockumentary6
+mockup6
+mockups6
 mod1
 modal3
 modalities6
 modality6
 modally7
 modals4
+modded5
+modding6
+moddings6
 mode1
 model1
 modeled2
@@ -70439,6 +71217,7 @@ modules2
 moduli7
 modulus5
 moe9
+moed4=med
 moet9
 mofette7
 mog7
@@ -70457,8 +71236,8 @@ mohammedanisms9
 mohammedans9
 mohave9
 mohaves9
-mohawk9
-mohawks9
+mohawk4
+mohawks6
 mohegan9
 moho9
 mohorovicic9
@@ -70503,6 +71282,8 @@ moisturizes5
 moisturizing5
 mojave9
 mojaves9
+mojito6
+mojitos6
 mojo7
 moke7
 mokes7
@@ -70716,7 +71497,6 @@ monger5
 mongered5
 mongering5
 mongers5
-mongo7
 mongodb9
 mongoes7
 mongol6
@@ -71042,9 +71822,13 @@ moody3
 mooed3
 moog9
 mooing3
+moolah6
+moolahs6
 moon2
 moonbeam3
 moonbeams3
+mooncake6
+mooncakes6
 mooncalf7
 mooned3
 mooney9
@@ -71236,6 +72020,7 @@ morons2
 morose3
 morosely5
 moroseness5
+morph5
 morphed6
 morpheme5
 morphemes5
@@ -71331,6 +72116,7 @@ mosque3
 mosques3
 mosquito3
 mosquitoes3
+mosquitos5
 moss3
 mossback6
 mossbacked7
@@ -71363,9 +72149,12 @@ mother1
 motherboard4
 motherboards4
 mothered3
-motherfucking5
+motherfucker0
+motherfuckers0
+motherfucking0
 motherhood3
 mothering3
+motherinlaw6
 motherland5
 motherlands5
 motherless5
@@ -71437,6 +72226,8 @@ motorcycling3
 motorcyclist4
 motorcyclists4
 motored3
+motorhome6
+motorhomes6
 motoring3
 motorings7
 motorisation6=motorization
@@ -71457,6 +72248,8 @@ motormouth4
 motormouths4
 motorola9
 motors2
+motorsport4
+motorsports5
 motortruck7
 motortrucks7
 motorway2
@@ -71630,7 +72423,7 @@ mozzarella5
 mozzetta7
 mozzie3
 mozzies3
-ms3
+ms8
 mu3
 muawiya9
 mubarak9
@@ -71773,8 +72566,6 @@ mujik7
 mujiks7
 mukluk5
 mukluks5
-mulatto4
-mulattoes4
 mulberries5
 mulberry5
 mulch3
@@ -71825,6 +72616,8 @@ mulroney9
 multan9
 multi3
 multiangular7
+multicast6
+multicasts6
 multicellular6
 multicellularity7
 multichannel6
@@ -71916,6 +72709,8 @@ multistage6
 multistory6
 multitask7
 multitasking3
+multitool6
+multitools6
 multitude3
 multitudes3
 multitudinous5
@@ -72081,7 +72876,8 @@ muscles2
 muscling3
 muscly6
 muscovado7
-muscovite9
+muscovite6
+muscovites6
 muscovy9
 muscular3
 muscularity5
@@ -72529,12 +73325,16 @@ naiveness7
 naivenesses7
 naiver3
 naivest3
+naivete6
+naivetes6
 naivety3
 naked2
 nakedly5
 nakedness3
 naker7
 nakfa7
+naloxone6
+naloxones6
 nam9
 namable7
 namath9
@@ -72557,7 +73357,7 @@ namibian9
 namibians9
 naming1
 namings7
-nan9=naan
+nan4=naan
 nana3
 nanak9
 nanas3
@@ -72579,10 +73379,18 @@ nanometers6
 nanometre6=nanometer
 nanometres6=nanometers
 nanook9
+nanoparticle6
+nanoparticles6
 nanosecond5
 nanoseconds5
+nanotech6
 nanotechnology5
+nanotechs6
 nanotube6
+nanotubes6
+nanowire6
+nanowires6
+nans6=naans
 nansen9
 nantes9
 nantucket9
@@ -72631,11 +73439,13 @@ narcissistic4
 narcissistically7
 narcissists4
 narcissus5
+narco6
 narcoanalysis7
 narcolepsy6
 narcoleptic6
 narcoleptics7
 narcoma7
+narcos6
 narcose7
 narcoses6
 narcosis5
@@ -72780,6 +73590,7 @@ nationhood6
 nations2
 nationwide3
 native2
+natively5
 natives2
 nativism7
 nativisms7
@@ -73318,6 +74129,8 @@ netherlands9
 nethermost5
 netherworld6
 netiquette7
+netizen6
+netizens6
 nets2
 netscape9
 netsuke7
@@ -73355,6 +74168,7 @@ neuroblast7
 neuroblasts7
 neurocele7
 neurocoele7=neurocele
+neurocognitive6
 neurogenic7
 neuroglia7
 neuroglias7
@@ -73379,6 +74193,7 @@ neuropsychiatry7
 neuroscience6
 neurosciences7
 neuroscientist7
+neuroscientists7
 neuroses3
 neurosis3
 neurosurgeon6
@@ -73432,6 +74247,7 @@ nevadan9
 nevadans9
 nevadian9
 never1
+neverending6
 nevermore5
 nevertheless1
 nevi6
@@ -73477,6 +74293,8 @@ newscasters3
 newscasts3
 newsdealer6
 newsdealers6
+newsfeed6
+newsfeeds6
 newsflash5
 newsflashes6
 newsgirl6
@@ -73640,7 +74458,6 @@ niggard5
 niggardliness5
 niggardly5
 niggards5
-niggaz5
 niggerhead7
 niggle4
 niggled4
@@ -73786,10 +74603,14 @@ nippier3
 nippiest3
 nippiness6
 nipping3
+nipple0
+nipples0
 nippon9
 nipponese9
 nippy3
 nips3
+niqab6
+niqabs6
 nirenberg9
 nirvana5
 nisan9
@@ -73800,9 +74621,9 @@ nisus7
 nisuses7
 nit3
 nita9
-nite2=night
+nite5=night
 niter5
-nites3=nights
+nites6=nights
 nitid7
 nitpick5
 nitpicked5
@@ -73944,6 +74765,8 @@ noggins5
 nogs7
 nohow6
 noil7
+noir4
+noirs6
 noise1
 noised3
 noiseless3
@@ -74570,6 +75393,8 @@ nonworking6
 nonwoven7
 nonyielding6
 nonzero5
+noob5
+noobs6
 noodle3
 noodled3
 noodlehead7
@@ -74587,6 +75412,8 @@ noontime5
 noose3
 nooses3
 nootka9
+nootropic6
+nootropics6
 nope4
 noplace7
 nor1
@@ -74641,6 +75468,8 @@ normatively7
 normativeness7
 normed7
 norms3
+norovirus6
+noroviruses6
 norplant9
 norris9
 norse9
@@ -74838,6 +75667,7 @@ nourishing3
 nourishment3
 nous5
 nouses7
+nouveau5
 nova3
 novaculite7
 novae5
@@ -74885,7 +75715,8 @@ novitiates5
 novobiocin7
 novobiocins7
 novocain9
-novocaine9
+novocaine6
+novocaines6
 novocains9
 novokuznetsk9
 novosibirsk9
@@ -74962,7 +75793,7 @@ nuclide7
 nuclidic7
 nude3
 nuder3
-nudes3
+nudes0
 nudest3
 nudge3
 nudged3
@@ -75062,6 +75893,8 @@ numskulls5
 nun2
 nunatak7
 nunavut9
+nunchuck6
+nunchucks6
 nunciature7
 nuncio5
 nuncios5
@@ -75113,6 +75946,8 @@ nuthatch5
 nuthatches5
 nuthouse6
 nuthouses6
+nutjob6
+nutjobs6
 nutlet7
 nutmeat5
 nutmeats5
@@ -75183,11 +76018,14 @@ nymphet6
 nymphets6
 nympheum7
 nymphlike7
+nympho0
 nympholepsies7
 nympholepsy7
+nymphomania0
 nymphomaniac4
 nymphomaniacal7
 nymphomaniacs4
+nymphos0
 nymphs3
 nyquil9
 nystagmic7
@@ -75872,6 +76710,7 @@ offish6
 offishly7
 offishness7
 offkey7
+offline3
 offload3
 offloaded5
 offloading5
@@ -75880,6 +76719,8 @@ offprint6
 offprints6
 offs3
 offscreen7
+offseason4
+offseasons6
 offset2
 offsets2
 offsetting2
@@ -76119,6 +76960,7 @@ omasum7
 omayyad9
 omber7
 ombre7=omber
+ombres7
 ombudsman4
 ombudsmanship7
 ombudsmen4
@@ -76213,6 +77055,8 @@ onerously6
 onerousness6
 ones1
 oneself2
+onesie5
+onesies6
 onetime4
 ongoing2
 onion2
@@ -76724,8 +77568,10 @@ organotherapy7
 organs2
 organza6
 organzine7
-orgasmic5
+orgasm0
+orgasmic0
 orgasmically7
+orgasms0
 orgastically7
 orgeat7
 orgiast7
@@ -76733,6 +77579,7 @@ orgiastic5
 orgiastically7
 orgies3
 orgulous7
+orgy0
 oriel6
 oriels6
 orient2
@@ -76875,6 +77722,7 @@ ort7
 ortega9
 orthicon7
 orthicons7
+ortho5
 orthocephalic7
 orthochromatic7
 orthoclase7
@@ -76924,6 +77772,7 @@ orthopterans7
 orthopterous7
 orthoptic7
 orthorhombic7
+orthos6
 orthoscope7
 orthoses7
 orthosis7
@@ -77142,8 +77991,8 @@ ought1
 ouguiya7
 ouguiyas7
 oui7
-ouija9
-ouijas9
+ouija5
+ouijas6
 ounce3
 ounces3
 ouphe7
@@ -77229,6 +78078,7 @@ outdoing3
 outdone3
 outdoor3
 outdoors3
+outdoorsman6
 outdoorsy6
 outdraw6
 outdrawing6
@@ -77474,6 +78324,7 @@ outsider3
 outsiders3
 outsides3
 outsize5
+outsized6=outsize
 outsizes5
 outskirt3
 outskirts3
@@ -77694,6 +78545,11 @@ overcharged3
 overcharges3
 overcharging3
 overcheck7
+overclock6
+overclocked6
+overclocking6
+overclockings6
+overclocks6
 overclothes7
 overcloud6
 overclouded6
@@ -77921,6 +78777,7 @@ overheating3
 overheats3
 overhung3
 overhurried7
+overhyped6
 overidealistic7
 overimpress7
 overincline7
@@ -78202,6 +79059,10 @@ overspend5
 overspending5
 overspends5
 overspent5
+overspill6
+overspilled6
+overspilling6
+overspills6
 overspread5
 overspreading5
 overspreads5
@@ -78467,6 +79328,8 @@ oxyacid7
 oxyacids7
 oxycephalies7
 oxycephaly7
+oxycodone6
+oxycodones6
 oxycontin9
 oxygen2
 oxygenate5
@@ -78528,6 +79391,8 @@ pacha7
 pachalic7
 pachas7
 pacheco9
+pachinko6
+pachinkos6
 pachisi7
 pachisis7
 pachyderm5
@@ -78631,7 +79496,6 @@ paedogenesis7=pedogenesis
 paedological7=pedological
 paedologist7=pedologist
 paedology7=pedology
-paedophilia6=pedophilia
 paedophilic7=pedophilic
 paella6
 paellas6
@@ -79006,6 +79870,8 @@ pancake3
 pancaked3
 pancakes3
 pancaking3
+pancetta6
+pancettas6
 panchromatic5
 pancratium7
 pancreas3
@@ -79041,6 +79907,8 @@ pandurate7
 pandybat7
 pane3
 paned7
+paneer6
+paneers6
 panegyric5
 panegyrical7
 panegyrically7
@@ -79089,10 +79957,14 @@ panicled7
 panicles7
 panics3
 paniculate7
+panini5
+paninis6
 panjandra7
 panjandrum7
 panjandrums7
 pankhurst9
+panko6
+pankos6
 panlogism7
 panmunjom9
 panne7
@@ -79137,6 +80009,7 @@ pantheons5
 panther3
 panthers3
 pantie3
+panties3
 pantile7
 pantiled7
 pantiles7
@@ -79159,6 +80032,7 @@ pantry3
 pants2
 pantsuit5
 pantsuits5
+panty4=pantie
 pantyhose4
 pantyliner6
 pantywaist6
@@ -79496,7 +80370,8 @@ parcels3
 parcenary7
 parch3
 parched3
-parcheesi9
+parcheesi6
+parcheesis6
 parches3
 parching3
 parchment3
@@ -79625,8 +80500,8 @@ parlous6
 parlously7
 parlousness7
 parmenides9
-parmesan9
-parmesans9
+parmesan4
+parmesans6
 parmigiana6
 parmigiano7=parmigiana
 parnassus9
@@ -80051,6 +80926,8 @@ pathologist3
 pathologists3
 pathology3
 pathoneurosis7
+pathophysiologies6
+pathophysiology5
 pathos3
 paths2
 pathway3
@@ -80504,7 +81381,6 @@ pedologist7
 pedology7
 pedometer5
 pedometers5
-pedophilia6
 pedophilic7
 pedro9
 peduncle6
@@ -80515,6 +81391,7 @@ peed4
 peeing4
 peek3
 peekaboo4
+peekaboos6
 peeked3
 peeking3
 peeks3
@@ -80568,6 +81445,7 @@ pegasuses9
 pegboard6
 pegboards6
 pegged3
+pegging0
 peggy9
 pegmatite7
 pegmatites7
@@ -80724,6 +81602,8 @@ penile5
 peninsula3
 peninsular5
 peninsulas3
+penis0
+penises0
 penitence3
 penitent3
 penitential5
@@ -81251,6 +82131,8 @@ perlocution7
 perlocutionary7
 perm4
 permafrost5
+permalink6
+permalinks6
 permalloy7
 permanence3
 permanency6
@@ -81426,6 +82308,8 @@ personate7
 personated7
 personates7
 personating7
+personhood5
+personhoods6
 personification3
 personifications3
 personified3
@@ -81702,7 +82586,6 @@ pfennig6
 pfennige7
 pfennigs6
 pfizer9
-ph5
 phaedra9
 phaenology7=phenology
 phaethon9
@@ -81753,6 +82636,7 @@ pharisaic6
 pharisaical7
 pharisee6
 pharisees6
+pharma4
 pharmaceutic6
 pharmaceutical3
 pharmaceuticals3
@@ -81773,6 +82657,7 @@ pharmacopoeias5
 pharmacopsychosis7
 pharmacotherapy6
 pharmacy2
+pharmas6
 pharos7
 pharoses7
 pharyngeal5
@@ -82080,6 +82965,8 @@ photoactinic7
 photoactive7
 photoaging7
 photobathic7
+photobomb6
+photobombs6
 photocathode7
 photocathodes7
 photocell6
@@ -82132,6 +83019,7 @@ photoflashes7
 photoflood7
 photofloods7
 photofluorography7
+photog6
 photogene7
 photogenic3
 photogenically6
@@ -82149,6 +83037,7 @@ photographs2
 photography3
 photogravure7
 photogravures7
+photogs6
 photoing3
 photojournalism5
 photojournalist5
@@ -82178,6 +83067,7 @@ photomural7
 photon3
 photoneutron7
 photonic7
+photonics6
 photons3
 photoperiod7
 photophilous7
@@ -82203,6 +83093,12 @@ photosensitize7
 photosensitized7
 photosensitizes7
 photosensitizing7
+photoshoot5
+photoshoots6
+photoshop3
+photoshopped4
+photoshopping6
+photoshops6
 photosphere7
 photospheric7
 photostat6
@@ -82239,6 +83135,7 @@ phototypesetting5
 phototypography7
 phototypy7
 photovoltaic6
+photovoltaics6
 photozincography7
 phots7
 php9
@@ -82399,17 +83296,14 @@ picasso9
 picayune5
 piccadilly9
 piccalilli5
-piccaninnies7
-piccaninny7
 piccolo3
 piccoloist7
 piccolos3
 pice7
 piceous7
 pick1
-pickaninnies7
-pickaninny7
 pickax3
+pickaxe6
 pickaxed3
 pickaxes3
 pickaxing3
@@ -82435,6 +83329,7 @@ pickiness6
 picking1
 pickings5
 pickle3
+pickleball6
 pickled3
 pickles3
 pickling3
@@ -82519,11 +83414,15 @@ pierces3
 piercing3
 piercingly5
 piercings4
+pierogi6
+pierogis6
 pierre9
 pierrot9
 piers3
 pies3
 piet7
+pieta6
+pietas6
 pietism7
 pietisms7
 pietist7
@@ -82611,7 +83510,7 @@ pilaster5
 pilastered7
 pilasters5
 pilate9
-pilates9
+pilates5
 pilau6=pilaf
 pilaus6=pilafs
 pilaw6=pilaf
@@ -82725,6 +83624,8 @@ pimps4
 pin2
 pinafore5
 pinafores5
+pinata6
+pinatas6
 pinatubo9
 pinball5
 pincer4
@@ -82765,6 +83666,8 @@ pinfolds7
 ping4
 pinged4
 pinging4
+pingpong6
+pingpongs6
 pings4
 pinguid7
 pinhead5
@@ -82966,12 +83869,13 @@ pismire6
 pismires6
 piso7
 pisolite7
-piss4
+piss0
 pissaro9
-pissed4
+pissed0
 pisser6
 pissers6
-pisses4
+pisses0
+pissing0
 pissoir6
 pissoirs6
 pistachio3
@@ -83078,6 +83982,7 @@ pivots3
 pix6
 pixel4
 pixelate7
+pixelated6
 pixelation7
 pixellate7
 pixels4
@@ -83416,6 +84321,12 @@ playbill5
 playbills5
 playbook6
 playbooks6
+playboy0
+playboys0
+playdate6
+playdates6
+playdough6
+playdoughs6
 played1
 player2
 players2
@@ -83441,6 +84352,10 @@ playlet7
 playlets7
 playlist5
 playlists5
+playmaker5
+playmakers6
+playmaking6
+playmakings6
 playmate3
 playmates3
 playoff4
@@ -83459,6 +84374,8 @@ playsuits7
 playtex9
 plaything3
 playthings3
+playthrough5
+playthroughs6
 playtime6
 playwright3
 playwrights3
@@ -83522,6 +84439,7 @@ plectron7
 plectrons7
 plectrum5
 plectrums5
+pled5
 pledge3
 pledged3
 pledgee7
@@ -83579,6 +84497,8 @@ pleuropneumonia7
 plexiform7
 plexiglas8
 plexiglases8
+plexiglass6
+plexiglasses6
 plexor7
 plexors7
 plexus5
@@ -83635,6 +84555,8 @@ plosions7
 plosive6
 plosives6
 plot1
+plotline6
+plotlines6
 plots1
 plotted2
 plotter2
@@ -83785,7 +84707,9 @@ pluses3
 plush3
 plusher3
 plushest3
+plushie6
 plushier5
+plushies6
 plushiest5
 plushily7
 plushiness7
@@ -83874,6 +84798,9 @@ pocosin7
 pod3
 podagra7
 podcast5
+podcasted6
+podcaster6
+podcasters6
 podcasting5
 podcasts5
 podded3
@@ -84031,8 +84958,8 @@ polarized3
 polarizer7
 polarizes3
 polarizing3
-polaroid8
-polaroids8
+polaroid5
+polaroids6
 polder7
 pole2
 poleax7
@@ -84162,7 +85089,7 @@ pollinoses7
 pollinosis7
 polliwog5
 polliwogs5
-pollock9=pollack
+pollock7=pollack
 polls2
 pollster3
 pollsters3
@@ -84178,7 +85105,8 @@ pollution2
 pollutions7
 pollux9
 polly9
-pollyanna9
+pollyanna6
+pollyannas6
 pollywog6=polliwog
 pollywogs6=polliwogs
 polo3
@@ -84200,6 +85128,7 @@ polyadelphous7
 polyamide7
 polyamides7
 polyamories5
+polyamorous6
 polyamory5
 polyandrist7
 polyandrists7
@@ -84491,9 +85420,7 @@ poodles3
 poods7
 pooed6
 poof6
-poofs6
-poofter6
-poofters6
+poofs0
 pooh5
 poohed5
 poohing5
@@ -84509,7 +85436,9 @@ poolrooms6
 pools3
 poolside6
 poolsides6
+poon0
 poona9
+poons0
 poop3
 pooped3
 pooping3
@@ -84564,7 +85493,8 @@ poppy3
 poppycock5
 poppyhead7
 pops2
-popsicle8
+popsicle5
+popsicles6
 populace2
 populaces3
 popular1
@@ -84626,11 +85556,14 @@ porkiest6
 porkpie7
 porkpies7
 porky6
+porn0
+porno0
 pornocracy7
 pornographer4
 pornographers4
-pornographic3
+pornographic0
 pornographically6
+pornography0
 porosity5
 porous3
 porously7
@@ -84767,7 +85700,9 @@ positrons5
 posits5
 posologies7
 posology7
+poss6
 posse4
+possed6
 posses4
 possess2
 possessed2
@@ -84790,6 +85725,7 @@ possible1
 possibles3
 possibly1
 possie7
+possing6
 possum3
 possums3
 post1
@@ -84837,6 +85773,7 @@ posters2
 postexilian7
 postfix7
 postfixes7
+postgame5
 postglacial7
 postgraduate3
 postgraduates3
@@ -84917,6 +85854,7 @@ postscripts3
 postseason6
 postseasonal7
 postseasons6
+postsecondary5
 postsynaptic6
 postulancy7
 postulant7
@@ -85101,6 +86039,8 @@ pout3
 pouted3
 pouter6
 pouters6
+poutine6
+poutines6
 pouting3
 poutingly7
 pouts3
@@ -85127,6 +86067,10 @@ powering2
 powerless3
 powerlessly5
 powerlessness4
+powerlifter6
+powerlifters6
+powerlifting5
+powerliftings6
 powerpc9
 powerpoint9
 powers1
@@ -85316,6 +86260,8 @@ prebend7
 prebendaries7
 prebendary7
 prebends7
+prebiotic6
+prebiotics6
 preboil7
 prebook7
 prebuilt7
@@ -85401,13 +86347,16 @@ precipitous3
 precipitously5
 precipitousness7
 precipitousnesses7
+precis6
 precise1
+precised6
 precisely1
 preciseness5
 preciser3
 precises5
 precisest3
 precisian7
+precising6
 precision2
 precisions7
 precivilisation7=precivilization
@@ -85704,11 +86653,17 @@ prelature7
 prelatures7
 prelaunch7
 prelect7
+prelim6
 preliminaries3
 preliminarily7
 preliminary2
 prelims6
 preliterate6
+preload6
+preloaded6
+preloading6
+preloads6
+preloved6
 prelude3
 preludes3
 preludial7
@@ -85792,6 +86747,10 @@ preordain5
 preordained5
 preordaining5
 preordains5
+preorder5
+preordered6
+preordering6
+preorders6
 preordination7
 preordinations7
 preowned6
@@ -85894,6 +86853,8 @@ presaged4
 presager7
 presages4
 presaging4
+presale6
+presales6
 presbyopia6
 presbyopic7
 presbyter6
@@ -86212,7 +87173,7 @@ pricey4
 pricier4
 priciest4
 pricing2
-prick3
+prick0
 pricked3
 pricker6
 prickers6
@@ -86228,7 +87189,7 @@ prickliest3
 prickliness6
 prickling3
 prickly3
-pricks3
+pricks0
 pride2
 prided3
 prideful6
@@ -86507,6 +87468,8 @@ probed3
 probes3
 probing3
 probings6
+probiotic5
+probiotics5
 probity5
 problem1
 problematic3
@@ -86714,6 +87677,8 @@ proficiently3
 proficients3
 profile2
 profiled3
+profiler6
+profilers6
 profiles2
 profiling3
 profit2
@@ -87200,6 +88165,8 @@ proscriptions4
 proscriptive7
 proscriptively7
 prose2
+prosecco5
+proseccos6
 prosector7
 prosecutable7
 prosecute2
@@ -87282,11 +88249,11 @@ prosthetically7
 prosthetics7
 prosthodontics7
 prosthodontist7
-prostitute2
+prostitute0
 prostituted3
-prostitutes2
+prostitutes0
 prostituting3
-prostitution3
+prostitution0
 prostomium7
 prostrate3
 prostrated3
@@ -87573,7 +88540,6 @@ pryingly7
 pryings7
 pryor9
 prytaneum7
-ps7
 psalm3
 psalmbook7
 psalmist5
@@ -87782,6 +88748,7 @@ pub2
 pubertal6
 puberty3
 puberulent7
+pubes0
 pubescence4
 pubescent5
 pubic4
@@ -87931,6 +88898,8 @@ pullulates7
 pullulating7
 pullulation7
 pullulations7
+pullup6
+pullups6
 pulmonary3
 pulmonate7
 pulmonic7
@@ -88268,6 +89237,7 @@ pus3
 pusan9
 pusey9
 push1
+pushback5
 pushball7
 pushballs7
 pushbike6
@@ -88292,6 +89262,8 @@ pushovers3
 pushpin6
 pushpins6
 pushtu9
+pushup6
+pushups6
 pushy3
 pusillanimity5
 pusillanimous5
@@ -88301,6 +89273,7 @@ pusses3
 pussier3
 pussies3
 pussiest3
+pussy0
 pussycat4
 pussycats4
 pussyfoot4
@@ -88434,8 +89407,8 @@ pyrethrum7
 pyrethrums7
 pyretic7
 pyretotherapy7
-pyrex8
-pyrexes8
+pyrex6
+pyrexes6
 pyrexia7
 pyrexias7
 pyridine7
@@ -88546,6 +89519,8 @@ quackish7
 quacks3
 quacksalver7
 quad4
+quadcopter6
+quadcopters6
 quadrangle3
 quadrangles3
 quadrangular5
@@ -88951,6 +89926,7 @@ quinacrines7
 quinary7
 quinate7
 quince5
+quinceanera6
 quincentenaries7
 quincentenary7
 quinces5
@@ -88963,6 +89939,7 @@ quinidine6
 quinine3
 quinn9
 quinoa6
+quinoas6
 quinol7
 quinone7
 quinonoid7
@@ -89077,6 +90054,8 @@ quoit5
 quoited5
 quoiting5
 quoits5
+quokka6
+quokkas6
 quondam5
 quonset9
 quorate6
@@ -89382,6 +90361,8 @@ ragamuffin3
 ragamuffins3
 ragas5
 ragbag6
+ragdoll6
+ragdolls6
 rage2
 raged3
 rager3
@@ -89458,6 +90439,8 @@ raindrops3
 rained2
 rainfall3
 rainfalls3
+rainforest4
+rainforests5
 rainier3
 rainiest3
 raininess7
@@ -89533,6 +90516,7 @@ rambutans7
 ramekin6
 ramekins6
 ramen7
+ramens7
 ramentum7
 ramie6
 ramification3
@@ -89685,9 +90669,6 @@ rapacious5
 rapaciously5
 rapaciousness5
 rapacity5
-raped3
-raper6
-rapers6
 rapeseed6
 raphael9
 rapid1
@@ -90168,7 +91149,9 @@ realms2
 realness6
 realpolitik6
 reals3
-realtor8
+realtime5
+realtor4
+realtors5
 realty3
 ream3
 reamed3
@@ -90332,11 +91315,16 @@ reawakening5
 reawakens5
 reawoke7
 reba9
+rebalance5
 rebalanced7
+rebalances6
+rebalancing6
 rebaptise7=rebaptize
 rebaptism7
 rebaptize7
+rebar6
 rebarbative7
+rebars6
 rebatable7
 rebate3
 rebated3
@@ -90382,6 +91370,10 @@ rebounded3
 rebounding3
 rebounds3
 rebozo7
+rebrand5
+rebranded5
+rebranding5
+rebrands6
 rebreather7
 rebroadcast5
 rebroadcasting5
@@ -90873,6 +91865,7 @@ recording1
 recordings2
 recordist7
 recordists7
+recordkeeping6
 records1
 recount3
 recountal7
@@ -90975,6 +91968,8 @@ rectorship7
 rectory5
 rectos6
 rectrix7
+rectum0
+rectums0
 rectus7
 recumbency7
 recumbent5
@@ -91232,8 +92227,10 @@ redshank7
 redshanks7
 redshift7
 redshifts7
-redskin4
-redskins4
+redshirt5
+redshirted6
+redshirting6
+redshirts6
 redstart7
 redstarts7
 redtop7
@@ -91437,6 +92434,7 @@ reference1
 referenced2
 references1
 referencing2
+referenda6
 referendum2
 referendums3
 referent5
@@ -91611,6 +92609,10 @@ refrained3
 refraining3
 refrainment7
 refrains3
+reframe6
+reframed6
+reframes6
+reframing6
 refrangible7
 refreeze6
 refreezes6
@@ -91732,6 +92734,8 @@ regents3
 regerminate7
 regex6
 reggae4
+reggaeton6
+reggaetons6
 reggie9
 regicidal6
 regicide5
@@ -91894,6 +92898,10 @@ rehired5
 rehires5
 rehiring5
 rehnquist9
+rehome6
+rehomed6
+rehomes6
+rehoming6
 rehouse6
 rehoused6
 rehouses6
@@ -91917,7 +92925,13 @@ reignited6
 reignites6
 reigniting6
 reigns3
+reiki6
+reikis6
 reilly9
+reimagine6
+reimagined6
+reimagines6
+reimagining6
 reimbursable6
 reimburse3
 reimbursed3
@@ -92273,6 +93287,7 @@ relocated3
 relocates3
 relocating3
 relocation2
+relocations6
 relocked7
 relucent7
 reluct7
@@ -92551,6 +93566,7 @@ renegotiation6
 renes7=ernes
 renew2
 renewable3
+renewables4
 renewal3
 renewals3
 renewed2
@@ -92859,7 +93875,13 @@ repossesses4
 repossessing4
 repossession5
 repossessions5
+repost3
+reposted5
+reposting5
+reposts6
 repp7
+repping6
+reppings6
 repps7
 reprehend5
 reprehended5
@@ -93020,7 +94042,10 @@ repurchase6
 repurchased6
 repurchases6
 repurchasing6
+repurpose6
 repurposed6
+repurposes6
+repurposing6
 reputability6
 reputable3
 reputably5
@@ -93622,16 +94647,16 @@ retaliative6
 retaliator7
 retaliators7
 retaliatory5
-retard3
+retard0
 retardant5
 retardants5
 retardation4
-retarded3
+retarded0
 retarder6
 retarders6
 retarding3
 retardment7
-retards3
+retards0
 retaste7
 retaught6
 retch3
@@ -93692,6 +94717,8 @@ retinitis7
 retinoblastoma6
 retinol7
 retinols7
+retinopathies6
+retinopathy6
 retinoscope7
 retinoscopy7
 retinue4
@@ -93840,6 +94867,7 @@ retrospectives3
 retrospects3
 retroversion7
 retroversions7
+retroviral6
 retrovirus6
 retroviruses6
 retrusion7
@@ -94429,6 +95457,7 @@ riderless6
 riders3
 ridership6
 rides2
+rideshare6
 ridge3
 ridged3
 ridgeling7
@@ -94451,8 +95480,8 @@ riefenstahl9
 riel7
 riels7
 riemann9
-riesling9
-rieslings9
+riesling6
+rieslings6
 rife3
 rifely7
 rifeness7
@@ -94567,6 +95596,7 @@ rimiest7
 riming5
 rimless6
 rimmed3
+rimming0
 rimose7
 rimple7
 rimrock7
@@ -94764,6 +95794,7 @@ riyadh9
 riyal6
 riyals6
 rizal9
+rizz6
 rn9
 roach3
 roaches3
@@ -94781,6 +95812,8 @@ roadhouses4
 roadie6
 roadies6
 roadkill4
+roadmap4
+roadmaps6
 roadrunner4
 roadrunners4
 roads2
@@ -94859,6 +95892,7 @@ robocalls5
 robomb7
 roborant7
 robot2
+robotaxi6
 robotic5
 robotically7
 roboticist7
@@ -95010,8 +96044,11 @@ rollback5
 rollbacks5
 rolled2
 roller3
-rollerblade8
+rollerblade6
+rollerbladed6
+rollerblades6
 rollerblading6
+rollerbladings6
 rollercoaster7
 rollers3
 rollerskate7
@@ -95025,6 +96062,8 @@ rollings6
 rollins9
 rollmop6
 rollmops6
+rollout5
+rollouts6
 rollover6
 rollovers6
 rolls2
@@ -95068,6 +96107,8 @@ romanticizes4
 romanticizing4
 romantics3
 romany9
+romcom6
+romcoms6
 rome9
 romeo6
 romeos6
@@ -95096,6 +96137,8 @@ rondels7
 rondo6
 rondos6
 rondure7
+ronin5
+ronins6
 ronnie9
 ronny9
 ronstadt9
@@ -95389,6 +96432,8 @@ roundness3
 rounds2
 roundsman7
 roundsmen7
+roundtable4
+roundtables6
 roundtrip7
 roundup4
 roundups4
@@ -95479,7 +96524,6 @@ royalties2
 royalty3
 royce9
 rozelle9
-rs4
 rub2
 rubaiyat9
 rubato6
@@ -95527,8 +96571,10 @@ rubeolas7
 rubes5
 rubescent7
 rubiaceous7
-rubicon9
-rubicons9
+rubicon5
+rubiconed6
+rubiconing6
+rubicons6
 rubicund5
 rubicundity7
 rubidium6
@@ -96035,7 +97081,8 @@ sadhu6
 sadhus6
 sadie9
 sadiron7
-sadist3
+sadism0
+sadist0
 sadistic3
 sadistically4
 sadists3
@@ -96061,6 +97108,8 @@ safeguard2
 safeguarded3
 safeguarding3
 safeguards2
+safehouse6
+safehouses6
 safekeeping3
 safelight7
 safely1
@@ -96396,8 +97445,8 @@ samadhi7
 samantha9
 samar9
 samara9
-samaritan9
-samaritans9
+samaritan4
+samaritans5
 samarium6
 samarkand9
 samarskite7
@@ -96408,7 +97457,6 @@ sambaing5
 sambar7
 sambars7
 sambas5
-sambo7
 same1
 samekh7
 samekhs7
@@ -96731,6 +97779,8 @@ sardonicism7
 sardonyx7
 sardonyxes7
 sards7
+saree5=sari
+sarees6=saris
 sargasso7
 sargassos7
 sargassum7
@@ -96774,12 +97824,14 @@ sashayed5
 sashaying5
 sashays5
 sashes3
+sashimi5
+sashimis6
 sasin7
 saskatchewan9
 saskatoon7
 saskatoons7
-sasquatch9
-sasquatches9
+sasquatch5
+sasquatches6
 sass4
 sassabies7
 sassaby7
@@ -96936,7 +97988,12 @@ saury7
 sausage3
 sausages3
 saussure9
+saute6
+sauted6
+sauteed6
 sauternes9
+sautes6
+sauting6
 savable6
 savage3
 savaged3
@@ -96950,7 +98007,8 @@ savagest3
 savaging3
 savagism7
 savanna5
-savannah9=savanna
+savannah3=savanna
+savannahs6
 savannas5
 savant5
 savants5
@@ -97261,6 +98319,7 @@ scarring3
 scars3
 scarves3
 scary3
+scat5
 scathe7
 scathed7
 scathes7
@@ -97269,6 +98328,9 @@ scathingly5
 scatologic7
 scatological5
 scatology6
+scats5
+scatted5
+scatter2
 scatterbrain3
 scatterbrained3
 scatterbrains3
@@ -97279,6 +98341,7 @@ scattering2
 scatterings6
 scatters2
 scattershot6
+scatting5
 scatty6
 scauper7
 scavenge4
@@ -97333,6 +98396,7 @@ scheelites7
 scheherazade9
 schelling9
 schema5
+schemas6=schemata
 schemata6
 schematic5
 schematically5
@@ -97510,6 +98574,8 @@ schottische7
 schottisches7
 schrieffer9
 schroeder9
+schtick6=shtick
+schticks6=shticks
 schubert9
 schultz9
 schulz9
@@ -97583,6 +98649,7 @@ scission7
 scissions7
 scissor3
 scissored6
+scissoring6
 scissors3
 scissure7
 scissures7
@@ -97796,6 +98863,8 @@ scrannel7
 scranton9
 scrap1
 scrapbook3
+scrapbooking6
+scrapbookings6
 scrapbooks3
 scrape3
 scraped3
@@ -97857,6 +98926,8 @@ screamer6
 screamers6
 screaming2
 screamingly6
+screamo6
+screamos6
 screams2
 scree6
 screech3
@@ -97965,7 +99036,7 @@ scroop7
 scrophulariaceous7
 scrota5
 scrotal6
-scrotum5
+scrotum0
 scrouge7
 scrounge3
 scrounged3
@@ -98223,6 +99294,8 @@ seamstress3
 seamstresses3
 seamy5
 sean9
+seance6
+seances6
 seaplane5
 seaplanes5
 seaport3
@@ -98272,6 +99345,7 @@ seasonings3
 seasons3
 seat2
 seatbelt7
+seatbelts7
 seated3
 seating3
 seatmate6
@@ -98735,8 +99809,11 @@ sematic7
 semblable7
 semblance3
 semblances3
+seme6
 semeiology7
 sememe7
+semen0
+semes6
 semester3
 semesters3
 semi5
@@ -98920,6 +99997,8 @@ sensationally4
 sensations3
 sense1
 sensed3
+sensei4
+senseis6
 senseless3
 senselessly5
 senselessness5
@@ -99146,6 +100225,8 @@ seraph5
 seraphic5
 seraphical7
 seraphically7
+seraphim6
+seraphims6
 seraphs5
 serb9
 serbia9
@@ -99276,7 +100357,8 @@ serpigo7
 serra9
 serranid7
 serranids7
-serrano9
+serrano5
+serranos6
 serrate6
 serrated4
 serration6
@@ -99358,6 +100440,8 @@ setback3
 setbacks3
 seth9
 setiform7
+setlist5
+setlists6
 seton9
 setose7
 sets1
@@ -99437,17 +100521,21 @@ sewers3
 sewing3
 sewn3
 sews3
+sex0
 sexagenarian5
 sexagenarians5
 sexagenary7
 sexagesimal7
 sexcentenary7
 sexdecillion7
+sexed0
 sexennial7
+sexes0
 sexier4
 sexiest4
 sexily5
 sexiness5
+sexing0
 sexism3
 sexist2
 sexists4
@@ -99483,7 +100571,18 @@ sextuplet6
 sextuplets6
 sextuplicate7
 sextuply7
+sexual0
+sexualise7=sexualize
+sexualised7=sexualized
+sexualises7=sexualizes
+sexualising7=sexualizing
 sexualities7
+sexuality0
+sexualize6
+sexualized6
+sexualizes6
+sexualizing6
+sexually0
 sexy2
 seychelles9
 seyfert9
@@ -99524,6 +100623,8 @@ shaddocks7
 shade2
 shaded3
 shadeless7
+shader6
+shaders6
 shades2
 shadier3
 shadiest3
@@ -99693,6 +100794,7 @@ shapely3
 shaper7
 shapers7
 shapes2
+shapewear6
 shaping2
 shapiro9
 sharable6=shareable
@@ -99755,7 +100857,7 @@ sharron9
 shashlik7
 shasta9
 shastra7
-shat5
+shat5=shit
 shatter3
 shattered3
 shattering3
@@ -99777,6 +100879,7 @@ shaving3
 shavings5
 shavuot9
 shaw7
+shawarma6
 shawl3
 shawls3
 shawm7
@@ -99844,6 +100947,7 @@ sheepherders6
 sheepish3
 sheepishly3
 sheepishness5
+sheeple6
 sheepshank7
 sheepshanks7
 sheepshead7
@@ -99862,11 +100966,15 @@ sheering3
 sheerlegs7
 sheerness6
 sheers3
+sheesh5
 sheet1
 sheeted7
 sheeting5
 sheetlike6
-sheetrock9
+sheetrock6
+sheetrocked6
+sheetrocking6
+sheetrocks6
 sheets2
 sheffield9
 sheik3=sheikh
@@ -99950,7 +101058,8 @@ sheriff3
 sheriffs3
 sherlock9
 sherman9
-sherpa9
+sherpa5
+sherpas6
 sherri9
 sherrie9
 sherries3
@@ -100144,12 +101253,19 @@ shirttails5
 shirtwaist5
 shirtwaists5
 shirty6
+shisha6
+shishas6
+shit0
 shitfaced6
-shithead6
-shitheads6
+shithead0
+shitheads0
 shitload6
+shits0
+shitted0
 shittier4
 shittiest4
+shitting0
+shitty0
 shitwork7
 shiv6
 shiva7
@@ -100374,6 +101490,8 @@ shouted2
 shouter6
 shouters6
 shouting2
+shoutout5
+shoutouts6
 shouts2
 shove2
 shoved3
@@ -100439,6 +101557,8 @@ showplace5
 showplaces5
 showroom4
 showrooms4
+showrunner5
+showrunners6
 shows1
 showstopper6
 showstoppers6
@@ -100493,6 +101613,7 @@ shrimp3
 shrimped3
 shrimper6
 shrimpers6
+shrimping3
 shrimps3
 shrine3
 shriner9
@@ -100516,6 +101637,10 @@ shriven5
 shrives5
 shriving5
 shroff7
+shroom6
+shroomed6
+shrooming6
+shrooms6
 shropshire9
 shroud3
 shrouded3
@@ -100566,6 +101691,8 @@ shunt3
 shunted3
 shunting3
 shunts3
+shuriken6
+shurikens6
 shush4
 shushed4
 shushes4
@@ -100880,6 +102007,8 @@ signposted3
 signposting3
 signposts3
 signs1
+signup5
+signups6
 sigurd9
 sihanouk9
 sika7
@@ -100978,6 +102107,8 @@ silva7
 silvan6=sylvan
 silvas7
 silver2
+silverback6
+silverbacks6
 silvered3
 silverer7
 silverfish5
@@ -101283,6 +102414,7 @@ sissyish7
 sister2
 sisterhood3
 sisterhoods3
+sisterinlaw6
 sisterliness6
 sisterly3
 sisters3
@@ -101318,7 +102450,10 @@ situational6
 situationism7
 situationist7
 situations1
+situationship6
 situla7
+situp6
+situps6
 situs7
 sitzmark7
 siva9
@@ -101375,6 +102510,8 @@ skateboarders4
 skateboarding3
 skateboards3
 skated3
+skatepark6
+skateparks6
 skater3
 skaters3
 skates3
@@ -101385,6 +102522,7 @@ skedaddle5
 skedaddled5
 skedaddles5
 skedaddling5
+skeet5
 skeeter6
 skeeters6
 skeg7
@@ -101474,6 +102612,8 @@ skillfully4
 skillfulness6
 skilling7
 skills1
+skillset6
+skillsets6
 skim3
 skimmed3
 skimmer6
@@ -101595,6 +102735,10 @@ skunked3
 skunking3
 skunks3
 sky2
+skybox6
+skyboxes6
+skybridge6
+skybridges6
 skycap5
 skycaps5
 skydive4
@@ -102186,10 +103330,12 @@ slushiest4
 slushily7
 slushiness6
 slushy4
+slut0
+sluts0
 sluttier6
 sluttiest6
 sluttish5
-slutty6
+slutty0
 sly3
 slyer3=slier
 slyest3=sliest
@@ -102406,6 +103552,9 @@ smoothly2
 smoothness3
 smooths3
 smoothy6=smoothie
+smores6
+smorgasbord6
+smorgasbords6
 smote3
 smother3
 smothered3
@@ -102434,11 +103583,13 @@ smuggles3
 smuggling3
 smugly3
 smugness4
+smut0
 smutch7
 smutched7
 smutches7
 smutching7
 smutchy7
+smuts0
 smuttier4
 smuttiest4
 smuttiness6
@@ -102519,8 +103670,12 @@ snarling3
 snarlingly6
 snarls3
 snarly6
+snatch3
+snatched3
 snatcher6
 snatchers6
+snatches3
+snatching3
 snatchy7
 snath7
 snazzier4
@@ -102730,12 +103885,16 @@ snowfield6
 snowfields6
 snowflake3
 snowflakes3
+snowglobe6
+snowglobes6
 snowier3
 snowiest3
 snowiness6
 snowing3
 snowline6
 snowman4
+snowmelt6
+snowmelts6
 snowmen4
 snowmobile4
 snowmobiled4
@@ -102764,6 +103923,7 @@ snub3
 snubbed3
 snubbing3
 snubs3
+snuck4
 snuff3
 snuffbox5
 snuffboxes5
@@ -102941,14 +104101,17 @@ sodding3
 soddy9
 sodium3
 sodom9
-sodomise6
+sodomise6=sodomize
 sodomised6=sodomized
-sodomises6
+sodomises6=sodomizes
 sodomising6=sodomizing
-sodomite5
-sodomites5
+sodomite0
+sodomites0
+sodomize0
 sodomized6
+sodomizes0
 sodomizing6
+sodomy0
 sods3
 soever6
 sofa3
@@ -102962,6 +104125,7 @@ softback6
 softball3
 softballs3
 softbound6
+softcore6
 softcover6
 soften3
 softened3
@@ -102996,6 +104160,8 @@ soiling3
 soils3
 soilure7
 soilures7
+soiree6
+soirees6
 sojourn3
 sojourned3
 sojourner6
@@ -103469,6 +104635,10 @@ sou6
 soubise7
 soubrette7
 soubrettes7
+soufflaed7=souffled
+souffle6
+souffled6
+souffles6
 sough5
 soughed5
 soughing5
@@ -103533,6 +104703,8 @@ sour3
 sourball7
 sourballs7
 source1
+sourcebook6
+sourcebooks6
 sourced3
 sourceforge9
 sourceless7
@@ -103686,7 +104858,10 @@ spacings7
 spacious3
 spaciously5
 spaciousness4
-spackle9
+spackle6
+spackled6
+spackles6
+spackling6
 spade3
 spaded3
 spadefish7
@@ -103715,7 +104890,9 @@ spambots7
 spammed5
 spammer5
 spammers5
+spammies6
 spamming5
+spammy6
 spams5
 span2
 spancel7
@@ -104016,6 +105193,7 @@ speed1
 speedball7
 speedboat3
 speedboats3
+speeded6
 speeder5
 speeders5
 speedier3
@@ -104025,6 +105203,11 @@ speediness6
 speeding2
 speedometer3
 speedometers3
+speedrun6
+speedrunner6
+speedrunners6
+speedrunning6
+speedruns6
 speeds2
 speedster5
 speedsters5
@@ -104162,6 +105345,8 @@ sphygmograph7
 sphygmoid7
 sphygmomanometer7
 sphygmomanometers7
+sphynx6
+sphynxes6
 spica7
 spicate7
 spiccato7
@@ -104170,11 +105355,14 @@ spiceberries7
 spiceberry7
 spicebush7
 spicebushes7
+spiced3
 spicer7
+spices3
 spicier3
 spiciest3
 spicily6
 spiciness5
+spicing3
 spicula7
 spiculate7
 spicule6
@@ -104277,6 +105465,8 @@ spinney6
 spinneys6
 spinning3
 spinode7
+spinoff4
+spinoffs6
 spinose7
 spinous7
 spinoza9
@@ -104602,6 +105792,8 @@ spore3
 spored5
 spores3
 sporing5
+spork6
+sporks6
 sporocarp7
 sporocarps7
 sporocyst7
@@ -104815,7 +106007,7 @@ spun3
 spunk3
 spunkier4
 spunkiest4
-spunks6
+spunks0
 spunky4
 spur2
 spurge6
@@ -104865,6 +106057,8 @@ squabbles3
 squabbling3
 squabs5
 squad2
+squaddie6
+squaddies6
 squadron3
 squadrons3
 squads3
@@ -104923,14 +106117,12 @@ squatter3
 squatters4
 squattest3
 squatting3
-squaw5
 squawk3
 squawked3
 squawker6
 squawkers6
 squawking3
 squawks3
-squaws5
 squeak3
 squeaked3
 squeaker6
@@ -105041,7 +106233,6 @@ srinagar9
 sriracha5
 srivijaya9
 sruti7
-ss7
 ssh6
 stab3
 stabbed3
@@ -105087,6 +106278,7 @@ stacey9
 staci9
 stacie9
 stack2
+stackable6
 stacked3
 stacker7
 stacking3
@@ -105303,6 +106495,8 @@ standpoints3
 stands1
 standstill3
 standstills3
+standup5
+standups6
 stane7
 stanford9
 stang7
@@ -105391,6 +106585,8 @@ starriest3
 starring2
 starry3
 stars2
+starship4
+starships6
 starstruck6
 start1
 started1
@@ -105421,6 +106617,7 @@ stashed4
 stashes4
 stashing4
 stasis6
+stat3
 statampere7
 statant7
 state1
@@ -105516,6 +106713,8 @@ staved3
 staves3
 staving3
 stay1
+staycation6
+staycations6
 stayed1
 stayer6
 stayers6
@@ -105870,6 +107069,7 @@ stevedores5
 steven9
 stevens9
 stevenson9
+stevia6
 stevie9
 stew3
 steward3
@@ -106324,6 +107524,7 @@ storyboards6
 storybook5
 storybooks5
 storyline7
+storylines7
 storyteller4
 storytellers4
 storytelling6
@@ -106350,6 +107551,8 @@ stovepipes5
 stover7
 stovers7
 stoves3
+stovetop6
+stovetops6
 stow3
 stowage6
 stowaway3
@@ -106461,6 +107664,7 @@ straphanger7
 straphangers7
 strapless4
 straplesses4
+strappado7
 strapped3
 strapper7
 strappers7
@@ -106477,6 +107681,10 @@ strategics6
 strategies2
 strategist5
 strategists5
+strategize6
+strategized6
+strategizes6
+strategizing6
 strategy1
 strath7
 strathspey7
@@ -106560,6 +107768,8 @@ streetlights4
 streets2
 streetwalker5
 streetwalkers5
+streetwear6
+streetwears6
 streetwise5
 streisand9
 strength1
@@ -107017,7 +108227,7 @@ styraxes7
 styrene7
 styrenes7
 styrofoam7
-styrofoams8
+styrofoams7
 styron9
 styx9
 suable7
@@ -107586,6 +108796,8 @@ subvisible7
 subvocal7
 subway2
 subways2
+subwoofer6
+subwoofers6
 subzero6
 succedaneum7
 succeed1
@@ -107683,7 +108895,7 @@ sudden1
 suddenly1
 suddenness4
 sudetenland9
-sudoku9
+sudoku5
 sudor7
 sudoriferous7
 sudorific7
@@ -108002,6 +109214,7 @@ sunburn3
 sunburned3
 sunburning3
 sunburns3
+sunburnt6
 sunburst6
 sunbursts6
 suncream7
@@ -108123,8 +109336,10 @@ superbowl9
 superbug7
 superbugs7
 supercalifragilistic7
+supercar5
 supercargo6
 supercargoes6
+supercars5
 supercharge5
 supercharged5
 supercharger5
@@ -108143,6 +109358,8 @@ supercollider7
 supercolumnar7
 supercomputer3
 supercomputers3
+supercomputing6
+supercomputings6
 superconduct7
 superconducting6
 superconductive6
@@ -108167,6 +109384,7 @@ supererogatory6
 superexpensive7
 superfamilies7
 superfamily7
+superfast5
 superfecundation7
 superfecundations7
 superfetation7
@@ -108186,6 +109404,8 @@ superfluously6
 superfluousness6
 superfoetation7=superfetation
 superfoetations7=superfetations
+superfood6
+superfoods6
 superfund9
 superfuse7
 supergalaxy7
@@ -108194,6 +109414,8 @@ supergiants7
 superglue6
 supergrass6
 supergrasses6
+supergroup6
+supergroups6
 superheat7
 superheated7
 superheavy7
@@ -108355,6 +109577,8 @@ supervenes5
 supervenient7
 supervening5
 supervention6
+supervillain6
+supervillains6
 supervise2
 supervised2
 supervises2
@@ -108669,7 +109893,10 @@ survives1
 surviving1
 survivor3
 survivors3
+survivorship6
+survivorships6
 surya9
+sus5
 susan9
 susana9
 susanna9
@@ -108680,6 +109907,7 @@ susceptible2
 susceptibly7
 susceptive7
 suse9
+suses6
 sushi5
 susie9
 suslik7
@@ -108874,6 +110102,8 @@ swashbuckling5
 swashed5
 swashes5
 swashing5
+swastika0
+swastikas0
 swat3
 swatch4
 swatches4
@@ -109040,6 +110270,8 @@ swing2
 swinge7
 swinged7
 swingeing6
+swinger5
+swingers5
 swinges7
 swinging3
 swingle7
@@ -109155,6 +110387,7 @@ sydney9
 sykes9
 syllabaries7
 syllabary7
+syllabi6
 syllabic5
 syllabically7
 syllabicate6
@@ -109217,6 +110450,8 @@ sylvites7
 symbiont7
 symbioses5
 symbiosis5
+symbiote6
+symbiotes6
 symbiotic5
 symbiotically6
 symbol1
@@ -109287,6 +110522,7 @@ symphyses7
 symphysis7
 symploce7
 symploces7
+symposia6
 symposiac7
 symposiarch7
 symposium5
@@ -109696,6 +110932,8 @@ tads4
 tadzhik9
 taegu9
 taejon9
+taekwondo5
+taekwondos6
 tael7
 taels7=tels
 taenia7=tenia
@@ -109717,6 +110955,8 @@ tagged3
 tagger6
 taggers6
 tagging3
+tagine6
+tagines6
 tagliatelle6
 tagline6
 taglines6
@@ -109800,6 +111040,8 @@ takas7
 take1
 takeaway6
 takeaways5
+takedown5
+takedowns6
 taken1
 takeoff3
 takeoffs3
@@ -110130,6 +111372,8 @@ taproots5
 taps3
 tapster7
 tapsters7
+taquito6
+taquitos6
 tar3
 tara9
 taradiddle7
@@ -110445,6 +111689,7 @@ tayras7
 tazza7
 tb9
 tbilisi9
+tbone6
 tchaikovsky9
 tea1
 teabag5
@@ -110548,6 +111793,8 @@ teazel6=teasel
 teazels6=teasels
 teazle6=teasel
 teazles6=teasels
+tech2
+teched6
 techie6
 techier7
 techies6
@@ -110608,11 +111855,13 @@ teemingly7
 teems3
 teen3
 teenage2
+teenaged5
 teenager2
 teenagers2
 teenier5
 teeniest5
 teens3
+teensy6
 teeny5
 teenybopper6
 teenyboppers6
@@ -110625,6 +111874,7 @@ teeterboards7
 teetered3
 teetering3
 teeters3
+teetertotter6
 teeth1
 teethe3
 teethed3
@@ -110639,8 +111889,8 @@ teetotallers3=teetotalers
 teetotum7
 teetotums7
 tefillin7
-teflon8
-teflons8
+teflon5
+teflons6
 tegmen7
 tegucigalpa9
 tegular7
@@ -110657,6 +111907,7 @@ telecaster5
 telecasters5
 telecasting5
 telecasts5
+telecom4
 telecommunication5
 telecommunications3
 telecommute4
@@ -110691,6 +111942,8 @@ telegraphists6
 telegraphone7
 telegraphs3
 telegraphy5
+telehealth6
+telehealths6
 telekinesis5
 telekinetic6
 telemachus9
@@ -110700,6 +111953,8 @@ telemarketer6
 telemarketers6
 telemarketing5
 telemechanics7
+telemedicine5
+telemedicines6
 telemeter5
 telemeters5
 telemetric7
@@ -110740,6 +111995,9 @@ teleplay6
 teleplays6
 teleport6
 teleportation6
+teleported6
+teleporting6
+teleports6
 teleprinter6
 teleprinters6
 teleprocessing6
@@ -110831,6 +112089,7 @@ temp4
 tempe9
 temped4
 tempeh7
+tempehs7
 temper2
 tempera5
 temperament3
@@ -111183,6 +112442,8 @@ terracing3
 terracotta6
 terraform7
 terraformed7
+terraforming6
+terraformings6
 terrain3
 terrains3
 terran9
@@ -111305,8 +112566,8 @@ testees7
 tester3
 testers3
 testes3
-testicle3
-testicles3
+testicle0
+testicles0
 testicular6
 testier4
 testiest4
@@ -111999,6 +113260,8 @@ threepenny7
 threes3
 threescore5
 threescores5
+threesome0
+threesomes0
 thremmatology7
 threnode7
 threnodial7
@@ -112101,6 +113364,8 @@ throwaway3
 throwaways4
 throwback3
 throwbacks3
+throwdown6
+throwdowns6
 thrower5
 throwers5
 throwing1
@@ -112276,6 +113541,7 @@ ticktock6
 ticktocks6
 ticonderoga9
 tics4
+tictactoe6
 tidal3
 tidally6
 tidbit3
@@ -112318,6 +113584,7 @@ tiebreaker4
 tiebreakers4
 tiebreaks6
 tied1
+tiedye6
 tiemannite7
 tienanmen9
 tiepin6
@@ -112366,6 +113633,8 @@ tigresses5
 tigris9
 tijuana9
 tiki7
+tikka6
+tikkas6
 til6
 tilapia6
 tilbury7
@@ -112423,9 +113692,12 @@ time1
 timecard7
 timecards7
 timed1
+timeframe4
+timeframes6
 timekeeper3
 timekeepers3
 timekeeping6
+timelapse6
 timeless3
 timelessly6
 timelessness5
@@ -112648,6 +113920,7 @@ tisha9
 tishri9
 tissue3
 tissues3
+tit0
 titan5
 titanate7
 titania7
@@ -112710,9 +113983,12 @@ titration7
 titrations7
 titre7=titer
 titres7=titers
+tits0
+titter3
 tittered3
 tittering3
 titters3
+titties0
 tittivate7=titivate
 tittivated7=titivated
 tittivates7=titivates
@@ -112721,6 +113997,7 @@ tittivation7=titivation
 tittle5
 tittles5
 tittup7
+titty0
 titular5
 titulary7
 titus9
@@ -113044,6 +114321,8 @@ toolmaker6
 toolmakers6
 toolmaking7
 tools2
+toolset6
+toolsets6
 toot3
 tooted3
 tooter6
@@ -113283,6 +114562,8 @@ toshes7
 toshiba9
 toss2
 tossed3
+tosser0
+tossers0
 tosses3
 tossing3
 tosspot7
@@ -113345,6 +114626,7 @@ touchback7
 touchbacks7
 touchdown3
 touchdowns3
+touche5
 touched1
 touches1
 touchhole7
@@ -113357,6 +114639,8 @@ touchingly5
 touchings3
 touchline6
 touchlines6
+touchpad6
+touchpads6
 touchpaper6
 touchpapers6
 touchscreen6
@@ -113454,6 +114738,7 @@ town1
 townee6
 townees6
 townes9
+townhall6
 townhouse4
 townhouses4
 townie6
@@ -113553,7 +114838,10 @@ trackers5
 tracking2
 trackings7
 trackless6
+tracklist6
 trackman7
+trackpad6
+trackpads6
 tracks1
 tracksuit6
 tracksuits6
@@ -113582,6 +114870,8 @@ trademark3
 trademarked3
 trademarking3
 trademarks3
+tradeoff5
+tradeoffs6
 trader3
 traders3
 trades2
@@ -113648,6 +114938,8 @@ trailblazing6
 trailed2
 trailer3
 trailers3
+trailhead5
+trailheads6
 trailing2
 trails2
 trailways9
@@ -113671,6 +114963,7 @@ trains1
 trainspotter6
 trainspotters6
 trainspotting6
+trainwreck6
 traipse5
 traipsed5
 traipses5
@@ -113757,6 +115050,7 @@ tranquillizers3=tranquilizers
 tranquillizes3=tranquilizes
 tranquillizing3=tranquilizing
 tranquilly5
+trans2
 transact3
 transacted3
 transacting3
@@ -113819,7 +115113,10 @@ transects6
 transept5
 transeptal7
 transepts5
+transes6
 transeunt7
+transexual6
+transexuals6
 transfer1
 transferability7
 transferable3
@@ -113851,6 +115148,7 @@ transformable6
 transformation2
 transformational6
 transformations3
+transformative4
 transformed2
 transformer3
 transformers3
@@ -113947,6 +115245,7 @@ translucently6
 translucid7
 translunar7
 transmarine7
+transmembrane6
 transmigrant7
 transmigrate5
 transmigrated5
@@ -114224,6 +115523,8 @@ tree1
 treed3
 treehopper7
 treehoppers7
+treehouse5
+treehouses6
 treeing3
 treeless5
 treelike6
@@ -114376,6 +115677,7 @@ triatomic7
 triaxial7
 triazine7
 tribade7
+tribadism0
 tribal3
 tribalism5
 tribally7
@@ -114678,6 +115980,7 @@ tripper6
 trippers6
 trippet7
 tripping3
+trippy5
 trips2
 tripterous7
 triptych5
@@ -115082,7 +116385,6 @@ trysted5
 tryster7
 trysting5
 trysts5
-ts4
 tsar3=czar
 tsardom7=czardom
 tsarevitch7
@@ -115091,9 +116393,15 @@ tsarists6
 tsars3=czars
 tsetse6
 tsetses6
+tshirt5
+tshirts6
 tsimshian9
 tsiolkovsky9
 tsitsihar9
+tsk5
+tsked6
+tsking6
+tsks6
 tsongkhapa9
 tsunami5
 tsunamis5
@@ -115346,10 +116654,10 @@ turbots5
 turbulence3
 turbulent3
 turbulently5
-turd4
+turd0
 turdinae7=turdine
 turdine7
-turds4
+turds0
 turducken5
 turduckens5
 tureen3
@@ -115455,6 +116763,7 @@ tusche7
 tuscon9
 tush4
 tushes4
+tushy0
 tusk3
 tusked5
 tuskegee9
@@ -115516,6 +116825,8 @@ twanging3
 twangs3
 twangy6
 twas6
+twat0
+twats0
 twattle7
 twayblade7
 twayblades7
@@ -115535,7 +116846,10 @@ tweedledum9
 tweeds5
 tweedy5
 tween6
+tweened6
 tweeness7
+tweening6
+tweens6
 tweeny7
 tweet3
 tweeted3
@@ -115807,10 +117121,14 @@ udder3
 udders3
 udo7
 udometer7
+udon6
+udons6
 ufa9
+ufo4
 ufologist6
 ufologists6
 ufology6
+ufos5
 uganda9
 ugandan9
 ugandans9
@@ -115924,6 +117242,8 @@ ululations6
 ulyanovsk9
 ulysses9
 um4
+umami6
+umamis6
 umbel5
 umbellate7
 umbelliferous7
@@ -116040,6 +117360,7 @@ unanswerable3
 unanswered3
 unanticipated5
 unapologetic6
+unapologetically5
 unapparent6
 unappealable7
 unappealing5
@@ -116755,7 +118076,10 @@ underpaying4
 underpayment6
 underpayments6
 underpays4
+underperform6
 underperformed7
+underperforming5
+underperforms6
 underpin5
 underpinned5
 underpinning5
@@ -116796,6 +118120,7 @@ undersecretary5
 undersell5
 underselling5
 undersells5
+underserved5
 underset7
 undersexed6
 undersheriff7
@@ -116976,6 +118301,7 @@ undreamt7=undreamed
 undress3
 undressed3
 undresses3
+undressing3
 undrinkable6
 undue3
 undulant5
@@ -117372,6 +118698,8 @@ unhygienic6
 unhyphenated7
 uni6
 uniaxial7
+unibrow6
+unibrows6
 unicameral5
 unicellular6
 unicode9
@@ -117528,6 +118856,7 @@ uniqueness3
 uniquer3
 uniquest3
 unironed7
+unironically6
 uniroyal9
 unis6
 uniseptate7
@@ -117696,6 +119025,8 @@ unloader7
 unloading3
 unloads3
 unlock2
+unlockable6
+unlockables6
 unlocked2
 unlocking2
 unlocks2
@@ -118047,6 +119378,7 @@ unquoted5
 unquotes5
 unquoting5
 unraised7
+unranked6
 unrated6
 unratified7
 unravel3
@@ -118420,6 +119752,7 @@ unspent6
 unsphere7
 unspiritual7
 unspoiled5
+unspoilt6=unspoiled
 unspoken4
 unsporting6
 unsportsmanlike4
@@ -118844,6 +120177,10 @@ uplifted3
 uplifting3
 upliftings4
 uplifts3
+uplink5
+uplinked6
+uplinking6
+uplinks6
 upload3
 uploaded6
 uploading6
@@ -118947,6 +120284,8 @@ upthrusts6
 uptick6
 upticks6
 uptight3
+uptime5
+uptimes6
 upton9
 uptown3
 uptrend6
@@ -119177,9 +120516,9 @@ utilizes3
 utilizing3
 utmost3
 utopia4
-utopian9
+utopian4
 utopianism7
-utopians9
+utopians6
 utopias4
 utrecht9
 utricle7
@@ -119196,6 +120535,7 @@ uttering3
 utterly1
 uttermost5
 utters3
+uturn6
 uvarovite7
 uvea7
 uveas7
@@ -119281,9 +120621,11 @@ vagarious6
 vagariously7
 vagary3
 vagi7
+vagina0
 vaginae3
-vaginal3
+vaginal0
 vaginally6
+vaginas0
 vaginate7
 vaginectomy7
 vaginismus7
@@ -119374,8 +120716,8 @@ valise3
 valises3
 valium9
 valiums9
-valkyrie9
-valkyries9
+valkyrie5
+valkyries6
 vallation7
 vallecula7
 vallejo9
@@ -119647,8 +120989,8 @@ vasectomized7
 vasectomizes7
 vasectomizing7
 vasectomy4
-vaseline9
-vaselines9
+vaseline5
+vaselines6
 vases3
 vasoconstriction6
 vasoconstrictions7
@@ -119800,8 +121142,8 @@ velarium7
 velarize7
 velars6
 velate7
-velcro8
-velcros8
+velcro5
+velcros6
 veld5
 velds5
 veldt6=veld
@@ -119820,6 +121162,8 @@ velma9
 veloce7
 velocipede6
 velocipedes6
+velociraptor6
+velociraptors6
 velocities3
 velocity2
 velodrome6
@@ -120149,11 +121493,13 @@ versos6
 verst7
 versts7
 versus2
+vert5
 vertebra3
 vertebrae3
 vertebral5
 vertebrate3
 vertebrates3
+verted6
 vertex5
 vertexes5
 vertical2
@@ -120167,6 +121513,8 @@ verticillate7
 vertiginous5
 vertiginously7
 vertigo3
+verting6
+verts6
 vertu7
 vertus7
 vervain7
@@ -120303,7 +121651,7 @@ vibrational7
 vibrations3
 vibrato5
 vibrator5
-vibrators5
+vibrators0
 vibratory6
 vibratos5
 vibrio7
@@ -120361,6 +121709,8 @@ vickie9
 vicksburg9
 vicky9
 victim2
+victimhood6
+victimhoods6
 victimisation4=victimization
 victimise3=victimize
 victimised3=victimized
@@ -120399,6 +121749,7 @@ victualler7=victualer
 victuallers7=victualers
 victualling5=victualing
 victuals5
+vid4
 vidal9
 vide7
 videlicet6
@@ -120409,7 +121760,13 @@ videoconferencing6
 videodisc5
 videodiscs5
 videoed6
+videogame5
+videogames5
 videogenic7
+videographer6
+videographers6
+videographies6
+videography5
 videoing6
 videophone6
 videophones6
@@ -120420,6 +121777,7 @@ videotapes3
 videotaping3
 vidette7
 vidicon7
+vids4
 vie3
 vied3
 vienna9
@@ -120913,6 +122271,13 @@ vladimir9
 vladivostok9
 vlaminck9
 vlasic9
+vlog5
+vlogger6
+vloggers6
+vlogging6
+vloggings6
+vlogs6
+vneck6
 vocable6
 vocables6
 vocabularies3
@@ -120974,6 +122339,7 @@ voicelessness6
 voicemail5
 voicemails5
 voiceover7
+voiceovers7
 voiceprint7
 voices2
 voicing3
@@ -120985,6 +122351,7 @@ voided3
 voider7
 voiding3
 voids3
+voila5
 voile5
 voip9
 voiture7
@@ -121167,9 +122534,11 @@ voyages3
 voyageur6
 voyageurs6
 voyaging3
+voyeur0
 voyeurism4
 voyeuristic5
 voyeuristically7
+voyeurs0
 vraisemblance7
 vuitton9
 vulcan9
@@ -121232,6 +122601,7 @@ vulture3
 vultures3
 vulturine7
 vulturous6
+vulva0
 vulvae5
 vulval7
 vulvar7
@@ -121330,6 +122700,8 @@ wagons3
 wags3
 wagtail6
 wagtails6
+wagyu6
+wagyus6
 wahhabi9
 wahine7
 wahoo7
@@ -121375,6 +122747,10 @@ waited1
 waiter3
 waiters3
 waiting1
+waitlist6
+waitlisted6
+waitlisting6
+waitlists6
 waitperson6
 waitpersons6
 waitress3
@@ -121390,6 +122766,11 @@ waivers3
 waives3
 waiving3
 wake2
+wakeboard6
+wakeboarded6
+wakeboarding6
+wakeboardings6
+wakeboards6
 waked2
 wakeful5
 wakefully6
@@ -121430,6 +122811,7 @@ walked1
 walker3
 walkers3
 walkies6
+walkietalkie6
 walking1
 walkingstick7
 walkingsticks7
@@ -121439,6 +122821,8 @@ walkouts3
 walkover6
 walkovers6
 walks1
+walkthrough5
+walkthroughs6
 walkup7
 walkway5
 walkways5
@@ -121536,9 +122920,13 @@ wangles5
 wangling5
 wanigan7
 waning3
+wank0
+wanked0
 wankel9
-wanker6
-wankers6
+wanker0
+wankers0
+wanking0
+wanks0
 wanly5
 wanna3
 wannabe4
@@ -121636,6 +123024,8 @@ warmongering4
 warmongers4
 warms2
 warmth3
+warmup5
+warmups6
 warn1
 warned1
 warner9
@@ -121694,6 +123084,8 @@ warts3
 warty5
 warwick9
 wary2
+warzone5
+warzones6
 was1
 wasabi6
 wasatch9
@@ -121792,6 +123184,8 @@ watchful3
 watchfully5
 watchfulness5
 watching1
+watchlist6
+watchlists6
 watchmaker4
 watchmakers4
 watchmaking6
@@ -121866,6 +123260,8 @@ watermelons3
 watermen7
 watermill6
 watermills6
+waterpark6
+waterparks6
 waterproof3
 waterproofed3
 waterproofing3
@@ -121876,6 +123272,8 @@ watershed3
 watersheds3
 waterside5
 watersides5
+waterslide6
+waterslides6
 waterspout5
 waterspouts5
 watertight3
@@ -121963,6 +123361,8 @@ wayleaves7
 wayless7
 waymarked7
 wayne9
+waypoint6
+waypoints6
 ways1
 wayside3
 waysides3
@@ -122017,6 +123417,7 @@ weaponry3
 weapons2
 wear1
 wearable5
+wearables5
 wearer5
 wearers5
 wearied3
@@ -122101,6 +123502,8 @@ webcams5
 webcast5
 webcasting5
 webcasts5
+webcomic5
+webcomics6
 weber7
 webern9
 webers7
@@ -122112,11 +123515,14 @@ webisode5
 webisodes5
 weblog6
 weblogs6
+webmail6
+webmails6
 webmaster5
 webmasters5
 webmistress5
 webmistresses5
 webpage7
+webpages7
 webs3
 website4
 websites4
@@ -122233,6 +123639,7 @@ weill9
 weinberg9
 weir5
 weird1
+weirded6
 weirder3
 weirdest3
 weirdie6
@@ -122265,6 +123672,8 @@ welfarism7
 welkin5
 well1
 welland9
+wellbeing4
+wellbeings6
 wellborn7
 welled3
 weller9
@@ -122388,6 +123797,7 @@ whacking3
 whackings6
 whacko3
 whacks3
+whacky6=wacky
 whale2
 whaleback7
 whaleboat6
@@ -122580,6 +123990,7 @@ whined3
 whiner4
 whiners4
 whines3
+whiney6
 whinge6
 whinged6
 whingeing6
@@ -122677,6 +124088,10 @@ whispers3
 whispery7
 whist5
 whistle2
+whistleblower4
+whistleblowers5
+whistleblowing6
+whistleblowings6
 whistled3
 whistler5
 whistlers5
@@ -122779,6 +124194,8 @@ who1
 whoa3
 whodunit4
 whodunits4
+whodunnit6=whodunit
+whodunnits6=whodunits
 whoever1
 whole1
 wholefood6
@@ -122830,6 +124247,7 @@ whopper3
 whoppers3
 whopping5
 whops6
+whore0
 whoredom7
 whoredoms7
 whorehouse5
@@ -122837,6 +124255,7 @@ whorehouses5
 whoreish6
 whoremaster7
 whoremasters7
+whores0
 whoreson7
 whoring6
 whorish6
@@ -122859,6 +124278,8 @@ whydah7
 whydahs7
 whys3
 wicca9
+wiccan6
+wiccans6
 wichita9
 wick3
 wicked2
@@ -122881,6 +124302,7 @@ wicopies7
 wicopy7
 widdershins7
 wide1
+wideband6
 widely1
 widemouthed6
 widen3
@@ -122906,6 +124328,7 @@ widower3
 widowers3
 widowhood5
 widowing3
+widowmaker6
 widows3
 width2
 widths3
@@ -122930,7 +124353,7 @@ wife1
 wifehood7
 wifeless6
 wifely5
-wifi9
+wifi3
 wig3
 wigeon5
 wigeons6=wigeon
@@ -122993,6 +124416,8 @@ wildflower5
 wildflowers5
 wildfowl5
 wilding7
+wildland6
+wildlands6
 wildlife3
 wildling7
 wildly2
@@ -123035,7 +124460,7 @@ willfulness5
 william9
 williams9
 williamson9
-willie9=willy
+willie9
 willies5
 willing1
 willingly2
@@ -123183,6 +124608,8 @@ winegrower6
 winegrowers6
 winemaker6
 winemakers6
+winemaking5
+winemakings6
 winepress7
 winepresses7
 wineries5
@@ -123206,6 +124633,8 @@ winging3
 wingless5
 winglet7
 winglike6
+wingman5
+wingmen6
 wingnut5
 wingnuts5
 wingover7
@@ -123214,6 +124643,8 @@ wingspan4
 wingspans4
 wingspread5
 wingspreads5
+wingsuit6
+wingsuits6
 wingtip4
 wingtips4
 winier6
@@ -123282,6 +124713,8 @@ winy6
 winze7
 wipe2
 wiped2
+wipeout5
+wipeouts6
 wiper3
 wipers3
 wipes2
@@ -123348,6 +124781,8 @@ wishfully5
 wishfulness7
 wishfulnesses7
 wishing1
+wishlist5
+wishlists6
 wising6
 wisp3
 wispier3
@@ -123481,8 +124916,6 @@ woefullest5
 woefully5
 woefulness6
 woes3
-wog6
-wogs6
 wok3
 woke2
 woken2
@@ -123571,6 +125004,8 @@ wonks6
 wonky6
 wont2
 wonted5
+wonton6
+wontons6
 woo3
 wood2
 woodard9
@@ -123695,14 +125130,13 @@ woops7
 woorali7
 woos3
 wooster9
+woot5
 wooten9
 woozier4
 wooziest4
 woozily6
 wooziness5
 woozy4
-wop6
-wops6
 worcester9
 worcesters9
 worcestershire9
@@ -123734,6 +125168,8 @@ workableness7
 workaday5
 workaholic4
 workaholics4
+workaround5
+workarounds6
 workbag7
 workbags7
 workbasket6
@@ -123798,6 +125234,8 @@ worktop6
 worktops6
 workup6
 workups6
+workwear6
+workwears6
 workweek5
 workweeks5
 workwoman7
@@ -124075,6 +125513,8 @@ wynn9
 wyoming9
 wyomingite9
 wyomingites9
+wyvern6
+wyverns6
 xamarin9
 xanadu9
 xanthate7
@@ -124142,6 +125582,8 @@ xizang9
 xmas8
 xmases8
 xochipilli9
+xray6
+xrays6
 xu7
 xuzhou9
 xylem5
@@ -124193,6 +125635,7 @@ yakking3
 yaks3=yuks
 yakut9
 yakutsk9
+yakuza5
 yale9
 yalow9
 yalta9
@@ -124280,6 +125723,8 @@ yawper7
 yawping7
 yawps7
 yaws5
+yay3
+yays6
 yclept7
 ye5
 yea5
@@ -124313,6 +125758,7 @@ yeastiest5
 yeasts3
 yeasty5
 yeats9
+yeet6
 yegg6
 yeggs6
 yekaterinburg9
@@ -124371,6 +125817,8 @@ yes1
 yesenia9
 yeses3
 yeshiva5
+yeshivah6=yeshiva
+yeshivahs6=yeshivas
 yeshivas5
 yeshivot6=yeshivas
 yessed3
@@ -124388,9 +125836,7 @@ yevtushenko9
 yew3
 yews3
 yggdrasil9
-yid6
 yiddish8
-yids6
 yield2
 yielded3
 yielding3
@@ -124500,6 +125946,9 @@ yowl3
 yowled3
 yowling3
 yowls3
+yoyo6
+yoyoing6
+yoyos6
 ypres9
 ypsilanti9
 ytterbia7
@@ -124534,7 +125983,7 @@ yulan7
 yule5
 yules9
 yuletide5
-yuletides8
+yuletides6
 yum4
 yuma9
 yumas9
@@ -124555,6 +126004,8 @@ yups5
 yuri9
 yurt6
 yurts6
+yuzu6
+yuzus6
 yves9
 yvette9
 yvonne9
@@ -124629,6 +126080,8 @@ zealousness5
 zebec7
 zebedee9
 zebra3
+zebrafish6
+zebrafishes6
 zebras3
 zebrass7
 zebrawood7
@@ -124785,9 +126238,11 @@ zola9
 zollverein9
 zoloft9
 zomba9
+zombi6=zombie
 zombie3
 zombielike7
 zombies3
+zombis6=zombies
 zonal5
 zonally6
 zonate7
@@ -124844,10 +126299,13 @@ zoosperm7
 zoosporangium7
 zoospore7
 zoospores7
+zoot6
 zootechnics7
 zootomy7
 zootoxin7
 zootsuiter7
+zorbing6
+zorbings6
 zoril7
 zorils7
 zorn9

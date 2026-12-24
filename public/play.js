@@ -45,7 +45,7 @@ export function Play({ show, typing, openMenu, sidebar }) {
           : isWordmaster
             ? html`<${BlockDock} />`
             : html`
-              ${picked && html`<${AnswerDock} key="answer" clue=${picked} contact=${contact} />`}
+              ${picked && html`<${AnswerDock} key=${`answer ${picked.id}`} clue=${picked} contact=${contact} />`}
               <${ClueDock} key="clue" hidden=${involved} />`}
       </div>
       ${sidebar}
@@ -377,7 +377,7 @@ function AnswerDock({ clue, contact }) {
         : html`
           <p class="title">${contact?.bounced ? html`<${Word}>${contact.bounced}</${Word}> was just blocked. Try another word.` : title}</p>
           <${WordField} look="contact" focus=${isGiver || isStarter || changing} label="Your word for this clue" placeholder=${`${round.prefix}…`}
-            button=${isGiver ? 'Lock in' : 'Say it'} deadline=${contact?.endsAt} submit=${(word, how) => ask('answer', { word, ...how })} />`}
+            button=${isGiver ? 'Lock in' : 'Say it'} contact=${contact} submit=${(word, how) => ask('answer', { word, ...how })} />`}
     </div>`;
 }
 
@@ -390,11 +390,11 @@ function BlockDock() {
       ${said.length > 0 && html`
         <div class="offers">
           <span>They said</span>
-          ${said.map(({ word, isKeyWord }) => html`
-            <button key=${word} class="choice" disabled=${isKeyWord} onClick=${() => setFill({ word })}>${isKeyWord && html`<${Icon} name="lock" size=${16} />`}<${Word}>${word}</${Word}></button>`)}
+          ${said.map(({ word, isKeyWord, checked }) => html`
+            <button key=${word} class="choice" disabled=${isKeyWord} onClick=${() => setFill({ word, checked })}>${isKeyWord && html`<${Icon} name="lock" size=${16} />`}<${Word}>${word}</${Word}></button>`)}
         </div>`}
       <${WordField} look="block" lead="Not" fill=${fill} focus=${matchMedia('(pointer: fine)').matches} label="Not: a word to block" placeholder=${`${prefix}…`}
-        button="Block" deadline=${contact?.endsAt} submit=${(word, how) => ask('block', { word, ...how })} />
+        button="Block" contact=${contact} submit=${(word, how) => ask('block', { word, ...how })} />
     </div>`;
 }
 

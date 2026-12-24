@@ -1,16 +1,19 @@
 // Recording and playing voice clues.
 //
-// Phones disagree about audio formats: what Chrome records, an older iPhone may
-// not play. So each recording is turned into plain WAV, which everything plays.
+// Phones disagree about audio formats, and some browsers' own recorders hand back an
+// empty file. So the sound is copied straight from the microphone and saved as plain
+// WAV, which everything plays. The browser's recorder runs alongside as a spare.
 
 export const MAX_SECONDS = 15;
-const RATE = 22050;
+const RATE = 24000; // samples a second, or thereabouts: plenty for a voice
 const BARS = 32;
+
+const wait = (ms) => new Promise((resolve) => { setTimeout(resolve, ms); });
 
 /** Null when recording should work, or a sentence saying why it won't. */
 export function whyNoRecording() {
   if (!window.isSecureContext) return 'Voice clues need a secure address (https). They work on the computer running the game, and on phones once it’s hosted.';
-  if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return 'This browser can’t record. Type your clue instead.';
+  if (!navigator.mediaDevices?.getUserMedia || !window.AudioContext) return 'This browser can’t record. Type your clue instead.';
   return null;
 }
 
@@ -25,16 +28,15 @@ export async function record({ onLevel, onLimit }) {
 
   const context = new AudioContext();
   context.resume(); // iPhones start it paused
+  const microphone = context.createMediaStreamSource(stream);
   const meter = context.createAnalyser();
   meter.fftSize = 512;
-  context.createMediaStreamSource(stream).connect(meter);
+  microphone.connect(meter);
   const wave = new Float32Array(meter.fftSize);
-  // Safari is happiest with mp4, everyone else with webm.
-  const formats = /apple/i.test(navigator.vendor) ? ['audio/mp4', 'audio/webm;codecs=opus'] : ['audio/webm;codecs=opus', 'audio/mp4', 'audio/ogg;codecs=opus'];
-  const type = formats.find((t) => MediaRecorder.isTypeSupported(t));
-  const recorder = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
-  const parts = [];
-  recorder.ondataavailable = ({ data }) => data.size && parts.push(data);
+  const tape = copySound(context, microphone);
+  const spare = startSpare(stream);
+  // Phones take a moment to wake the microphone. Don't say it's recording until it is.
+  await Promise.race([tape.started, wait(1000)]);
 
   const started = performance.now();
   let frame = requestAnimationFrame(function watch() {
@@ -44,17 +46,14 @@ export async function record({ onLevel, onLimit }) {
     if (seconds >= MAX_SECONDS) onLimit();
     else frame = requestAnimationFrame(watch);
   });
-  recorder.start();
 
-  const stop = () => new Promise((resolve) => {
+  async function stop() {
     cancelAnimationFrame(frame);
-    recorder.onstop = () => {
-      stream.getTracks().forEach((track) => track.stop());
-      resolve(new Blob(parts, { type: recorder.mimeType }));
-    };
-    if (recorder.state === 'inactive') recorder.onstop();
-    else recorder.stop();
-  });
+    const sound = tape.stop();
+    const file = await spare.stop();
+    stream.getTracks().forEach((track) => track.stop());
+    return { sound, file };
+  }
 
   return {
     async cancel() {
@@ -62,11 +61,12 @@ export async function record({ onLevel, onLimit }) {
       context.close();
     },
     async finish() {
-      const blob = await stop();
       const seconds = (performance.now() - started) / 1000;
+      await wait(150); // the last word is still on its way in
+      const { sound, file } = await stop();
       try {
-        const clip = await toWav(context, blob, seconds);
-        if (clip.seconds < 0.4) throw new Error('That was too short. Tap the microphone, talk, then tap stop.');
+        if (seconds < 0.4) throw new Error('That was too short. Tap the microphone, talk, then tap stop.');
+        const clip = await toClip(context, sound, file, seconds);
         return { ...clip, url: URL.createObjectURL(clip.blob) };
       } finally {
         context.close();
@@ -75,30 +75,95 @@ export async function record({ onLevel, onLimit }) {
   };
 }
 
-async function toWav(context, blob, seconds) {
-  let sound;
-  try {
-    sound = await context.decodeAudioData(await blob.arrayBuffer());
-  } catch {
-    // Can't be converted here: send it as it was recorded.
-    return { blob, type: blob.type.split(';')[0], seconds, bars: Array(BARS).fill(40) };
+/** Keeps a copy of everything the microphone hears. */
+function copySound(context, microphone) {
+  const pieces = [];
+  let begin;
+  const started = new Promise((resolve) => { begin = resolve; });
+  // An old-fashioned way to do it, but it works in every browser with nothing extra to load.
+  const copier = context.createScriptProcessor?.(4096, 1, 1);
+  if (copier) {
+    copier.onaudioprocess = ({ inputBuffer }) => {
+      pieces.push(inputBuffer.getChannelData(0).slice());
+      begin();
+    };
+    microphone.connect(copier);
+    copier.connect(context.destination); // it only runs if it leads somewhere. It plays nothing.
   }
-  const offline = new OfflineAudioContext(1, Math.max(1, Math.ceil(sound.duration * RATE)), RATE);
-  const source = offline.createBufferSource();
-  source.buffer = sound;
-  source.connect(offline.destination);
-  source.start();
-  const samples = (await offline.startRendering()).getChannelData(0);
+  return {
+    started,
+    stop() {
+      copier?.disconnect();
+      const whole = new Float32Array(pieces.reduce((total, piece) => total + piece.length, 0));
+      let at = 0;
+      for (const piece of pieces) {
+        whole.set(piece, at);
+        at += piece.length;
+      }
+      return whole;
+    },
+  };
+}
 
-  const step = Math.floor(samples.length / BARS) || 1;
-  const levels = Array.from({ length: BARS }, (_, i) => loudness(samples, i * step, Math.min(samples.length, (i + 1) * step)));
+/** The browser's own recorder, in case the copy comes out empty. Its stop() gives a file, or null. */
+function startSpare(stream) {
+  try {
+    // Safari is happiest with mp4, everyone else with webm.
+    const formats = /apple/i.test(navigator.vendor) ? ['audio/mp4', 'audio/webm;codecs=opus'] : ['audio/webm;codecs=opus', 'audio/mp4', 'audio/ogg;codecs=opus'];
+    const type = formats.find((t) => MediaRecorder.isTypeSupported(t));
+    const recorder = new MediaRecorder(stream, type ? { mimeType: type } : undefined);
+    const parts = [];
+    recorder.ondataavailable = ({ data }) => data.size && parts.push(data);
+    recorder.start(500); // in pieces, so a hiccup at the end can't lose the lot
+    return {
+      stop: () => new Promise((resolve) => {
+        const done = () => resolve(parts.length ? new Blob(parts, { type: recorder.mimeType }) : null);
+        recorder.onstop = done;
+        if (recorder.state === 'inactive') done();
+        else recorder.stop();
+        setTimeout(done, 1500); // some never say they've stopped
+      }),
+    };
+  } catch {
+    return { stop: async () => null };
+  }
+}
+
+/** Turns whichever recording worked into { blob, type, seconds, bars }. */
+async function toClip(context, sound, file, seconds) {
+  // Did it work? It should be about the right length, and not dead silent.
+  const worked = (samples) => samples.length / context.sampleRate > seconds / 2 && samples.some((s) => Math.abs(s) > 0.002);
+  let samples = sound;
+  if (!worked(samples) && file) {
+    try {
+      samples = (await context.decodeAudioData(await file.arrayBuffer())).getChannelData(0);
+    } catch {
+      // Can't be converted here: send it as it was recorded.
+      return { blob: file, type: file.type.split(';')[0], seconds, bars: Array(BARS).fill(40) };
+    }
+  }
+  if (!worked(samples)) throw new Error('Your microphone didn’t pick anything up. Try again, or type your clue.');
+
+  const { rate, voice } = thinOut(samples, context.sampleRate);
+  const step = Math.floor(voice.length / BARS) || 1;
+  const levels = Array.from({ length: BARS }, (_, i) => loudness(voice, i * step, Math.min(voice.length, (i + 1) * step)));
   const loudest = Math.max(...levels, 0.01);
   return {
-    blob: new Blob([wavFile(samples)], { type: 'audio/wav' }),
+    blob: new Blob([wavFile(voice, rate)], { type: 'audio/wav' }),
     type: 'audio/wav',
-    seconds: samples.length / RATE,
+    seconds: voice.length / rate,
     bars: levels.map((level) => Math.round(Math.sqrt(level / loudest) * 100)),
   };
+}
+
+/** Averages neighbouring samples until there are only as many as a voice needs. */
+function thinOut(samples, rate) {
+  const every = Math.max(1, Math.round(rate / RATE));
+  const voice = new Float32Array(Math.floor(samples.length / every));
+  for (let i = 0; i < voice.length; i++) {
+    for (let j = 0; j < every; j++) voice[i] += samples[i * every + j] / every;
+  }
+  return { rate: Math.round(rate / every), voice };
 }
 
 function loudness(samples, from, to) {
@@ -107,7 +172,7 @@ function loudness(samples, from, to) {
   return Math.sqrt(total / Math.max(1, to - from));
 }
 
-function wavFile(samples) {
+function wavFile(samples, rate = RATE) {
   const data = new DataView(new ArrayBuffer(44 + samples.length * 2));
   const text = (at, string) => [...string].forEach((c, i) => data.setUint8(at + i, c.charCodeAt(0)));
   text(0, 'RIFF');
@@ -116,8 +181,8 @@ function wavFile(samples) {
   data.setUint32(16, 16, true);
   data.setUint16(20, 1, true); // plain PCM
   data.setUint16(22, 1, true); // one channel
-  data.setUint32(24, RATE, true);
-  data.setUint32(28, RATE * 2, true);
+  data.setUint32(24, rate, true);
+  data.setUint32(28, rate * 2, true);
   data.setUint16(32, 2, true);
   data.setUint16(34, 16, true);
   text(36, 'data');
@@ -132,7 +197,7 @@ export async function upload(clip, { code, token }) {
     response = await fetch(`/voice/${code}`, {
       method: 'POST',
       headers: { 'Content-Type': clip.type, 'X-Seat': token, 'X-Clip': JSON.stringify({ seconds: clip.seconds, bars: clip.bars }) },
-      body: clip.blob,
+      body: await clip.blob.arrayBuffer(), // the bytes themselves: iPhones can send a Blob as nothing at all
     });
   } catch {
     throw new Error('The recording didn’t send. Check your connection and try again.');

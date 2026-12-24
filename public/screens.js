@@ -181,7 +181,7 @@ function ChooseWord({ openMenu }) {
     <main class="picking choose">
       <button class="plain corner" onClick=${openMenu} aria-label="Menu"><${Icon} name="menu" /></button>
       <h2>Choose your key word</h2>
-      <p>The others will see its first letter and nothing else.</p>
+      <p>Any dictionary word, but not a name. The others will see its first letter and nothing else.</p>
       <${WordField} look="ink" focus label="Key word" placeholder="One word" fill=${idea}
         button=${(typed) => (typed ? html`Lock in <${Word}>${typed}</${Word}>` : 'Lock it in')}
         submit=${(word, { sure }) => ask('pickWord', { word, sure })}

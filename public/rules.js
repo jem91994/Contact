@@ -2,11 +2,11 @@ import { html } from './vendor/preact-htm.js';
 
 const steps = [
   [html`<rect x="4" y="12" width="24" height="24" /><rect x="32" y="12" width="24" height="24" class="faint" />`,
-    'The Wordmaster picks a key word. Everyone sees the first letter, but not how long the word is.'],
+    'The Wordmaster picks a key word from the dictionary: no names, nothing made up. Everyone sees the first letter, but not how long the word is.'],
   [html`<path d="M6 8h48v24H24l-10 9v-9H6z" />`,
-    'Think of any word that starts with that letter, and type or record a clue for it.'],
+    'Think of any word that starts with that letter, and type or record a clue for it. Names are fine here.'],
   [html`<circle cx="22" cy="24" r="16" class="one" /><circle cx="38" cy="24" r="16" class="two" /><path d="M30 10.1a16 16 0 0 1 0 27.8 16 16 0 0 1 0-27.8z" class="both" />`,
-    'Know what someone means? Press Contact. You and the clue-giver both have to type the word before time runs out, and anyone else can join in. If you match, the next letter is revealed.'],
+    'Know what someone means? Press Contact. You and the clue-giver both have to type the word before time runs out, and anyone else can join in. Whatever is in your box at zero is sent. If you match, the next letter is revealed.'],
   [html`<circle cx="13" cy="24" r="11" class="one" /><circle cx="47" cy="24" r="11" class="two" /><rect x="26" y="2" width="8" height="44" class="bar" />`,
     'The Wordmaster blocks words by saying what it’s not: “Not SNAKE”. A blocked word is out for the round. During a contact, the clue-giver can’t see the blocks until they’ve locked in their word. The key word can’t be blocked.'],
   [html`<rect x="4" y="15" width="23" height="18" class="faint" /><rect x="33" y="15" width="23" height="18" />`,
@@ -20,8 +20,8 @@ const points = [
   ['You answer a clue that gets through', 15],
   ['Your clue cracks the key word', 50],
   ['You answer the key word clue', 40],
-  ['As Wordmaster, you block the word in a contact', 10],
-  ['As Wordmaster, you block any other word', 1],
+  ['As Wordmaster, you block the word in a contact, or the clue-giver never types one', 10],
+  ['As Wordmaster, you block any other dictionary word', 1],
   ['You press Contact and type nothing', '−5'],
 ];
 

@@ -104,6 +104,23 @@ test('a whole round over the network, and no secret is ever sent to the wrong pe
   for (const p of [sam, ana, ben]) p.socket.close();
 });
 
+test('time runs out over the network: half-typed words count, and stay private', { timeout: 30_000 }, async () => {
+  const { sam, ana, ben } = await table();
+  const { id } = await ana.ask('giveClue', { text: 'Our planet' });
+  await ben.ask('contact', { id });
+  await ana.until((p) => p.view.round.contact);
+  const { n } = ana.view.round.contact;
+  const heard = ana.heard.length;
+  // Sent the way the page does it: without a number, so nothing comes back.
+  for (const word of ['e', 'ear', 'earth']) ana.socket.send(JSON.stringify({ do: 'draft', with: { n, word } }));
+  ben.socket.send(JSON.stringify({ do: 'draft', with: { n, word: 'eatrh' } }));
+  await ben.until((p) => p.view.round.prefix === 'EL');
+  const during = [...sam.heard, ...ben.heard].filter((m) => m.includes('"toGo"')).join();
+  assert.ok(!/earth/i.test(during), 'nobody saw it while the clock ran');
+  assert.ok(ana.heard.slice(heard).every((m) => !m.startsWith('{"ok"')), 'no replies to drafts');
+  for (const p of [sam, ana, ben]) p.socket.close();
+});
+
 test('a dropped player keeps their seat, and only their own token opens it', async () => {
   const { sam, ana, ben, code } = await table();
   ana.socket.terminate();
@@ -139,7 +156,12 @@ test('voice clues upload, play back, and support the partial requests iPhones ma
   assert.equal((await post('nobody')).status, 403);
   assert.equal((await post(sam.token)).status, 409, 'the Wordmaster doesn’t give clues');
   assert.equal((await post(ana.token, 'text/html')).status, 415);
-  assert.equal((await post(ana.token, 'audio/wav', Buffer.alloc(1100 * 1024))).status, 413);
+  const tooLong = await post(ana.token, 'audio/wav', Buffer.alloc(1100 * 1024));
+  assert.deepEqual([tooLong.status, (await tooLong.json()).error], [413, 'That recording is too long.']);
+  const empty = await post(ana.token, 'audio/mp4', Buffer.alloc(0));
+  assert.equal(empty.status, 400);
+  assert.match((await empty.json()).error, /no sound in it/, 'nothing at all isn’t “too long”');
+  assert.equal((await post(ana.token, 'audio/wav', Buffer.alloc(44 + 15 * 24000 * 2))).status, 200, 'the longest a phone can send fits');
 
   const { id } = await (await post(ana.token)).json();
   await assert.rejects(ben.ask('giveClue', { voice: { id } }), /didn’t upload/, 'nobody can send someone else’s recording');
