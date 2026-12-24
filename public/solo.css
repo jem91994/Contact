@@ -1,0 +1,7 @@
+@font-face { font-family: 'Gabarito'; src: url('/fonts/gabarito.woff2') format('woff2'); font-weight: 400 900; }
+body { margin: 0; min-height: 100vh; background: #dfe4f5; color: #10163f; font: 500 17px/1.4 'Gabarito', system-ui, sans-serif; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; padding: 14px 20px; }
+button { height: 40px; padding: 0 16px; border: 0; border-radius: 10px; background: #10163f; color: #fff; font: inherit; font-weight: 600; cursor: pointer; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 390px)); justify-content: center; gap: 18px; padding: 4px 16px 24px; }
+iframe { box-sizing: border-box; width: 100%; height: min(780px, calc(100vh - 100px)); min-height: 560px; border: 8px solid #10163f; border-radius: 34px; background: #2643d9; }
+@media (min-width: 1000px) and (max-width: 1250px) { main { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
