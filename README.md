@@ -134,9 +134,10 @@ The server is plain Node.js with one dependency, `ws`, for live connections. The
 - `server/room.js` is the rules, with no networking in it. It also decides what each player is allowed to see, so secrets never reach the wrong phone.
 - `server/words.js` handles spelling: the dictionary, corrections, and when two words count as the same. `words.txt` holds everyday words and names, and `rare-words.txt` the unusual ones.
 - `server/index.js` serves the page, keeps everyone connected, and stores voice clues while the round lasts.
+- `server/results.js` sends final scores to the BoredSquad site next door, for players who logged in there. Everyone else plays as a guest, and the game runs fine without the site.
 - `public/play.js` is the main screen. `public/app.js` ties the screens together.
 
-`npm test` runs the tests for all three server files.
+`npm test` runs the tests for the server files.
 
 ## Credits
 
