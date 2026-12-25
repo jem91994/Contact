@@ -15,6 +15,7 @@ import { extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gzipSync } from 'node:zlib';
 import { WebSocketServer } from 'ws';
+import { findSite, sendResults } from './results.js';
 import { Refused, Room } from './room.js';
 
 const PUBLIC = fileURLToPath(new URL('../public', import.meta.url));
@@ -32,13 +33,23 @@ function openRoom() {
     code = Array.from(randomBytes(4), (b) => CODE_LETTERS[b % CODE_LETTERS.length]).join('');
   } while (rooms.has(code));
   const table = { room: null, sockets: new Map() };
-  table.room = new Room(code, { notify: (effects) => broadcast(table, effects) });
+  table.room = new Room(code, { notify: (effects) => announce(table, effects) });
   rooms.set(code, table);
   return table;
 }
 
 function findRoom(code) {
   return rooms.get(String(code ?? '').trim().toUpperCase()) ?? null;
+}
+
+function announce(table, effects) {
+  broadcast(table, effects);
+  const { room } = table;
+  // A match can end by a vote, after the last round, or because someone left mid-vote.
+  if (room.phase !== 'final' || table.saved === room.match) return;
+  table.saved = room.match;
+  if (!room.match.played) return;
+  sendResults(room.matchView().scores.map(({ id, total }) => ({ points: total, pass: room.players.get(id).pass ?? null })));
 }
 
 function broadcast({ room, sockets }, effects) {
@@ -67,10 +78,8 @@ setInterval(() => {
 const http = createServer(handle);
 const live = new WebSocketServer({ server: http, path: '/live', maxPayload: 16 * 1024 });
 
-live.on('connection', (socket, request) => {
+live.on('connection', async (socket, request) => {
   Object.assign(socket, { table: null, player: null, alive: true, allowance: 30, refilled: Date.now() });
-  send(socket, { hello: { share: shareAddress(request) } });
-
   socket.on('pong', () => { socket.alive = true; });
   socket.on('error', () => {});
   socket.on('close', () => unseat(socket));
@@ -93,6 +102,7 @@ live.on('connection', (socket, request) => {
       answer({ no: error instanceof Refused ? error.message : 'Something went wrong. Try that again.' });
     }
   });
+  send(socket, { hello: { share: shareAddress(request), site: await findSite() } });
 });
 
 // Spots phones that dropped off the network without saying goodbye.
@@ -108,10 +118,10 @@ setInterval(() => {
 }, 15_000).unref();
 
 const DOORWAY = {
-  create(socket, { name }) {
+  create(socket, { name, pass }) {
     const table = openRoom();
     try {
-      return seat(socket, table, table.room.join(name));
+      return seat(socket, table, table.room.join(name), pass);
     } catch (error) {
       rooms.delete(table.room.code);
       throw error;
@@ -123,10 +133,10 @@ const DOORWAY = {
     return { found: Boolean(table), names: table?.room.present().map((p) => p.name) ?? [] };
   },
 
-  join(socket, { code, name }) {
+  join(socket, { code, name, pass }) {
     const table = findRoom(code);
     if (!table) throw new Refused('No game with that code. Check it and try again.');
-    return seat(socket, table, table.room.join(name));
+    return seat(socket, table, table.room.join(name), pass);
   },
 
   /** Coming back after a refresh, a locked phone, or a dropped connection. */
@@ -153,7 +163,9 @@ function run(socket, action, details) {
   return table.room.act(player, action, details);
 }
 
-function seat(socket, table, player) {
+/** A new player may bring a pass from BoredSquad, which goes back with their score. */
+function seat(socket, table, player, pass) {
+  if (typeof pass === 'string' && pass.length < 1000) player.pass = pass;
   const old = table.sockets.get(player.id);
   if (old && old !== socket) {
     Object.assign(old, { table: null, player: null });

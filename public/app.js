@@ -25,6 +25,7 @@ function App() {
   const [typing, setTyping] = useState([]);
   const [message, setMessage] = useState(null);
   const [menu, setMenu] = useState(false);
+  const [site, setSite] = useState(null); // BoredSquad's address, if it's there
   const shareBase = useRef(null);
   const wide = useWide();
   const [broken] = useErrorBoundary((error) => console.error(error));
@@ -115,7 +116,10 @@ function App() {
         else home();
         return undefined;
       }
-      if (note.hello) shareBase.current = note.hello.share;
+      if (note.hello) {
+        shareBase.current = note.hello.share;
+        setSite(note.hello.site);
+      }
       if (note.view) receive(note);
       if (note.typing) {
         clearTimeout(typists.get(note.typing));
@@ -173,10 +177,10 @@ function App() {
   return html`
     <div class=${`app ${role} ${inRound && wide ? 'wide' : ''}`}>
       <${Table.Provider} value=${table}>
-        ${!view && html`<${Home} key=${codeInAddress()} invited=${codeInAddress()} onSeated=${() => {}} toast=${toast} />`}
+        ${!view && html`<${Home} key=${codeInAddress()} invited=${codeInAddress()} site=${site} onSeated=${() => {}} toast=${toast} />`}
         ${view?.phase === 'lobby' && html`<${Lobby} address=${address} openMenu=${openMenu} />`}
         ${view?.phase === 'picking' && html`<${Picking} key=${view.round.number + view.round.wordmaster} spin=${spin} setSpin=${setSpin} openMenu=${openMenu} />`}
-        ${view?.phase === 'final' && html`<${Final} openMenu=${openMenu} />`}
+        ${view?.phase === 'final' && html`<${Final} site=${site} openMenu=${openMenu} />`}
         ${inRound && html`
           <${Play} key=${view.round.number} show=${show} typing=${typing} openMenu=${openMenu}
             sidebar=${wide && html`<aside class="sidebar"><${Details} address=${address} /></aside>`} />`}

@@ -2,6 +2,7 @@
 
 import { html, useEffect, useRef, useState } from './vendor/preact-htm.js';
 import { renderSVG } from './vendor/uqr.js';
+import { account, beGuest, leaderboardLink, loginLink } from './account.js';
 import { ask, remembered, sitDown } from './net.js';
 import { play } from './sound.js';
 import { EndVote, Face, Icon, Standings, Tiles, Word, WordField, names, plural, useAction, useTable } from './parts.js';
@@ -9,8 +10,9 @@ import { Rules } from './rules.js';
 
 // ---------------------------------------------------------------- arriving
 
-export function Home({ invited, onSeated, toast }) {
-  const [name, setName] = useState(remembered.name());
+export function Home({ invited, site, onSeated, toast }) {
+  const [member, setMember] = useState(account());
+  const [name, setName] = useState(remembered.name() || member?.name || '');
   const [code, setCode] = useState('');
   const [host, setHost] = useState(null); // who's in the game this link points to
   const [run, busy] = useAction(toast);
@@ -26,7 +28,7 @@ export function Home({ invited, onSeated, toast }) {
       throw new Error('Type your name first.');
     }
     remembered.saveName(name.trim());
-    onSeated(await sitDown(action, { ...details, name }));
+    onSeated(await sitDown(action, { ...details, name, pass: member?.pass }));
   });
 
   const joining = invited && host?.found;
@@ -57,6 +59,9 @@ export function Home({ invited, onSeated, toast }) {
               <button class="big quiet" disabled=${busy || code.length !== 4}>Join</button>
             </div>`}
       </form>
+      ${member
+        ? html`<p class="account">Your scores save to ${member.name} on BoredSquad. <button class="link" onClick=${() => { beGuest(); setMember(null); }}>Play as a guest</button></p>`
+        : site && html`<p class="account"><a class="link" href=${loginLink(site, invited)}>Log in to BoredSquad</a> to save your scores</p>`}
       <details class="rules-fold"><summary>How to play</summary><${Rules} /></details>
     </main>`;
 }
@@ -196,7 +201,7 @@ function ChooseWord({ openMenu }) {
 
 // ---------------------------------------------------------------- the final rankings
 
-export function Final({ openMenu }) {
+export function Final({ site, openMenu }) {
   const table = useTable();
   const { view, who, isHost } = table;
   const { scores, played, endedBy } = view.match;
@@ -222,6 +227,7 @@ export function Final({ openMenu }) {
       <h2>${title}</h2>
       <p>${endedBy === 'vote' ? `You voted to stop after ${plural(played, 'round')}` : `After ${plural(played, 'round')}`}</p>
       <section class="card"><${Standings} scores=${scores} detail /></section>
+      ${site && html`<p class="account"><a class="link" href=${leaderboardLink(site)} target="_blank">See the leaderboard</a></p>`}
       <footer class="dock">
         ${isHost
           ? html`<button class="big" disabled=${busy} onClick=${() => run(() => ask('playAgain'))}>Play again</button>`
